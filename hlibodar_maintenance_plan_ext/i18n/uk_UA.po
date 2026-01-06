@@ -1,0 +1,3900 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hlibodar_maintenance_plan_ext
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-26 09:00+0000\n"
+"PO-Revision-Date: 2025-11-26 11:01+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.5\n"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "(прописом)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "(підпис)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "(підприємство, організація)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0.001"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0.096"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0006630"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0009358"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0009820"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "0057756"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "10"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "11"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "12"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "13"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "<p>Please approve the schedule.</p>"
+msgstr "<p>Погодьте план-графік обслуговування.</p>"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "<p>Please check schedule. It was approved %s.</p>"
+msgstr "<p>Будь ласка перегляньте план-графік. Його було затверджено %s.</p>"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/wizards/under_revision_comment.py:0
+#, python-format
+msgid ""
+"<p>Schedule is on revision with comment from %(author)s:</p><p>%(author)s</p>"
+msgstr ""
+"<p>План-графік на доопрацюванні з коментарем від %(author)s:</p><p>%(author)s</"
+"p>"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid ""
+"<span class=\"ms-2\" style=\"font-size: 1.25rem; font-weight: bold; color: red;"
+"\">\n"
+"                        &lt;&lt;&lt; Don't forget to update qualifications "
+"after departments changes\n"
+"                    </span>"
+msgstr ""
+"<span class=\"ms-2\" style=\"font-size: 1.25rem; font-weight: bold; color: red;"
+"\">\n"
+"                        &lt;&lt;&lt; Не забудьте оновити кваліфікації після "
+"змін у відділах\n"
+"                    </span>"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "<span> /</span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "<span> від </span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "<span> от </span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "<span>.</span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "<span>Plan MTO</span>"
+msgstr "<span>План МТО</span>"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "<span>Table (budget)</span>"
+msgstr "<span>Таблиця (бюджет)</span>"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "<span>Акт списання товарів </span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "<span>Всього найменувань </span>"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_needaction
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_needaction
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__active
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__active
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__active
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__active
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__active
+msgid "Active"
+msgstr "Активний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_exception_decoration
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_exception_decoration
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_state
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_state
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_type_icon
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_type_icon
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Actual"
+msgstr "Факт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__actual_execution_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__actual_cost
+msgid "Actual Cost"
+msgstr "Фактичная вартість"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__actual_cost_works
+msgid "Actual Cost Works"
+msgstr "Фактична вартість робіт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__actual_quantity
+msgid "Actual Quantity"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__actual_time
+msgid "Actual Time"
+msgstr "Фактичний час"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__actual_used
+msgid "Actual Used"
+msgstr "Фактично використано"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order_tmc_line.py:0
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order_tmc_supplies_material_line.py:0
+#, python-format
+msgid "Actual used cannot be negative."
+msgstr "Фактично використана кількість не може бути від'ємною."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__work_order__stage__actuation
+msgid "Actuation"
+msgstr "Актування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_actuation_check_data
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.actuation_check_data_wizard_view
+#, python-format
+msgid "Actuation Check Data"
+msgstr "Перевірка коректності актування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_operation_line.py:0
+#, python-format
+msgid "Add Equipment!"
+msgstr "Необхідно додати обладнання!"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__admitting_to_work_id
+msgid "Admitting to work"
+msgstr "Допускаючий до робіт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_plan_schedule
+msgid "All Maintenance Schedules"
+msgstr "Усі план-графіки"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__allow_select_employee
+msgid "Allow Select Employee"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_service_approval
+msgid "Approval"
+msgstr "Затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Approve"
+msgstr "Затвердити"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__is_approved
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__stage__approved
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Approved"
+msgstr "Затверджено"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Approved schedule can`t be deleted"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__approver_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__employee_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__employee_id
+msgid "Approver"
+msgstr "Затверджувач"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__sch_approve_line_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Approving"
+msgstr "Затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__is_approving
+msgid "Approving now"
+msgstr "Узгоджує"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Archived"
+msgstr "Заархівовано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Are you sure you want to delete this record?"
+msgstr "Ви впевнені, що хочете видалити запис?"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid ""
+"Are you sure you want to proceed to create a new "
+"layout?                                  If it is saved, all current "
+"applications will be canceled and replaced with new ones."
+msgstr ""
+"Ви впевнені, що хочете перейти до створення нового перепланування? У разі його "
+"збереження, всі поточні заявки будуть скасовані та замінені на нові."
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "At least one operation is needed to create work order."
+msgstr "Для формування наряду на роботу потрібно вказати хоча б одну операцію."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_attachment_count
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_attachment_count
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+msgid "Attachments"
+msgstr "Файли/Документи"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__work_order__stage__cancel
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.actuation_check_data_wizard_view
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.under_revision_comment_wizard_view
+msgid "Cancel"
+msgstr "Скасувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid "Cancel Action"
+msgstr "Відмінити"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Canceled"
+msgstr "Скасовано"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/wizards/under_revision_comment.py:0
+#, python-format
+msgid "Cancelled with %(author)s comment: %(comment)s"
+msgstr "Відмінено %(author)s з коментарем: %(comment)s"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__change_date
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_search
+msgid "Change Date"
+msgstr "Дата та час фіксації"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__check_work_order_operation_line
+msgid "Check Work Order Operation Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__child_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__child_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__child_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__child_line_ids
+msgid "Child Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__child_ids
+msgid "Child Maintenance Requests"
+msgstr "Дочірні заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__child_operation_line_ids
+msgid "Child Operation Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__close_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__close_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__close_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__close_date
+msgid "Close Date"
+msgstr "Дата закриття заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__comment
+msgid "Comment"
+msgstr "Коментар"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Comment the maintenance schedule"
+msgstr "Прокоментуйте план-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Comments"
+msgstr "Коментарі"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__company_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__company_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_company_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__company_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__company_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__company_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Company"
+msgstr "Компанія"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__plan_component_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__plan_component_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__plan_component_line_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_tree
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_tree
+msgid "Components"
+msgstr "Запчастини"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__components_planned_cost
+msgid "Components Planned Cost"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_tree_from_schedule
+msgid "Components cost"
+msgstr "Вартість запчастин"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Confirm"
+msgstr "Підтвердити"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid "Confirm Action"
+msgstr "Підтвердити"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.under_revision_comment_wizard_view
+msgid "Confirm Comment"
+msgstr "Підтвердити коментар"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.actuation_check_data_wizard_view
+msgid "Confirm Work Order"
+msgstr "Підтвердити актування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "Confirmation"
+msgstr "Підтвердити дію"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__defective_act__state__2_confirmed
+msgid "Confirmed"
+msgstr "Підтверджено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__contractor_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__need_contractor
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_tree_hlibodar_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_tree
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_tree
+msgid "Contractor"
+msgstr "Підрядник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_operation_line_action_report_contractor
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.maintenance_operation_line_menu_report_contractor
+msgid "Contractor Operations"
+msgstr "Операції підрядника"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__contractor_planned_execution_cost
+msgid "Contractor Planned Execution Cost"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_tree_from_schedule
+msgid "Contractor cost"
+msgstr "Вартість робіт підрядника"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__contractor_id
+msgid "Contractor of work"
+msgstr "Виконавець робіт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__contractor_id
+msgid "Contractor under contract"
+msgstr "Виконавець за підрядом"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__contractor_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__contractor_ids
+msgid "Contractors"
+msgstr "Підрядники"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Corrective"
+msgstr "Ремонт дефекту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_tree_from_schedule
+msgid "Cost"
+msgstr "Вартість"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_pivot_contractor
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Cost (actual)"
+msgstr "Вартість (факт)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_pivot_contractor
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_report_view_pivot
+msgid "Cost (plan)"
+msgstr "Вартість (план)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit_ext
+msgid "Create"
+msgstr "Додати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit3
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Create Replanning"
+msgstr "Перепланувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Create Sub Request for Maintenance"
+msgstr "Створити субзаявку на ремонт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+msgid "Create TO Request"
+msgstr "Створити заявку на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Create Work Orders"
+msgstr "Сформувати наряд на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.actions.act_window,help:hlibodar_maintenance_plan_ext.work_order_action
+msgid "Create a new Work Order!"
+msgstr "Сформувати наряд робіт!"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__create_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__create_uid
+msgid "Created by"
+msgstr "Ким створено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__create_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__create_date
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_search
+msgid "Created on"
+msgstr "Коли створено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__currency_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__currency_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_kind__major_maintenance_type__current
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule_report__major_maintenance_type__current
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_request_schedule__major_maintenance_type__current
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_schedule_report__major_maintenance_type__current
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_schedule_request_rel__major_maintenance_type__current
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_tree
+msgid "Current"
+msgstr "Поточний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Current Maintenance"
+msgstr "Поточний ремонт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_plan_current_schedule_action
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_schedule_report_action
+#: model:ir.actions.server,name:hlibodar_maintenance_plan_ext.current_schedule_python_action
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_schedule_report
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_schedule_report
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_components_pivot_view
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_pivot
+msgid "Current Maintenance Schedule"
+msgstr "Поточний план-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.server,name:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_action_open_current_plan_mto_report
+msgid "Current Maintenance Schedule Plan MTO Report"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.actions.act_window,help:hlibodar_maintenance_plan_ext.maintenance_schedule_report_action
+msgid "Current Maintenance Schedule Report"
+msgstr "Поточний план-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_action
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_request_rel_action
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_plan_schedule_report
+msgid "Current Plan Maintenance Schedule"
+msgstr "Поточний план-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Current before"
+msgstr "Попереднє значення"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_line__current_value_work_order
+msgid "Current value"
+msgstr "Поточне значення"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Current-Main"
+msgstr "Перший-Поточний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Current-Main-Previous"
+msgstr "Перший-Попередній-Поточний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Current-Previous"
+msgstr "Попередній-Поточний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__date_approved
+msgid "Date Approved"
+msgstr "Дата затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__start_maintenance_date
+msgid "Date from which the maintenance will we active"
+msgstr "Дата, з якої заявка на ТО буде активною"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__request_date
+msgid "Date requested for the maintenance to happen"
+msgstr "Дата запиту на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_schedule_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_component_line__schedule_request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__schedule_request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__schedule_request_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__schedule_request_date
+msgid ""
+"Date the maintenance team plans the maintenance.  It should not differ much "
+"from the Request Date. "
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__close_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__close_date
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__close_date
+msgid "Date the maintenance was finished."
+msgstr "Дата заваршення ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan__valid_delay_interval_step__day
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__planning_step__day
+msgid "Day(s)"
+msgstr "Днів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__defect_description
+msgid "Defect Description"
+msgstr "Опис дефекту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_defective_act
+msgid "Defective Act"
+msgstr "Дефектний акт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_defective_act
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_defective_act
+msgid "Defective Acts"
+msgstr "Дефектні акти"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Delete"
+msgstr "Видалити"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__department_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__department_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+msgid "Department"
+msgstr "Відділ"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__department_id_domain
+msgid "Department Id Domain"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__department_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__department_ids
+msgid "Departments"
+msgstr "Відділи"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__department_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__department_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__department_ids
+msgid "Departments Involved"
+msgstr "Залучені відділи"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__name
+msgid "Description"
+msgstr "Опис"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__display_name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__display_name
+msgid "Display Name"
+msgstr "Найменування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "Do you confirm the cancellation of the Application?"
+msgstr "Ви підтверджуєте скасування Заявки?"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__defective_document_ids
+msgid "Documents"
+msgstr "Додати файл"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__domain_contractor_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__domain_contractor_ids
+msgid "Domain Contractor"
+msgstr "Підрядники"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__domain_employee_ids
+msgid "Domain Employee"
+msgstr "Співробітники"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__domain_work_order_admitting_to_work_ids
+msgid "Domain Work Order Admitting To Work"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__domain_work_order_employee_ids
+msgid "Domain Work Order Employee"
+msgstr "Допускаючий до робіт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__work_order__stage__done
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Done"
+msgstr "Виконано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__done_datetime
+msgid "Done Datetime"
+msgstr "Дата виконання"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Draft"
+msgstr "Чернетка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__actual_duration
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_tree
+msgid "Duration (actual)"
+msgstr "Трив. (факт)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__duration
+msgid "Duration (h)"
+msgstr "Тривалість"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__duration
+msgid "Duration (hours)"
+msgstr "Тривалість (год)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_tree
+msgid "Duration (plan)"
+msgstr "Трив. (план)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit_ext
+msgid "Edit"
+msgstr "Редагувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/plan_hlibodar_line.py:0
+#, python-format
+msgid "Either plan or request must be specified."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__employee_id
+msgid "Employee"
+msgstr "Виконавець"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__employee_ids_domain
+msgid "Employee Ids Domain"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_team__employee_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__employee_ids
+msgid "Employees"
+msgstr "Виконавці"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__end_plan_schedule_date
+msgid "End Plan Schedule Date"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__end_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__end_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__end_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__end_schedule_date
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "End Schedule Date"
+msgstr "Кінець планування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__equipment_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_components_pivot_view
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Equipment"
+msgstr "Об'єкт ремонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__equipment_category_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__equipment_category_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__equipment_category
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__equipment_category_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__equipment_category_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Equipment Category"
+msgstr "Категорія об`єкту ремонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__equipment_indicator_line_id
+msgid "Equipment Indicator Line"
+msgstr "ID вимірюваного показника"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/equipment_indicators_line.py:0
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_all_equipment_indicators_log_tree
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_equipment_indicators_log_tree
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_line__equipment_indicators_log_ids
+#, python-format
+msgid "Equipment Indicator Logs"
+msgstr "Історія вимірюваних показників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_equipment_indicators_line
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_line__equipment_indicators_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__equipment_indicators_line_ids
+msgid "Equipment Indicators Line"
+msgstr "Вимірюваний показник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_tree
+msgid "Equipment Name"
+msgstr "Обладнання"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_equipment_indicators_log
+msgid "Equipment indicators log"
+msgstr "Історія вимірюваних показників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.equipment_indicators_log_menu
+msgid "Equipment indicators logs"
+msgstr "Історія вимірюваних показників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__equipment
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__equipment_id
+msgid "Equipments"
+msgstr "Об'єкт ремонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__exec_department_id
+msgid "Exec Department"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__execution_date
+msgid "Execution Date"
+msgstr "Дата виконання"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__employee_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Executors"
+msgstr "Виконавці"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Expenses"
+msgstr "Витрати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Experimental"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__fault_description
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+msgid "Fault Description"
+msgstr "Опис несправності"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_kind_view_tree_hlibodar
+msgid "Fix main line in plans lines"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_follower_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_follower_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_partner_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_partner_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__activity_type_icon
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_type_icon
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "For revision"
+msgstr "На доопрацювання"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid ""
+"For some TMCs, the amount actually spent has not been filled, in which case "
+"the responsible person must return the full amount to the warehouse."
+msgstr ""
+"По деяких ТМЦ не заповнено фактично витрачену кількість, в такому разі "
+"відповідальна особа має повернути повну кількість на склад."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__work_order__stage__formed
+msgid "Formed"
+msgstr "Сформовано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__formed_datetime
+msgid "Formed Datetime"
+msgstr "Дата формування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__interval
+msgid "Frequency"
+msgstr "Частота"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From MM"
+msgstr "З ТК"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From NOT my operation_line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From lower plan"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From map"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From my operation_line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "From operation_line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_request__is_involvement_of_contractors__full
+msgid "Full"
+msgstr "Повністю"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Full Contractors Requests"
+msgstr "Повністю підрядник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Future Requests"
+msgstr "Майбутні заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "General"
+msgstr "Загальне"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Generate requests for all plans"
+msgstr "Запланувати Обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Group By"
+msgstr "Групувати за"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Group by Contrctor"
+msgstr "Групувати за підрядником"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Group by Department"
+msgstr "Групувати за Залученим Відділом"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Group by..."
+msgstr "Групувати за..."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__has_message
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__has_message
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_kind__higher_kind_ids
+msgid "Higher Kind"
+msgstr "Вид ТО вищого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__higher_plan_ids
+msgid "Higher Plan"
+msgstr "НО вищого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "Higher plan should be only 1"
+msgstr "Лише одне НО може бути НО вищого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__hl_computed
+msgid "Hl Computed"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_plan_hlibodar_line
+msgid "Hlibodar Plan Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__id
+msgid "ID"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__iam_approver
+msgid "Iam Approver"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_exception_icon
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_exception_icon
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__activity_exception_icon
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_exception_icon
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__message_needaction
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_needaction
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__message_has_error
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__message_has_sms_error
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_error
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_sms_error
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__message_has_error
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "In Work"
+msgstr "Взяти в роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "In components"
+msgstr "В запчастинах"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "In materials"
+msgstr "В матеріалах"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "In operations"
+msgstr "В операціях"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "In plan components"
+msgstr "В запчастинах НО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__equipment_indicators_line_value
+msgid "Indicator's value"
+msgstr "Значення показника"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__interval_ratio
+msgid "Interval Ratio"
+msgstr "Кратність до НО нижчого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__interval
+msgid "Interval between each maintenance"
+msgstr "Період між ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "Interval must be greater to zero."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "Invalid interval step, it should be day or week"
+msgstr "Неприпустиме значення в полі Частота, крок  має бути день або тиждень"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__is_involvement_of_contractors
+msgid "Involvement of contractors"
+msgstr "Залучення підрядників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__is_current_schedule
+msgid "Is Current Schedule"
+msgstr "Поточний план-графік?"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__is_done
+msgid "Is Done"
+msgstr "Виконано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__is_m_o_line_done
+msgid "Is Done?"
+msgstr "Виконано?"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__is_editable_work_order
+msgid "Is Editable Work Order"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_is_follower
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_is_follower
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__is_from_maintenance_map
+msgid "Is From Maintenance Map"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__is_involvement_of_contractors
+msgid "Is Involvement Of Contractors"
+msgstr "Залучення підрядників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__is_readonly_record
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__is_readonly_record
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__is_readonly_record
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__is_readonly_record
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__is_readonly_record
+msgid "Is Readonly Record"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__is_recalc_button_invisible
+msgid "Is Recalc Button Invisible"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__is_schedule_active
+msgid "Is Schedule Active"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__is_from_main_company
+msgid "Is from main company"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__job_position_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__job_position_id
+msgid "Job Position"
+msgstr "Посада затверджувача"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__last_request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__last_request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__last_request_date
+msgid "Last Request Date"
+msgstr "Дата останньої заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__write_uid
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__write_uid
+msgid "Last Updated by"
+msgstr "Коли змінено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_under_revision_comment__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__write_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__write_date
+msgid "Last Updated on"
+msgstr "Востаннє оновлено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__comment
+msgid "Last comment"
+msgstr "Коментар"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__planning_step
+msgid "Let the event automatically repeat at that interval"
+msgstr "Подія повторюватиметься через"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__interval_step
+msgid "Let the event automatically repeat at that interval step"
+msgstr "Подія повторюватиметься через"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_kind__lower_kind_id
+msgid "Lower Kind"
+msgstr "Вид ТО нижчого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__lower_plan_id
+msgid "Lower Plan"
+msgstr "НО нижчого рівня"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_equipment.py:0
+#, python-format
+msgid "Lower plan interval is not defined"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__m_plan_schedule_id
+msgid "M Plan Schedule"
+msgstr "План-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__type__plan
+msgid "Main Plan"
+msgstr "Перший план"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__main_schedule_id
+msgid "Main Plan Schedule"
+msgstr "Початковий План"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__maint_schedule_ids
+msgid "Maint Schedule"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_root
+msgid "Maintenance"
+msgstr "Заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__maintenance_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_request_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_request_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_request_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_request_equipment_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__maintenance_equipment_id
+msgid "Maintenance Equipment"
+msgstr "Об'єкти ремонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_kind
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__original_maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__maintenance_kind
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_request_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__original_maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_request_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__original_maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_request_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__original_maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_request_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__original_maintenance_kind_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__maintenance_kind_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Maintenance Kind"
+msgstr "Вид ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "Maintenance Kind with such equipment already exists"
+msgstr "План для даного виду то вже існує в обладнання"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_operation_line
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_operation_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_operation_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_operation_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_operation_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__maintenance_operation_line_id
+msgid "Maintenance Operation Line"
+msgstr "Операція"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_operations
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__work_order_operation_line_ids
+msgid "Maintenance Operations"
+msgstr "Операції"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_plan
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_measurable_indicators_rule__maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_plan_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.equipment_request_view_form__base_maintenance
+msgid "Maintenance Plan"
+msgstr "Нормативне обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_plan_schedule
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__maintenance_plan_schedule_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__maintenance_plan_schedule_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__maintenance_plan_schedule_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_pivot
+msgid "Maintenance Plan Schedule"
+msgstr "План-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.actions.act_window,help:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_action
+#: model_terms:ir.actions.act_window,help:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_request_rel_action
+msgid "Maintenance Plan Schedule Report"
+msgstr "Таблиця плана-графіка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Maintenance Plan Schedule Search"
+msgstr "План-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_equipment
+msgid "Maintenance Repair Object"
+msgstr "Технічне обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_request
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__maintenance_request_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+#, python-format
+msgid "Maintenance Request"
+msgstr "Запит на технічне обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_request_schedule
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__maintenance_request_schedule_ids
+msgid "Maintenance Request Schedule"
+msgstr "План-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_request_action_report
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.maintenance_request_menu_report
+msgid "Maintenance Requests"
+msgstr "Заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_action
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_schedule_root
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+#, python-format
+msgid "Maintenance Schedule"
+msgstr "План-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_schedule_history
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__maintenance_schedule_history_id
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_maintenance_schedule_history
+msgid "Maintenance Schedule History"
+msgstr "Історія плана-графіка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_schedule_request_rel
+msgid "Maintenance Schedule Request Rel"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:mail.activity.type,name:hlibodar_maintenance_plan_ext.mail_activity_maintenance_schedule
+msgid "Maintenance Shedule Activity"
+msgstr "Дія для плану-графіку обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__maintenance_team_id
+msgid "Maintenance Team"
+msgstr "Бригада"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_team
+msgid "Maintenance Teams"
+msgstr "Бригади"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_maintenance_map
+msgid "Maintenance Technological Map"
+msgstr "Технологічна карта об'єктів ремонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_type
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__maintenance_type
+msgid "Maintenance Type"
+msgstr "Тип заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__duration
+msgid "Maintenance duration in hours"
+msgstr "Нормативна тривалість в годинах"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_kind_id
+msgid "Maintenance kind"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__maintenance_map_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__maintenance_map_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__maintenance_map_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__maintenance_map_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__maintenance_map_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__maintenance_map_id
+msgid "Maintenance map"
+msgstr "Технологічна карта"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__maintenance_operation_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__maintenance_operation_line_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Maintenance operations"
+msgstr "Операції"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__maintenance_plan_ids
+msgid "Maintenance plan"
+msgstr "Нормативне обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__maintenance_plan_horizon
+msgid ""
+"Maintenance planning horizon. Only the maintenance requests inside the horizon "
+"will be created."
+msgstr ""
+"Горизонт планування ТО. Будуть створені лише заявки на ТО всередині горизонту"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__maintenance_request_count
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+#, python-format
+msgid "Maintenance request"
+msgstr "Заявка на TO"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__maintenance_request_count
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+#, python-format
+msgid "Maintenance requests"
+msgstr "Заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_kind__major_maintenance_type
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__major_maintenance_type
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__major_maintenance_type
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__major_maintenance_type
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__major_maintenance_type
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Maintenance type"
+msgstr "Тип ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_kind__major_maintenance_type__major
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule_report__major_maintenance_type__major
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_request_schedule__major_maintenance_type__major
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_schedule_report__major_maintenance_type__major
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_schedule_request_rel__major_maintenance_type__major
+msgid "Major"
+msgstr "Капітальний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Major Maintenance"
+msgstr "Капітальний ремонт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__major_maintenance_type
+msgid "Major Maintenance Type"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_report_view_tree
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_request_rel_view_tree
+msgid "Materials"
+msgstr "Матеріали"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_tree_from_schedule
+msgid "Materials cost"
+msgstr "Вартість матеріалів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__measurable_indicator_id
+msgid "Measurable Indicator"
+msgstr "Вимірювальний показник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__measurable_indicators_rule_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Measurable Indicator Rules"
+msgstr "Правила для Вимірюваних показників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Measurable Indicators"
+msgstr "Вимірювані показники"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_measurable_indicators_rule
+msgid "Measurable Indicators Rule"
+msgstr "Правила для вимірюваних показників"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_tree
+msgid "Measurable indicator"
+msgstr "Вимірювальний показник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_equipment_indicators_log_tree
+msgid "Measurable indicator UOM"
+msgstr "Одиниця виміру"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__work_order_ids
+msgid "Measurements"
+msgstr "Вимірювані показники"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__message
+msgid "Message"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_has_error
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_error
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__planning_step__month
+msgid "Month(s)"
+msgstr "Місяців"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Move requests to working days"
+msgstr "Перенести на робочі дні бригад"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Move requests to working hours"
+msgstr "Перенести на робочі години бригад"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__my_activity_date_deadline
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__my_activity_date_deadline
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__name
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Name"
+msgstr "Назва"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__need_contractor
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__o_line_need_contractor
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__o_line_need_contractor
+msgid "Need Contractor"
+msgstr "Підрядник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__need_handling
+msgid "Need handling"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__defective_act__state__1_new
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__stage__new
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__work_order__stage__new
+msgid "New"
+msgstr "Новий"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_calendar_event_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_calendar_event_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_date_deadline
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_date_deadline
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_summary
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_summary
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_type_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_type_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__next_schedule_ids
+msgid "Next Schedule"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_request__is_involvement_of_contractors__no
+msgid "No"
+msgstr "Без підрядників"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "No approvers found!"
+msgstr ""
+"Неможливо передати на затвердження у зв'язку із відсутністю затверджувачів у "
+"списку"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "No employees found!"
+msgstr ""
+"Неможливо передати на затвердження у зв'язку із відсутністю необхідного "
+"співробітника відповідно до списку затверджувачів"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "No product templates found!"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "No records found!"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__notes
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__notes
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Notes"
+msgstr "Примітки"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__name
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approve_line__number
+msgid "Number"
+msgstr "Номер"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_needaction_counter
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_needaction_counter
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_has_error_counter
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_error_counter
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__message_needaction_counter
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_needaction_counter
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__message_has_error_counter
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_error_counter
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "One operation line is required."
+msgstr "Поле операції є обов'язковим"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__local
+msgid "Only local"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Open Operations planned costs"
+msgstr "Перегляд цін послуг"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Open TMC planned costs"
+msgstr "Перегляд цін товарів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__operation_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__operation_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+msgid "Operation"
+msgstr "Операція"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__operation_actual_cost_works
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__operation_actual_cost_works
+msgid "Operation Actual Cost"
+msgstr "Фактична сума з операцій"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Operations"
+msgstr "Операції"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__work_order_tmc_line_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Order for TMC"
+msgstr "Запчастини"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__work_order_tmc_s_m_line_ids
+msgid "Order for TMC - Supplies Material"
+msgstr "Запчастини"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Order for TMC Supplies Material"
+msgstr "Витратні матеріали"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__original_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__original_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__original_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__original_line_id
+msgid "Original Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__original_maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__original_maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__original_maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__original_maintenance_plan_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__original_maintenance_plan_id
+msgid "Original Maintenance Plan"
+msgstr "Походить від плану"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__original_operation_line_id
+msgid "Original Operation Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Original kind"
+msgstr "Походження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__parent_id
+msgid "Parent Maintenance Request"
+msgstr "Материнська заявка на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.equipment_request_view_form__base_maintenance
+msgid "Parent request"
+msgstr "Батьківська заявка на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_request__is_involvement_of_contractors__partly
+msgid "Partly"
+msgstr "Частково"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Partly Contractors Requests"
+msgstr "Частково підрядник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Past Requests"
+msgstr "Минулі заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_team__hlibodar_permanent_working
+msgid "Permanent Working"
+msgstr "Цілодобово"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_map__plan_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Plan"
+msgstr "Запланувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_plan_component_line
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__plan_component_line_ids
+msgid "Plan Component Line"
+msgstr "Запчастини"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__plan_component_lines_product_bl_domain
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__plan_component_lines_product_bl_domain
+msgid "Plan Component Lines Product Bl Domain"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__components_planned_cost
+msgid "Plan Components Cost"
+msgstr "Запланована вартість запчастин"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__contractor_planned_execution_cost
+msgid "Plan Contractor Cost"
+msgstr "Запланована вартість роботи підрядника"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Plan MTO"
+msgstr "План МТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__plan_materials_lines_product_bl_domain
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__plan_materials_lines_product_bl_domain
+msgid "Plan Materials Lines Product Bl Domain"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_plan_supplies_material_line
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__plan_supplies_material_line_ids
+msgid "Plan Supplies Material Line"
+msgstr "Витратні матеріали"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__supply_material_planned_cost
+msgid "Plan Supply Material Cost"
+msgstr "Запланована вартість витратних матеріалів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__plan_tool_line_ids
+msgid "Plan Tool Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_plan_tools_equipment_line
+msgid "Plan Tools and Equipment Line"
+msgstr "Інструменти та техніка"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Plan maintenance first!"
+msgstr "Будь ласка, заплануйте обслуговування!"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#: model:ir.actions.server,name:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_action
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_menu
+#, python-format
+msgid "Plan-Actual MTO"
+msgstr "План-Факт МТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Planned"
+msgstr "Заплановано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__planned_execution_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__total_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__total_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__total_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__total_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__total_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__planned_cost
+msgid "Planned Cost"
+msgstr "Планова вартість"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Planned Costs"
+msgstr "Планові ціни товарів, що є в "
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__planned_quantity
+msgid "Planned Quantity"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__supply_material_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__supply_material_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__supply_material_planned_cost
+msgid "Planned Supply material Cost"
+msgstr "Запланована вартість витратних матеріалів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__components_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__components_planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__components_planned_cost
+msgid "Planned components Cost"
+msgstr "Запланована вартість запчастин"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__contractor_planned_execution_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__contractor_planned_execution_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__contractor_planned_execution_cost
+msgid "Planned contractor Cost"
+msgstr "Запланована вартість роботи підрядника"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__planned_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__planned_cost
+msgid "Planned cost"
+msgstr "Планова вартість"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Planning"
+msgstr "Планування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Planning Horizon"
+msgstr "Горизонт планування ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__maintenance_plan_horizon
+msgid "Planning Horizon period"
+msgstr "Період горизонту планування ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__planning_step
+msgid "Planning Horizon step"
+msgstr "Крок горизонту планування ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "Please select Contractor for some operations"
+msgstr "Будь ласка, оберіть підрядника!"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Preventive"
+msgstr "Планові роботи"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__previous_schedule_id
+msgid "Previous Schedule"
+msgstr "Попередній План"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__product_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__product_id
+msgid "Product"
+msgstr "Товар"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__product_categ_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__product_categ_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__product_categ_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__product_categ_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__product_categ_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__product_categ_id
+msgid "Product Category"
+msgstr "Категорія продукту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "Product Code"
+msgstr "Код товару"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "Product Name"
+msgstr "Назва товару"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__product_uom
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__product_uom
+msgid "Product Uom"
+msgstr "Одиниця виміру"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__product_uom_domain
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__product_uom_domain
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__product_uom_domain
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__product_uom_domain
+msgid "Product Uom Domain"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_product_product
+msgid "Product Variant"
+msgstr "Варіант товару"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_view_pivot
+msgid "Q-ty (actual)"
+msgstr "К-ть (факт)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_actual_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.tmc_plan_report_view_pivot
+msgid "Q-ty (plan)"
+msgstr "К-ть (план)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__qualification_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__qualification_ids
+msgid "Qualifications"
+msgstr "Кваліфікації"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__quantity
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__quantity
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__quantity
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__quantity
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__quantity
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__actual_used
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__quantity
+msgid "Quantity"
+msgstr "Кількість"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/plan_hlibodar_line.py:0
+#, python-format
+msgid "Quantity cannot be negative."
+msgstr "Кількість не може бути від'ємною. "
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__rating_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__rating_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__real_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__real_cost
+msgid "Real cost"
+msgstr "Фактична вартість"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Recalculate planned costs"
+msgstr "Оновити ціни"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Recalculate qualifications"
+msgstr "Оновити кваліфікації"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__interval_step
+msgid "Recurrence"
+msgstr "Повторюваність"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Refresh components and materials in future orders"
+msgstr "Оновити запчастини та матеріали в майбутніх заявках"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Refresh operations in future orders"
+msgstr "Оновити операції в майбутніх заявках"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+msgid "Reject"
+msgstr "Відхилити"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__defective_act__state__4_rejected
+msgid "Rejected"
+msgstr "Відхилено"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Reopen Request"
+msgstr "Відновити запит"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "Repair"
+msgstr "Ремонт"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/defective_act.py:0
+#, python-format
+msgid "Repair %(equipment_name)s %(defect_name)s"
+msgstr "Ремонт %(equipment_name)s %(defect_name)s"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_replanning_schedules
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__replannind_ids
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__type__replanning
+msgid "Replanning"
+msgstr "Перепланування"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Replanning "
+msgstr "Перепланування "
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__start_replanning_date
+msgid "Replanning Start Date"
+msgstr "Перепланувати з"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Replannings"
+msgstr "Список перепланувань"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__maintenance_request
+msgid "Request"
+msgstr "Заявка на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__request_date
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Request Date"
+msgstr "Дата заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+msgid "Request Kind"
+msgstr "Вид заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_operation_line_view_search
+msgid "Request Type"
+msgstr "Тип заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__maintenance_request_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__maintenance_request_id
+msgid "Request for TO"
+msgstr "Заявка на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Request for release of goods report"
+msgstr "Вимога на відпуск ТМЦ"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__maintenance_request_id
+msgid "Request fot TO"
+msgstr "Заявка на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_components_pivot_view
+msgid "Request kind"
+msgstr "Вид заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.maintenance_operation_line_action_report
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.maintenance_operation_line_menu_report
+msgid "Requests Operations"
+msgstr "Операції заявок"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__maintenance_request_ids
+msgid "Requests for TO"
+msgstr "Заявки на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Reset"
+msgstr "Повернути до початкового етапу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__responsible_employee_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__employee_id
+msgid "Responsible Employee"
+msgstr "Відповідальний виконавець"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__activity_user_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_user_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__activity_user_id
+msgid "Responsible User"
+msgstr "Відповідальний"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Rewrite rom map"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__message_has_sms_error
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__message_has_sms_error
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__sch_approver_employee_id
+msgid "Sch Approver Employee"
+msgstr "Співробітник"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__sch_approver_line_ids
+msgid "Sch Approver Line"
+msgstr "Затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__schedule_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__schedule_id
+msgid "Schedule"
+msgstr "План графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_schedule_approve_line
+msgid "Schedule Approve Line"
+msgstr "Затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.schedule_approver_action
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_schedule_approver
+msgid "Schedule Approver"
+msgstr "Затверджувач"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.menu_schedule_approver_configuration
+msgid "Schedule Approvers"
+msgstr "Затверджувач"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__schedule_date
+msgid "Schedule Date"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.schedule_local_approver_action
+msgid "Schedule Local Approver"
+msgstr "Локальні Затверджувачі"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.schedule_local_approver_configuration
+msgid "Schedule Local Approvers"
+msgstr "Локальні Затверджувачі"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__stage__scheduled
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Scheduled"
+msgstr "Розплановано"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__request_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__schedule_request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__schedule_request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__schedule_request_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__schedule_request_date
+msgid "Scheduled Date"
+msgstr "Запланована дата"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_kind__sequence
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__maintenance_kind_sequence
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__sequence
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_schedule_approver__sequence
+msgid "Sequence"
+msgstr "Послідовність"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__product_id
+msgid "Service"
+msgstr "Послуга"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_kind_view_tree_hlibodar
+msgid "Set hierarchy for existing records(plans)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_team_view_tree
+msgid "Show Working Days"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid ""
+"Some operations are not marked as completed, in which case these operations "
+"will be transferred to the next work order."
+msgstr ""
+"Деякі операції не відмічено як виконані, в такому разі ці операції будуть "
+"перенесені у наступний наряд на роботу."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__valid_delay_interval_step
+msgid "Specify the step for the valid interval."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan__valid_delay_interval
+msgid "Specify the valid interval for the maintenance plan."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_line__work_order_stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__stage_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__work_order_stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__work_order_stage
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__work_order_stage
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Stage"
+msgstr "Етап"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__standard_time
+msgid "Standard Time (h)"
+msgstr "Норма часу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__start_maintenance_date
+msgid "Start Maintenance Date"
+msgstr "Дата початку ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_history__start_plan_schedule_date
+msgid "Start Plan Schedule Date"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__start_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__start_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule_report__start_schedule_date
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request_schedule__start_schedule_date
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Start Schedule Date"
+msgstr "Дата початку планування плана-графіка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_tree
+msgid "Start replaning date"
+msgstr "Переплановано з дати"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "Start replanning date can't be before today."
+msgstr "Дата початку перепланування не може бути раніше сьогоднішньої."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_tree
+msgid "Start schedule date"
+msgstr "Початок планування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__state
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__equipment_id_stage_id
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_search
+msgid "Status"
+msgstr "Статус"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__activity_state
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_state
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__sub_requests_count
+msgid "Sub Request"
+msgstr "Дочірні заявки"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.equipment_request_view_form__base_maintenance
+msgid "Sub requests"
+msgstr "Дочірні заявки"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_kanban_hlibodar_ext
+msgid "Sub requests count -"
+msgstr "Кількість субзаявок -"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "Submit for approval"
+msgstr "Передати на затвердження"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_kind.py:0
+#, python-format
+msgid "Such lower kind already exists."
+msgstr "Даний вид То нижнього рівня вже існує."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__plan_supplies_material_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__plan_supplies_material_line_ids
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Supplies and Material"
+msgstr "Витратні матеріали"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__plan_supplies_material_line_ids
+msgid "Supplies and Materials"
+msgstr "Витратні матеріали"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_request_rel__supply_material_planned_cost
+msgid "Supply Material Planned Cost"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "TMC"
+msgstr "ТМЦ"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__tmc_actual_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__tmc_actual_cost
+msgid "TMC Actual Cost"
+msgstr "Фактична вартість ТМЦ"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_tmc_plan_actual_report
+msgid "TMC Plan Actual Report"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "TMC Update Line buttons"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__defective_act__state__3_to_request
+msgid "TO Request Created"
+msgstr "Створено заявку на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__maintenance_team_id
+msgid "Team"
+msgstr "Команда"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__eq_technological_position_id
+msgid "Technological Position"
+msgstr "Технологічна позиція"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid ""
+"The intervals in the related maintenance tasks are not multiples. \n"
+"\n"
+"(id=%(plan1_id)s) %(plan1_name)s,\n"
+"(id=%(plan2_id)s) %(plan2_name)s"
+msgstr ""
+"Частоти у відповідних ТО не є кратними. \n"
+"\n"
+"(id=%(plan1_id)s) %(plan1_name)s,\n"
+"(id=%(plan2_id)s) %(plan2_name)s"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid ""
+"The maintenance interval must be a multiple of the lower maintenance interval."
+msgstr "Частота ТО повинна бути кратною нижчому ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_equipment.py:0
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "There are requests with ids"
+msgstr "Заявки на ТО з ID"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_equipment.py:0
+#, python-format
+msgid "There is no scheduled maintenance plan for replanning."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid ""
+"This employee does not have created user! You cannot create activity for him"
+msgstr ""
+"Для цього співробітника не створено користувача, тому ви не можете створити "
+"дію для нього."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "This month"
+msgstr "Цього місяця"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "This week"
+msgstr "Цього тижня"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "This year"
+msgstr "Цього року"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "To Actuation"
+msgstr "Актувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "To Formed"
+msgstr "Сформувати"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__today
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Today"
+msgstr "Сьогодні"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_schedule_report_view_search
+msgid "Today Requests"
+msgstr "Заявки на ТО на сьогодні"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Tomorrow"
+msgstr "Завтра"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_equipment__plan_tools_eqp_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__plan_tools_eqp_line_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__plan_tools_eqp_line_ids
+msgid "Tools and Equipment"
+msgstr "Інструменти та техніка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_request_view_form__maintenance
+msgid "Total"
+msgstr "Всього"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__total_actual_cost
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_schedule_report__total_actual_cost
+msgid "Total Actual Cost"
+msgstr "Загальна фактично витрачена сума"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Trailing 1 month"
+msgstr "Останній місяць"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Trailing 12 months"
+msgstr "Останні 12 місяців"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Trailing weeks"
+msgstr "Останні тижні"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__type
+msgid "Type"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__activity_exception_decoration
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__activity_exception_decoration
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_under_revision_comment_wizard
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_under_revision_comment
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.under_revision_comment_wizard_view
+msgid "Under Revision Comment"
+msgstr "Коментар для доопрацювання"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__stage__under_approval
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_search
+msgid "Under approval"
+msgstr "На затвердженні"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__stage__under_revision
+msgid "Under revision"
+msgstr "На доопрацюванні"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_log__measurable_indicator_uom_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_component_line__product_uom
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__product_uom
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__product_uom
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__product_uom
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_tmc_plan_actual_report__product_uom_id
+msgid "Unit of Measure"
+msgstr "Одиниця виміру"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "Unsupported search operation"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hl_product_planned_costs_tree
+msgid "Uom"
+msgstr "Од. вимір."
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/plan_hlibodar_line.py:0
+#, python-format
+msgid "Uom doesn't match any product uom for \"%s\"."
+msgstr "Од. вимір. не співпадає з жодною од. вимір. товару \"%s\"."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Update from lower plan"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Update from map"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_kind_view_tree_hlibodar
+msgid "Update hierarchy lines all plans"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Update hierarchy on higher plans"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Used (actual)"
+msgstr "Використано (факт)"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__valid_delay_interval
+msgid "Valid Delay Interval"
+msgstr "Допустима затримка"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan__valid_delay_interval_step
+msgid "Valid Delay Interval Step"
+msgstr "Допустима затримка (міра)"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid ""
+"Valid delay interval * valid delay interval step must be less than interval * "
+"interval step."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan.py:0
+#, python-format
+msgid "Valid delay interval must be greater than or equal to zero."
+msgstr "Допустима затримка повинна бути не менше нуля."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.hr_equipment_view_form_inherit3
+msgid "View Logs"
+msgstr "Переглянути історію змін"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.view_defective_act_form
+msgid "View TO Request"
+msgstr "Переглянути заявку на ТО"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_defective_act__website_message_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__website_message_ids
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_defective_act__website_message_ids
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_plan_schedule__website_message_ids
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_work_order__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan__valid_delay_interval_step__week
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__planning_step__week
+msgid "Week(s)"
+msgstr "Тижнів"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+msgid "Without Contractors Requests"
+msgstr "Без підрядника"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_work_order
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_actuation_check_data__work_order_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_equipment_indicators_line__work_order_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__work_order_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_request__work_order_count
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_operation_line__work_order_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__work_order_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__work_order_id
+#, python-format
+msgid "Work Order"
+msgstr "Наряд на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order__work_order_number
+msgid "Work Order Number"
+msgstr "Номер акту"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_work_order_operation_line
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_line__work_order_operation_line_id
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_work_order_tmc_supplies_material_line__work_order_operation_line_id
+msgid "Work Order Operation Line"
+msgstr "Операції наряду на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Work Order Operations"
+msgstr "Операції наряду на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Work Order Search"
+msgstr "Наряд на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_work_order_tmc_line
+msgid "Work Order TMC Line"
+msgstr "Замовлення на ТМЦ"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_work_order_tmc_supplies_material_line
+msgid "Work Order TMC Supplies Material Line"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.work_order_action
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.work_order_action_executor
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.work_order_menu
+#: model:ir.ui.menu,name:hlibodar_maintenance_plan_ext.work_order_menu_executor
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+#, python-format
+msgid "Work Orders"
+msgstr "Наряди на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Work completion report"
+msgstr "Акт виконаних робіт"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_form
+msgid "Work order report"
+msgstr "Наряд на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.equipment_request_view_form__base_maintenance
+msgid "Work orders"
+msgstr "Наряди на роботу"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.server,name:hlibodar_maintenance_plan_ext.maintenance_requests_reminder_cron_ir_actions_server
+msgid "Workflow: Request reminder"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+msgid "Working"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,field_description:hlibodar_maintenance_plan_ext.field_maintenance_team__resource_calendar_id
+msgid "Working Hours"
+msgstr "Робочі години"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid "Would you like to finish actuation anyway?"
+msgstr "Все одно завершити актування?"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields.selection,name:hlibodar_maintenance_plan_ext.selection__maintenance_plan_schedule__planning_step__year
+msgid "Year(s)"
+msgstr "Років"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_request_view_search_inherit_hlibodar
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.work_order_view_search
+msgid "Yesterday"
+msgstr "Вчора"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order_tmc_supplies_material_line.py:0
+#, python-format
+msgid "You can not delete Supplies Material TMC Line!"
+msgstr "Ви не можете видаляти Витратні матеріали!"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order_tmc_line.py:0
+#, python-format
+msgid "You can not delete TMC Line!"
+msgstr "Ви не можете видаляти ТМЦ!"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order_operation_line.py:0
+#, python-format
+msgid "You can not delete operation on this stage!"
+msgstr "Ви не можете видаляти операції на цьому етапі!"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid ""
+"You cannot perform this operation because one or more child maintenance "
+"requests are not in the 'Done' stage"
+msgstr ""
+"Неможливо перевести операцію в даний статус через те, що дочірні заявки не в "
+"статусі 'Виконано'"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_request.py:0
+#, python-format
+msgid "You have not completed this request"
+msgstr "Ви не виконали цю заявку на ТО!"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/work_order.py:0
+#, python-format
+msgid "You should set actual cost works."
+msgstr "Вам необхідно вказати фактичну вартість виконаних операцій."
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.act_window,name:hlibodar_maintenance_plan_ext.action_maintenance_equipment_open_new
+msgid "create.new.maintenance.plan"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_schedule_view_form
+msgid "e.g. 2025 Maintenance Schedule"
+msgstr "Напр. 2025 план-графік"
+
+#. module: hlibodar_maintenance_plan_ext
+#. odoo-python
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_equipment.py:0
+#: code:addons/hlibodar_maintenance_plan_ext/models/maintenance_plan_schedule.py:0
+#, python-format
+msgid "for this period"
+msgstr " вже існують на цей період"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model,name:hlibodar_maintenance_plan_ext.model_hd_report_utils_abstract
+msgid "hd.report.utils.abstract"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_maintenance_operation_line__original_maintenance_plan_id
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_component_line__original_maintenance_plan_id
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_hlibodar_line__original_maintenance_plan_id
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_supplies_material_line__original_maintenance_plan_id
+#: model:ir.model.fields,help:hlibodar_maintenance_plan_ext.field_plan_tools_equipment_line__original_maintenance_plan_id
+msgid "is used only for hierarchy in plans - don't use it in maintenance request"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_form_inherit_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.maintenance_plan_view_search_inherit_ext
+msgid "maintenance plans"
+msgstr "Нормативне обслуговування"
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,print_report_name:hlibodar_maintenance_plan_ext.request_for_release_of_goods_action_report
+#: model:ir.actions.report,print_report_name:hlibodar_maintenance_plan_ext.request_for_return_of_goods_action_report
+#: model:ir.actions.report,print_report_name:hlibodar_maintenance_plan_ext.request_for_writeoff_of_goods_action_report
+#: model:ir.actions.report,print_report_name:hlibodar_maintenance_plan_ext.work_completion_action_report
+#: model:ir.actions.report,print_report_name:hlibodar_maintenance_plan_ext.work_order_action_report
+msgid "object.name"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Ідентифікаційний код ЄДРПОУ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Інвентарний номер"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "АКТ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,name:hlibodar_maintenance_plan_ext.work_completion_action_report
+msgid "Акт виконаних робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Бригада 3 Хлебный цех ЗХЗ №5"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "ВИКОНАВЦІ РЕМОНТНИХ РОБІТ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "ВСЬОГО:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Вартість"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Виконавець, ПІБ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Виконавець:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Використані такі матеріали та комплектуючі:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,name:hlibodar_maintenance_plan_ext.request_for_release_of_goods_action_report
+msgid "Вимога на відпуск ТМЦ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Вимога-накладна № 100806 від 01 вересня 2023"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,name:hlibodar_maintenance_plan_ext.request_for_return_of_goods_action_report
+msgid "Вимоги на повернення ТМЦ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Всього відпущено"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Відвантажив"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Відповідальний виконавець робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Відповідальний виконавець робіт, ПІП"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Відповідальний керівник робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Відпуск"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Відпуск дозволив"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Голова комісії:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Головний бухгалтер"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Для виконання робіт було залучено:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "До"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,name:hlibodar_maintenance_plan_ext.request_for_writeoff_of_goods_action_report
+msgid "Документ на списання ТМЦ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Допускаючий до робіт, ПІП"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Закінчення робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Замовник:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Затверджена наказом Мінстату"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Заходи безпеки виконані, персонал проінструктований, роботи дозволені"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Звітний період"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Здав(відпустив)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Кваліфікація"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Код"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Код за УКУД"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Коментар"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Кому"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Кореспондуючий рахунок"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Кількість"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Масло світле"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Матеріал"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Матеріальні цінності"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Місць"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "НАКЛАДНА-ВИМОГА"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Найменування"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Найменування робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model:ir.actions.report,name:hlibodar_maintenance_plan_ext.work_order_action_report
+msgid "Наряд на виконання робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Наряд-допуск закритий о ________________ год. \"___\"________ 20__ р."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Номер"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Номер документа"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Номер паспорта"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Норма / факт часу"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Об'єкт ремонту:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Одиниця виміру"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Організація:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Отримав"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "ПІП співробітника"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "ПЕРЕЛІК РОБІТ ("
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "ПРИЙНЯТТЯ ВИКОНАНИХ РОБІТ"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Пакет  Тостовий хліб різ.0,45 . 205(40+40)*430+30 5х/з"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid ""
+"Перераховані вище послуги виконані повністю і в строк. Замовник претензій щодо "
+"обсягу, якості та термінів надання\n"
+"                                        послуг не має."
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Порядковий номер запису за складською картотекою"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Початок робіт"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Представник виконавця"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Представник замовника"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Прийняв (одержав)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Примітка"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Підрозділ:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Підстава"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Підстава:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Рахунок списання:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Робота"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid ""
+"Робота повністю закінчена, інструменти та пристрої прибрані, персонал виведений"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_order
+msgid "Роботи закінчені, робоче місце прибрано, персонал виведено"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Склад:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Стаття витрат:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Стрічка кліпсаторна"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Сума"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Сума,"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "ТДВ \"Запорізький хлібозавод №5\""
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Типова форма № М-11"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Товар"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Тостовий хліб , 0,450"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "України від 21.06.96 р. № 193"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Усього надано послуг на суму:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Фактичний час"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "Хлебный цех ЗХЗ №5"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Ціна"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_work_completion
+msgid "Час роботи (годин)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "Через кого"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods
+msgid "Члени комісії:"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "виду операції"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid ""
+"відправ-<br/>\n"
+"                                        лено (належить відпустити, затребувано)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "відправника"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "кг"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "код"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "код аналітичного обліку"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "на відпуск (внутрішнє переміщення) матеріалів"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "найменування"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid ""
+"найменування,<br/>\n"
+"                                         сорт, розмір, марка"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "найменувань, на суму"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid ""
+"номен-<br/>\n"
+"                                        клатурний номер"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "одержувача"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "прийнято (відпущено)"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_release_of_goods
+msgid "рахунок, субрахунок"
+msgstr ""
+
+#. module: hlibodar_maintenance_plan_ext
+#: model_terms:ir.ui.view,arch_db:hlibodar_maintenance_plan_ext.report_request_for_return_of_goods
+msgid "шт"
+msgstr ""

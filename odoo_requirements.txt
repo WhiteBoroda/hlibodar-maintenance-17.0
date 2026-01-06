@@ -1,0 +1,15 @@
+--github OCA/maintenance
+--github OCA/reporting-engine -m report_xlsx
+
+--repo git@gitlab.crnd.pro:hlibodar/hlibodar
+--repo git@gitlab.crnd.pro:hlibodar/hlibodar-hr
+--repo git@gitlab.crnd.pro:kitworks/projects/account
+--github crnd-inc/crnd-web
+
+--repo git@gitlab.crnd.pro:hlibodar/hlibodar-account
+--repo git@gitlab.crnd.pro:hlibodar/self-erp-addons
+--github OCA/product-attribute -m uom_category_active
+
+--repo git@gitlab.crnd.pro:hlibodar/enterprise-addons
+
+--odoo-app easy_timepicker_widget

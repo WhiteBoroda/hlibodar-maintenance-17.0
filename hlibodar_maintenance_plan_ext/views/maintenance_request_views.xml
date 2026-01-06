@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="hr_equipment_request_view_form__maintenance" model="ir.ui.view">
+        <field name="name">hr.equipment.request.view.form.inherit.maintenance</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_form"/>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+<!--            <xpath expr="//div[@name='button_box']" position="after">-->
+<!--                <widget name="web_ribbon" title="Archived" bg_color="bg-danger" attrs="{'invisible': [('archive', '=', False)]}"/>-->
+<!--            </xpath>-->
+            <button name="archive_equipment_request" position="after">
+                <button string="Create Work Orders" name="action_create_work_orders" type="object"
+                        invisible="stage_id not in [%(hlibodar_data.planned)d, %(hlibodar_data.in_work)d] or archive"
+                        class="btn-primary"/>
+                <button name="create_sub_request" type="object" class="btn-info"
+                        string="Create Sub Request for Maintenance"
+                        invisible="stage_id not in [%(hlibodar_data.in_work)d]"/>
+
+                <button string="Plan" name="action_plan" type="object"
+                        invisible="not (stage_id == %(hlibodar_data.draft)d or (stage_id == %(hlibodar_data.in_work)d and work_order_count == 0)) or archive"/>
+                <button string="In Work" name="action_in_work" type="object" invisible="1"/>
+                <button string="Done" name="action_done" type="object" invisible="stage_id not in [%(hlibodar_data.in_work)d] or archive"/>
+                <button string="Cancel"
+                        name="show_confirmation"
+                        type="object"
+                        invisible="
+                            archive
+                            or stage_id not in [%(hlibodar_data.planned)d, %(hlibodar_data.in_work)d]
+                            or (stage_id == %(hlibodar_data.in_work)d and work_order_count > 0)"/>
+                <field name="work_order_count" invisible="1"/>
+            </button>
+            <button name="reset_equipment_request" position="replace">
+                <field name="equipment_id_stage_id" invisible="1"/>
+                <button string="Reopen Request" name="reset_equipment_request" type="object"
+                        invisible="not archive or maintenance_type == 'preventive' or equipment_id_stage_id in [%(hlibodar_maintenance_ext.out_of_service)d]"/>
+            </button>
+
+            <xpath expr="//header" position="inside">
+
+
+
+            </xpath>
+            <xpath expr="//button[@name='archive_equipment_request']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+
+            <!-- <button name="reset_equipment_request" position="attributes">
+                <attribute name="attrs">{'invisible': ['|', '|', ('archive', '=', False), ('maintenance_type', '=', 'preventive'), ('equipment_id_stage_id', 'in', [%(hlibodar_maintenance_ext.out_of_service)d])]}</attribute>
+            </button>  -->
+            <field name="name" position="attributes">
+<!--                <attribute name="readonly">(-->
+<!--                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]-->
+<!--                    or archive-->
+<!--                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))-->
+<!--                </attribute>-->
+                <attribute name="readonly">1</attribute>
+                <attribute name="force_save">1</attribute>
+            </field>
+            <field name="employee_id" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <field name="equipment_id" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or maintenance_type == 'preventive')
+                </attribute>
+                <attribute name="required">1</attribute>
+            </field>
+            <field name="maintenance_type" position="attributes">
+<!--                <attribute name="readonly">(-->
+<!--                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]-->
+<!--                    or archive-->
+<!--                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))-->
+<!--                </attribute>-->
+                <attribute name="readonly">1</attribute>
+            </field>
+            <field name="duration" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <field name="schedule_date" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d, %(hlibodar_data.planned)d] and maintenance_type == 'preventive'))
+                </attribute>
+                <attribute name="required">1</attribute>
+            </field>
+            <field name="maintenance_team_id" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d, %(hlibodar_data.planned)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <field name="priority" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <field name="email_cc" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <xpath expr="//group/group/field[@name='company_id']" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or maintenance_type == 'preventive')
+                </attribute>
+            </xpath>
+            <!-- <field name="company_id" position="attributes">
+                <attribute name="attrs">{'readonly':['|', '|', ('stage_id', 'in', [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]), ('archive', '=', True), '&amp;', ('stage_id', 'not in', [%(hlibodar_data.draft)d,]), ('maintenance_type', '=', 'preventive')]}</attribute>
+            </field> -->
+            <field name="kanban_state" position="attributes">
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+            <field name="stage_id" position="attributes">
+                <!--idk why, but on dev instance readonly don't help to make it un-clickable-->
+                <!--<attribute name="readonly">1</attribute>-->
+                <attribute name="options">{}</attribute>
+            </field>
+            <field name="user_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <xpath expr="//label[@for='recurring_maintenance']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//div[field[@name='recurring_maintenance']]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//label[@for='repeat_interval']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//div[field[@name='repeat_interval']]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <field name="email_cc" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+
+            <xpath expr="//sheet/group" position="inside">
+<!--                These 3 groups will be populated using inheritance to be able to move already existing fields inside them-->
+                <group string="General" name="general" class="o_hd_inner_group_grid_extended"/>
+                <group string="Planning" name="planning" class="o_hd_inner_group_grid_extended"/>
+                <group string="Executors" name="executors" class="o_hd_inner_group_grid_extended"/>
+
+                <group string="Expenses" name="expenses">
+                    <group string="Planned">
+                        <field name="contractor_planned_execution_cost" string="Contractor" readonly="1"/>
+                        <field name="components_planned_cost" string="Components" readonly="1"/>
+                        <field name="supply_material_planned_cost" string="Materials" readonly="1"/>
+                        <hr colspan="2" class="mt-0 mb-0"/>
+                        <field name="total_planned_cost" string="Total" readonly="1"/>
+                    </group>
+
+                    <group string="Actual">
+                        <field name="operation_actual_cost_works" string="Operations" readonly="1"/>
+                        <field name="tmc_actual_cost" string="TMC" readonly="1"/>
+                        <separator style="margin-top: 0.5rem !important; margin-bottom: 0.5rem !important;"/>
+                        <hr colspan="2" class="mt-0 mb-0"/>
+                        <field name="total_actual_cost" string="Total" readonly="1"/>
+                    </group>
+                </group>
+            </xpath>
+            <xpath expr="//sheet/group/group[1]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//sheet/group/group[2]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+
+            <group name="general" position="inside">
+                <field name="equipment_id" position="move"/>
+                <xpath expr="//group/group/field[@name='category_id']" position="move"/>
+                <field name="employee_id" position="move"/>
+                <field name="maintenance_type" position="move"/>
+                <field name="priority" position="move"/>
+            </group>
+
+            <group name="planning" position="inside">
+                <field name="request_date" position="move"/>
+                <field name="schedule_date" position="move"/>
+                <xpath expr="//label[@for='duration']" position="move"/>
+                <xpath expr="//div[field[@name='duration']]" position="move"/>
+                <field name="maintenance_type" invisible="1" readonly="1"/>
+                <field name="defect_description"
+                       invisible="maintenance_type == 'preventive'"
+                       readonly="
+                           stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                           or archive
+                           or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive')"
+                       required="maintenance_type == 'corrective'"/>
+                <field name="major_maintenance_type" invisible="maintenance_type == 'corrective'"/>
+            </group>
+
+            <group name="executors" position="inside">
+                <field name="maintenance_team_id" position="move"/>
+                <xpath expr="//group/group/field[@name='company_id']" position="move"/>
+                <field name="department_ids" widget="many2many_tags"/>
+                <field name="responsible_employee_ids" widget="many2many_tags"/>
+                <field name="is_involvement_of_contractors"/>
+                <field name="contractor_ids" widget="many2many_tags"/>
+            </group>
+
+            <xpath expr="//notebook[last()]">
+                <field name="maintenance_plan_id" invisible="1"/>
+                <page name="operation" string="Maintenance operations">
+                    <button name="action_recalculate_qualifications" type="object"
+                            string="Recalculate qualifications"
+                            class="btn-primary" icon="fa-wrench"
+                            context="{
+                                'default_equipment_id': id,
+                                'maintenance_team_id': maintenance_team_id,
+                                'company_id': company_id
+                            }"/>
+                    <span class="ms-2" style="font-size: 1.25rem; font-weight: bold; color: red;">
+                        &lt;&lt;&lt; Don't forget to update qualifications after departments changes
+                    </span>
+
+                    <field name="maintenance_operation_line_ids"
+                           invisible="archive or not (stage_id in [%(hlibodar_data.draft)d] or (stage_id in [%(hlibodar_data.planned)d] and maintenance_type == 'corrective'))">
+                        <tree editable="bottom" delete="1" create="true">
+                            <field name="is_m_o_line_done" readonly="True" nolabel="True"/>
+                            <field name="operation_id" readonly="id" options="{'no_create': True}"/>
+<!--                            <field name="original_maintenance_kind_id" string="Original kind"-->
+<!--                                   column_invisible="parent.maintenance_type == 'corrective'"/>-->
+                            <field name="qualification_ids" widget="many2many_tags" options="{'no_create': True}" optional="hide"/>
+                            <field name="department_id_domain" column_invisible="1"/>
+                            <field name="department_id" domain="department_id_domain" options="{'no_create': True}"
+                                   optional="show"/>
+                            <field name="duration" widget="float_time"/>
+                            <field name="actual_duration" widget="float_time" readonly="1" optional="hide"/>
+                            <field name="actual_execution_cost" readonly="1" optional="hide"/>
+                            <field name="need_contractor"/>
+                            <field name="product_id" invisible="not need_contractor" options="{'no_create': True}"/>
+                            <field name="domain_contractor_ids" column_invisible="True"/>
+                            <field name="contractor_id" domain="[('id', 'in', domain_contractor_ids)]"
+                                   options="{'no_create': True}" invisible="not need_contractor" optional="show"/>
+                            <field name="planned_execution_cost" invisible="not need_contractor"/>
+                        </tree>
+                    </field>
+
+                    <field name="maintenance_operation_line_ids"
+                           invisible="(stage_id in [%(hlibodar_data.draft)d] or (stage_id in [%(hlibodar_data.planned)d] and maintenance_type == 'corrective'))"
+                           readonly="not (stage_id in [%(hlibodar_data.planned)d] and maintenance_type == 'preventive')"
+                           options="{'no_create': True}">
+                        <tree editable="bottom" delete="0" create="false">
+                            <field name="is_m_o_line_done" readonly="True" nolabel="True" />
+                            <field name="operation_id" readonly="id" options="{'no_create': True}"/>
+<!--                            <field name="original_maintenance_kind_id" string="Original kind"-->
+<!--                                   column_invisible="parent.maintenance_type == 'corrective'"/>-->
+                            <field name="qualification_ids" widget="many2many_tags" options="{'no_create': True}"
+                                   readonly="1" optional="hide"/>
+                            <field name="department_id_domain" column_invisible="1"/>
+                            <field name="department_id" domain="department_id_domain" options="{'no_create': True}"
+                                   optional="show"/>
+                            <field name="duration" widget="float_time" readonly="1"/>
+                            <field name="actual_duration" widget="float_time" readonly="1" optional="hide"/>
+                            <field name="actual_execution_cost" readonly="1" optional="hide"/>
+                            <field name="need_contractor"/>
+                            <field name="product_id" invisible="not need_contractor" options="{'no_create': True}"/>
+                            <field name="domain_contractor_ids" column_invisible="True"/>
+                            <field name="contractor_id" domain="[('id', 'in', domain_contractor_ids)]"
+                                   options="{'no_create': True}" invisible="not need_contractor" optional="show"/>
+                            <field name="planned_execution_cost" invisible="not need_contractor" readonly="1"/>
+                        </tree>
+                    </field>
+                </page>
+
+                <page string="Components" name="components">
+                    <field name="plan_component_lines_product_bl_domain" invisible="1"/>
+                    <field name="plan_component_line_ids"
+                           readonly="
+                               stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                               or archive
+                               or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive')">
+                        <tree editable="bottom">
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" options="{'no_create': True}"
+                                   domain="[
+                                       ('id', 'not in', parent.plan_component_lines_product_bl_domain),
+                                       ('type', 'in', ['consu', 'product']),
+                                   ]"/>
+                            <field name="quantity"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" domain="product_uom_domain"/>
+                            <field name="planned_cost" readonly="1" force_save="1"/>
+
+                            <field name="original_maintenance_kind_id" string="Original kind"
+                                   column_invisible="parent.maintenance_type == 'corrective'"/>
+                            <field name="maintenance_map_id" readonly="1" optional="hide"/>
+                            <field name="operation_id" readonly="1" optional="hide"/>
+                        </tree>
+                    </field>
+                </page>
+                <page string="Supplies and Material" name="supplies_material">
+                    <field name="plan_materials_lines_product_bl_domain" invisible="1"/>
+                    <field name="plan_supplies_material_line_ids"
+                           readonly="
+                               stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                               or archive
+                               or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive')">
+                        <tree editable="bottom">
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" options="{'no_create': True}"
+                                   domain="[
+                                       ('id', 'not in', parent.plan_materials_lines_product_bl_domain),
+                                       ('type', 'in', ['consu', 'product']),
+                                   ]"/>
+                            <field name="quantity"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" domain="product_uom_domain"/>
+                            <field name="planned_cost" readonly="1" force_save="1"/>
+
+                            <field name="original_maintenance_kind_id" string="Original kind"
+                                   column_invisible="parent.maintenance_type == 'corrective'"/>
+                            <field name="maintenance_map_id" readonly="1" optional="hide"/>
+                            <field name="operation_id" readonly="1" optional="hide"/>
+                        </tree>
+                    </field>
+                </page>
+<!--                <page string="Tools and Equipments" name="tools_equipment">-->
+<!--                    <field name="plan_tools_eqp_line_ids"-->
+<!--                           readonly="-->
+<!--                               maintenance_plan_id-->
+<!--                               or stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]-->
+<!--                               or archive"-->
+<!--                           options="{'no_open': True}" context="{'default_res_model': 'maintenance.request'}">-->
+<!--                        <tree editable="bottom">-->
+<!--                            <field name="product_categ_id" column_invisible="1" readonly="parent.maintenance_plan_id"/>-->
+<!--                            <field name="product_id" readonly="parent.maintenance_plan_id"  options="{'no_create': True}"-->
+<!--                                   domain="[-->
+<!--                                       ('id', 'not in', parent.plan_materials_lines_product_bl_domain),-->
+<!--                                       ('type', 'in', ['consu', 'product']),-->
+<!--                                   ]"/>-->
+<!--                            <field name="quantity" readonly="parent.maintenance_plan_id"/>-->
+<!--                            <field name="product_uom_domain" column_invisible="1"/>-->
+<!--                            <field name="product_uom" readonly="parent.maintenance_plan_id"-->
+<!--                                   domain="product_uom_domain"/>-->
+<!--                            <field name="planned_cost" readonly="1" force_save="1"/>-->
+<!--                            <field name="maintenance_map_id" readonly="1"/>-->
+<!--                            <field name="operation_id" readonly="1"/>-->
+<!--                            &lt;!&ndash; <field name="res_model" column_invisible="1"/> &ndash;&gt;-->
+<!--                        </tree>-->
+<!--                    </field>-->
+<!--                </page>-->
+            </xpath>
+        </field>
+    </record>
+
+    <record id="equipment_request_view_form__base_maintenance" model="ir.ui.view">
+        <field name="name">equipment.request.form.inherit.base_maintenance</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="base_maintenance.equipment_request_view_form"/>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('oe_button_box')]" position="inside">
+                <button name="action_open_maintenance_plan" type="object"
+                        string="Maintenance Plan"
+                        class="oe_stat_button" icon="fa-cogs"/>
+                <button name="view_work_orders" class="oe_stat_button" type="object" icon="fa-pencil-square-o"
+                         invisible="work_order_count == 0">
+                    <field name="work_order_count" widget="statinfo" string="Work orders"/>
+                </button>
+                <button name="view_sub_maintenance_requests" class="oe_stat_button" type="object" icon="fa-pencil-square-o"
+                        invisible="sub_requests_count == 0">
+                    <field name="sub_requests_count" widget="statinfo" string="Sub requests"/>
+                </button>
+
+                <field name="parent_id" invisible="1"/>
+                <field name="child_ids" invisible="1"/>
+                <button name="view_parent_maintenance_request" class="oe_stat_button" type="object" icon="fa-pencil-square-o"
+                        invisible="not parent_id" string="Parent request">
+                </button>
+            </xpath>
+
+            <xpath expr="//notebook[last()]">
+                <page name="description_page" position="move"/>
+                <xpath expr="//page[group[field[@name='instruction_type']]]" position="move"/>
+            </xpath>
+
+<!--            <xpath expr="//page[notebook[@colspan='2']]" position="attributes">-->
+<!--                <attribute name="invisible">1</attribute>-->
+<!--            </xpath>-->
+        </field>
+    </record>
+
+    <record id="hlibodar_hr_equipment_request_view_form_inherit"  model="ir.ui.view" >
+        <field name="name">hlibodar_hr_equipment_request_view_form_inherit</field>
+        <field name="inherit_id" ref="maintenance_plan.hr_equipment_request_view_form"/>
+        <field name="model">maintenance.request</field>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group name="invisible" style="display:none">
+                    <field name="maintenance_type" invisible="1"/>
+                </group>
+            </xpath>
+
+            <field name="major_maintenance_type" position="before">
+                <field name="maintenance_kind_id" position="move"/>
+            </field>
+            <field name="maintenance_kind_id" position="attributes">
+                <attribute name="invisible">maintenance_type == 'corrective'</attribute>
+                <attribute name="readonly">(
+                    stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d]
+                    or archive
+                    or (stage_id not in [%(hlibodar_data.draft)d] and maintenance_type == 'preventive'))
+                </attribute>
+            </field>
+
+            <xpath expr="//page[field[@name='note']]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+        </field>
+    </record>
+
+
+    <record id="hr_equipment_request_view_pivot_hlibodar" model="ir.ui.view">
+        <field name="name">maintenance.request.view.pivot.hlibodar</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_pivot"/>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+<!--            <xpath expr="//pivot" position="inside">-->
+<!--                <field name="request_date" interval="month" type="col"/>-->
+<!--                <field name="request_date" interval="week"/>-->
+<!--                <field name="contractor_planned_execution_cost" string="Contractor" type="measure"/>-->
+<!--                <field name="components_planned_cost" string="Components" type="measure"/>-->
+<!--                <field name="supply_material_planned_cost" string="S.Material" type="measure"/>-->
+<!--                <field name="total_planned_cost" string="Total cost" type="measure"/>-->
+<!--                <field name="operation_actual_cost_works" type="measure"/>-->
+<!--                <field name="tmc_actual_cost" type="measure"/>-->
+<!--                <field name="total_actual_cost" type="measure"/>-->
+<!--                <field name="operation_actual_cost_works" readonly="1"/>-->
+<!--                <field name="tmc_actual_cost" readonly="1"/>-->
+<!--                <field name="total_actual_cost" readonly="1"/>-->
+<!--                <field name="major_maintenance_type" type="row"/>-->
+<!--                <field name="equipment_category_id" type="row"/>-->
+<!--                <field name="equipment_id" type="row"/>-->
+<!--                <field name="maintenance_kind_id" type="row"/>-->
+<!--            </xpath>-->
+
+            <xpath expr="//pivot" position="replace">
+                <pivot>
+                    <field name="company_id" type="row"/>
+                    <field name="maintenance_type" type="row"/>
+                    <field name="maintenance_kind_id" type="row"/>
+
+                    <field name="stage_id" type="col"/>
+                </pivot>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_equipment_request_view_kanban_hlibodar_ext" model="ir.ui.view">
+        <field name="name">equipment.request.kanban.hlibodar.ext</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_kanban"/>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <xpath expr="//templates/t[@t-name='kanban-tooltip']" position="replace"/>
+
+            <field name="activity_state" position="after">
+                 <field name="sub_requests_count"/>
+            </field>
+            <xpath expr="//div[hasclass('o_kanban_record_body')]" position="inside">
+                <span>
+                    Sub requests count - <field name="sub_requests_count" style="color: purple; font-weight: bold;"/>
+                </span>
+            </xpath>
+
+            <field name="stage_id" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="hr_equipment_request_view_tree_hlibodar_ext" model="ir.ui.view">
+        <field name="name">equipment.request.tree.hlibodar.ext</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_tree"/>
+        <field name="arch" type="xml">
+           <!-- <field name="maintenance_team_id" position="attributes">
+               <attribute name="invisible">1</attribute>
+           </field> -->
+            <field name="name" position="before">
+                <field name="sequence" widget="handle"/>
+            </field>
+            <field name="user_id" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+            <field name="request_date" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="category_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="stage_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="company_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="stage_id" position="after">
+                <field name="schedule_date"/>
+                <field name="responsible_employee_ids" widget="many2many_tags" optional="hide"/>
+                <field name="department_ids" widget="many2many_tags" optional="hide"/>
+                <field name="contractor_ids" widget="many2many_tags" optional="hide"/>
+                <field name="is_involvement_of_contractors" invisible="0" string="Contractor" optional="hide"/>
+                <field name="major_maintenance_type" invisible="0" optional="hide"/>
+                <field name="contractor_planned_execution_cost" readonly="1" optional="hide"/>
+                <field name="components_planned_cost" readonly="1" optional="hide"/>
+                <field name="supply_material_planned_cost" readonly="1" optional="hide"/>
+                <field name="total_planned_cost" readonly="1" optional="hide"/>
+                <field name="operation_actual_cost_works" readonly="1" optional="hide"/>
+                <field name="tmc_actual_cost" readonly="1" optional="hide"/>
+                <field name="total_actual_cost" readonly="1" optional="hide"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="hr_maintenance_request_view_tree_inherit_hr" model="ir.ui.view">
+        <field name="name">hr_maintenance_request_view_tree_inherit_hr</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="hr_maintenance.maintenance_request_view_tree_inherit_hr"/>
+        <field name="arch" type="xml">
+            <field name="employee_id" position="attributes">
+                <attribute name="optional">'hide'</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="maintenance_request_view_tree_from_schedule" model="ir.ui.view">
+        <field name="name">maintenance.request.view.tree.from.schedule</field>
+        <field name="model">maintenance.request</field>
+        <field name="arch" type="xml">
+            <tree create="0">
+                <field name="equipment_id" optional="show"/>
+                <field name="maintenance_kind_id" optional="show"/>
+                <field name="category_id" optional="hide"/>
+                <field name="major_maintenance_type" optional="hide"/>
+                <field name="id" optional="hide"/>
+                <field name="name" optional="hide"/>
+                <field name="request_date" optional="show"/>
+                <field name="components_planned_cost" string="Components cost" optional="show"/>
+                <field name="supply_material_planned_cost" string="Materials cost" optional="show"/>
+                <field name="contractor_planned_execution_cost" string="Contractor cost" optional="show"/>
+                <field name="total_planned_cost" string="Cost" optional="show"/>
+                <field name="close_date" optional="hide"/>
+                <field name="stage_id" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="maintenance_request_view_search_inherit_hlibodar" model="ir.ui.view">
+        <field name="name">maintenance.request.view.search.inherit.hlibodar</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_search"/>
+        <field name="arch" type="xml">
+
+            <!-- Hide fields -->
+            <field name="user_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <field name="owner_user_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <!-- <field name="maintenance_team_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field> -->
+            <!-- Hide fields -->
+
+            <!-- Hide Filters -->
+            <filter name="my_maintenances" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </filter>
+            <filter name="kanban_state_block" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </filter>
+            <xpath expr="//filter[@name='done'][2]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <filter name="high_priority" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </filter>
+            <filter name="unscheduled" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </filter>
+            <!-- Hide Filters -->
+
+            <!-- Add Fields -->
+            <xpath expr="//field[@name='equipment_id']" position="after">
+                <field name="company_id"/>
+                <field name='maintenance_kind_id'/>
+                <field name='major_maintenance_type'/>
+<!--                <field name="contractor_ids"/>-->
+<!--                <field name="department_ids"/>-->
+            </xpath>
+            <!-- Add Fields -->
+
+            <!-- Add Filters -->
+            <xpath expr="//filter[@name='unscheduled']" position="before">
+                <filter string="Draft" name="draft" domain="[('stage_id', '=', %(hlibodar_data.draft)d)]"/>
+                <filter string="Planned" name="planned" domain="[('stage_id', '!=', %(hlibodar_data.draft)d)]"/>
+                <separator/>
+                <filter string="Preventive" name="preventive" domain="[('maintenance_type', '=', 'preventive')]"/>
+                <filter string="Corrective" name="corrective" domain="[('maintenance_type', '=', 'corrective')]"/>
+                <separator/>
+                <filter string="Full Contractors Requests" name="is_involvement_of_contractors" domain="[('is_involvement_of_contractors', '=', 'full')]"/>
+                <filter string="Partly Contractors Requests" name="is_involvement_of_contractors" domain="[('is_involvement_of_contractors', '=', 'partly')]"/>
+                <filter string="Without Contractors Requests" name="is_involvement_of_contractors" domain="[('is_involvement_of_contractors', '=', 'no')]"/>
+                <separator/>
+                <filter string='Major Maintenance' name='major_maintenance_type_filter' domain="[('major_maintenance_type', '=', 'major')]"/>
+                <filter string='Current Maintenance' name='major_maintenance_type_filter' domain="[('major_maintenance_type', '=', 'current')]"/>
+                <separator/>
+                <filter string="Yesterday" name="filter_yesterday"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine((context_today() - relativedelta(days=1)), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', datetime.datetime.combine((context_today() - relativedelta(days=1)), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+                <filter string="Today" name="filter_today"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine(context_today(), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', (context_today() + relativedelta(hours=23, minutes=59, seconds=59)).to_utc()),
+                        ]"/>
+                <filter string="Tomorrow" name="filter_tomorrow"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine((context_today() + relativedelta(days=1)), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', datetime.datetime.combine((context_today() + relativedelta(days=1)), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+                <filter string="This week" name="filter_this_week"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine(context_today() + relativedelta(weeks=-1, days=1, weekday=0), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', datetime.datetime.combine(context_today() + relativedelta(days=1, weekday=-1), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+                <filter string="This month" name="filter_this_month"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine(context_today() + relativedelta(day=1), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', datetime.datetime.combine(context_today() + relativedelta(day=31), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+                <filter string="This year" name="filter_this_year"
+                        domain="[
+                            ('schedule_date', '>=', datetime.datetime.combine(context_today() + relativedelta(month=1, day=1), datetime.time(0,0,0)).to_utc()),
+                            ('schedule_date', '&lt;=', datetime.datetime.combine(context_today() + relativedelta(month=12, day=31), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+
+                <filter string="Trailing 12 months" name="completion_date_year" invisible="1" domain="[
+                        ('request_date', '>=', (datetime.datetime.combine(context_today() + relativedelta(days=-365), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S')),
+                        ('request_date', '&lt;=', (datetime.datetime.combine(context_today(), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S'))]"/>
+                <filter string="Trailing 1 month" name="completion_date_month" invisible="1" domain="[
+                        ('request_date', '>=', (datetime.datetime.combine(context_today() + relativedelta(days=-30), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S')),
+                        ('request_date', '&lt;=', (datetime.datetime.combine(context_today(), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S'))]"/>
+                <filter string="Trailing weeks" name="completion_date_week" invisible="1" domain="[
+                        ('request_date', '>=', (datetime.datetime.combine(context_today() + relativedelta(days=-14), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S')),
+                        ('request_date', '&lt;=', (datetime.datetime.combine(context_today(), datetime.time(0,0,0)).to_utc()).strftime('%Y-%m-%d %H:%M:%S'))]"/>
+                <separator/>
+            </xpath>
+            <!-- Add Filters -->
+
+            <!-- Add Group By -->
+            <xpath expr="//group//filter[@name='category']" position="after">
+                <filter string='Maintenance type' name="major_maintenance_type_group_by" domain="[]" context="{'group_by' : 'major_maintenance_type'}"/>
+                <filter string='Equipment' name="equipment_group_by" domain="[]" context="{'group_by' : 'equipment_id'}"/>
+                <filter string='Maintenance Kind' name="maintenance_kind_group_by" domain="[]" context="{'group_by' : 'maintenance_kind_id'}"/>
+                <filter string='Request Date' name="request_date_group_by" domain="[]" context="{'group_by' : 'request_date'}"/>
+                <filter string="Group by Department" name="department_group_by" domain="[]" context="{'group_by': 'department_ids'}"/>
+                <filter string="Group by Contrctor" name="department_group_by" domain="[]" context="{'group_by': 'contractor_ids'}"/>
+
+                <separator/>
+            </xpath>
+            <!-- Add Group By -->
+
+        </field>
+    </record>
+
+
+    <record id="maintenance_request_view_search_inherit_hr_hlibodar" model="ir.ui.view">
+        <field name="name">maintenance.request.view.search.inherit.hlibodar</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="hr_maintenance.maintenance_request_view_search_inherit_hr"/>
+        <field name="arch" type="xml">
+            <field name="employee_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="hr_equipment_view_calendar_inherit" model="ir.ui.view">
+        <field name="name">hlibodar_equipment_request_calendar_inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="priority" eval="100"/>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_calendar"/>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <calendar position="attributes">
+                <attribute name="color">maintenance_team_id</attribute>
+                <attribute name="mode">month</attribute>
+            </calendar>
+            <field name="user_id" position="replace">
+                <field name="equipment_id"/>
+                <field name="maintenance_kind_id" filters="1"/>
+                <field name="maintenance_team_id" filters="1"/>
+                <field name="stage_id" filters="1"/>
+                <field name="department_ids"/>
+                <!-- <field name="is_involvement_of_contractors"/> -->
+            </field>
+        </field>
+    </record>
+
+    <record id="maintenance.hr_equipment_request_action" model="ir.actions.act_window">
+        <field name="domain">[
+            ('is_preventive_idle','=', False),
+            '|',
+            ('is_schedule_active', '=', True),
+            ('maint_schedule_ids', '=', False)]
+        </field>
+        <field name="context">{
+            'default_user_id': uid,
+            'manual_create_stage_id': 'hlibodar_data.planned',
+            'search_default_todo': True,
+            'search_default_filter_today': 1,}
+        </field>
+    </record>
+
+    <record id="maintenance.hr_equipment_request_action_cal" model="ir.actions.act_window">
+        <field name="domain">[
+            ('is_preventive_idle','=', False),
+            '|',
+            ('is_schedule_active', '=', True),
+            ('maint_schedule_ids', '=', False)]
+        </field>
+        <field name="context">{
+            'search_default_active': True,
+            'search_default_todo': True,
+            'search_default_planned': True,}
+        </field>
+    </record>
+
+    <record id="maintenance.hr_equipment_request_action_link" model="ir.actions.act_window">
+        <field name="domain">[
+            ('is_preventive_idle','=', False),
+            '|',
+            ('is_schedule_active', '=', True),
+            ('maint_schedule_ids', '=', False)]
+        </field>
+        <field name="context">{
+            'search_default_category_id': [id],
+            'default_category_id': id,
+            'manual_create_stage_id': 'hlibodar_data.planned',}
+        </field>
+    </record>
+
+    <record id="maintenance_request_action_report" model="ir.actions.act_window">
+        <field name="name">Maintenance Requests</field>
+        <field name="res_model">maintenance.request</field>
+        <field name="view_mode">pivot</field>
+        <field name="context">{'search_default_filter_schedule_date': True}</field>
+        <field name="domain">[
+            ('is_preventive_idle','=', False),
+            '|',
+            ('is_schedule_active', '=', True),
+            ('maint_schedule_ids', '=', False)]
+        </field>
+    </record>
+</odoo>

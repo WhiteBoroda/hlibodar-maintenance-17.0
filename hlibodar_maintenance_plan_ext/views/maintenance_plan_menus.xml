@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="work_order_menu"
+              name="Work Orders"
+              parent="maintenance.menu_m_request"
+              action="work_order_action"
+              groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+              sequence="10"/>
+
+    <menuitem id="work_order_menu_executor"
+              name="Work Orders"
+              parent="maintenance.menu_m_request"
+              action="work_order_action_executor"
+              groups="hlibodar_maintenance_ext.group_hd_maintenance_executor"
+              sequence="15"/>
+
+    <menuitem id="menu_defective_act"
+              name="Defective Acts"
+              parent="maintenance.menu_m_request"
+              action="action_defective_act"
+              groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+              sequence="20"/>
+
+
+    <record id="maintenance_plan.menu_m_plan_form" model="ir.ui.menu">
+        <field name="name">maintenance plans</field>
+        <field name="groups_id" eval="[Command.set([ref('hlibodar_maintenance_ext.group_hd_maintenance_user')])]"/>
+    </record>
+
+
+    <menuitem
+            id="menu_maintenance_schedule_root"
+            name="Maintenance Schedule"
+            parent="maintenance.menu_maintenance_title"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="5"/>
+    <menuitem
+            id="menu_maintenance_schedule_report"
+            name="Current Maintenance Schedule"
+            parent="menu_maintenance_schedule_root"
+            action="current_schedule_python_action"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="1"
+            />
+    <!--            action="maintenance_schedule_report_action"-->
+    <menuitem
+            id="menu_maintenance_plan_schedule"
+            name="All Maintenance Schedules"
+            parent="menu_maintenance_schedule_root"
+            action="maintenance_plan_schedule_action"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="3"/>
+
+    <menuitem
+            id="menu_maintenance_schedule_history"
+            name="Maintenance Schedule History"
+            parent="menu_maintenance_schedule_root"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="1"/>
+<!--            action="maintenance_schedule_history_action"-->
+
+
+<!--    <menuitem-->
+<!--            id="maintenance_plan_schedule_menu_report_plan_mto"-->
+<!--            name="Plan MTO"-->
+<!--            parent="maintenance.maintenance_reporting"-->
+<!--            action="maintenance_plan_schedule_action_open_current_plan_mto_report"-->
+<!--            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"-->
+<!--            sequence="1"/>-->
+
+    <menuitem
+            id="tmc_plan_actual_report_menu"
+            name="Plan-Actual MTO"
+            parent="maintenance.maintenance_reporting"
+            action="tmc_plan_actual_report_action"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="1"/>
+
+    <menuitem
+            id="maintenance_request_menu_report"
+            name="Maintenance Requests"
+            parent="maintenance.maintenance_reporting"
+            action="maintenance_request_action_report"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="2"/>
+
+    <menuitem
+            id="maintenance_operation_line_menu_report"
+            name="Requests Operations"
+            parent="maintenance.maintenance_reporting"
+            action="maintenance_operation_line_action_report"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="3"/>
+
+    <menuitem
+            id="maintenance_operation_line_menu_report_contractor"
+            name="Contractor Operations"
+            parent="maintenance.maintenance_reporting"
+            action="maintenance_operation_line_action_report_contractor"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor"
+            sequence="4"/>
+
+    <record id="maintenance_plan.menu_maintenance_kind_configuration" model="ir.ui.menu">
+        <field name="parent_id" ref="hlibodar_maintenance_ext.menu_maintenance_technical_category"/>
+        <field name="sequence">2</field>
+    </record>
+
+    <menuitem
+            id="equipment_indicators_log_menu"
+            name="Equipment indicators logs"
+            parent="hlibodar_maintenance_ext.menu_maintenance_technical_category"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+            action="action_all_equipment_indicators_log_tree"
+            sequence="6"/>
+
+
+<!--    Category for approval menus-->
+    <menuitem
+            id="menu_maintenance_service_approval"
+            name="Approval"
+            parent="maintenance.menu_maintenance_configuration"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+            sequence="10"/>
+
+    <menuitem
+            id="menu_schedule_approver_configuration"
+            name="Schedule Approvers"
+            parent="menu_maintenance_service_approval"
+            action="schedule_approver_action"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+            sequence="1"/>
+
+    <menuitem
+            id="schedule_local_approver_configuration"
+            name="Schedule Local Approvers"
+            parent="menu_maintenance_service_approval"
+            action="schedule_local_approver_action"
+            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+            sequence="2"/>
+
+
+</odoo>

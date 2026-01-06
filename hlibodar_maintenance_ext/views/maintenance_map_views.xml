@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="maintenance_map_view_form" model="ir.ui.view">
+        <field name="name">maintenance_map_view_form</field>
+        <field name="model">maintenance.map</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div>
+                        <h1 style="color: red">Attention! Changes will apply to all plans</h1>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name" class="oe_edit_only"/>
+                        <h1>
+                            <field name="name" required="1"/>
+                        </h1>
+                    </div>
+<!--                    <field name="company_ids" widget="many2many_tags"/>-->
+                    <group name="main">
+                        <group name="labor_costs" string="Labor costs">
+<!--                            <field name="calc_duration_from_operations"/>-->
+                            <field name="duration" widget="float_time" style="width: 15%;"/>
+                        </group>
+                        <group name="description" string="Description">
+                            <field name="description"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Operations">
+                            <field name="operation_ids"/>
+                        </page>
+                        <page string="Components" name="components">
+                            <field name="components_product_bl_domain" invisible="1"/>
+                            <field name="component_ids">
+                                <tree editable="bottom">
+                                    <field name="product_categ_id" column_invisible="1"/>
+                                    <field name="product_id" options="{'no_create': True}"
+                                           domain="[
+                                               ('id', 'not in', parent.components_product_bl_domain),
+                                               ('type', 'in', ['consu', 'product']),
+                                           ]"/>
+                                    <field name="quantity"/>
+                                    <field name="product_uom_domain" column_invisible="1"/>
+                                    <field name="product_uom" domain="product_uom_domain"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Components from operations">
+                            <field name="component_from_operation_ids">
+                                <tree no_open="1">
+                                    <field name="product_id"/>
+                                    <field name="quantity"/>
+                                    <field name="product_uom"/>
+                                    <field name="operation_id"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Supplies and Material" name="supplies_material">
+                            <field name="materials_product_bl_domain" invisible="1"/>
+                            <field name="supplies_material_ids">
+                                <tree editable="bottom">
+                                    <field name="product_categ_id" column_invisible="1"/>
+                                    <field name="product_id" options="{'no_create': True}"
+                                           domain="[
+                                               ('id', 'not in', parent.materials_product_bl_domain),
+                                               ('type', 'in', ['consu', 'product']),
+                                           ]"/>
+                                    <field name="quantity"/>
+                                    <field name="product_uom_domain" column_invisible="1"/>
+                                    <field name="product_uom" domain="product_uom_domain"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Supplies and Material from operations">
+                            <field name="material_from_operation_ids">
+                                <tree no_open="1">
+                                    <field name="product_id"/>
+                                    <field name="quantity"/>
+                                    <field name="product_uom"/>
+                                    <field name="operation_id"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="maintenance_map_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.map.view.tree</field>
+        <field name="model">maintenance.map</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+<!--                <field name="company_ids" widget="many2many_tags" optional="show"/>-->
+                <field name="duration" widget="float_time"/>
+                <field name="description"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="maintenance_map_view_search" model="ir.ui.view">
+        <field name="name">maintenance.map.view.search</field>
+        <field name="model">maintenance.map</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+<!--                <field name="company_ids"/>-->
+                <field name="duration"/>
+                <field name="description"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="maintenance_map_action" model="ir.actions.act_window">
+        <field name="name">Maintenance Maps</field>
+        <field name="res_model">maintenance.map</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="maintenance_map_view_search"/>
+    </record>
+</odoo>

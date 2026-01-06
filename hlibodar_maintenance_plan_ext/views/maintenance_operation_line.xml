@@ -1,0 +1,101 @@
+<odoo>
+    <record id="maintenance_operation_line_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.operation.line.view.tree</field>
+        <field name="model">maintenance.operation.line</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom" create="false" delete="false">
+                <field name="maintenance_request_id"/>
+                <field name="operation_id"/>
+                <field name="duration" string="Duration (plan)" widget="float_time"/>
+                <field name="actual_duration" string="Duration (actual)" widget="float_time"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="maintenance_operation_line_view_pivot" model="ir.ui.view">
+        <field name="name">maintenance.operation.line.view.pivot</field>
+        <field name="model">maintenance.operation.line</field>
+        <field name="arch" type="xml">
+            <pivot display_quantity="1">
+                <field name="request_company_id" type="row"/>
+                <field name="department_id" type="row"/>
+                <field name="request_type" type="row"/>
+                <field name="request_kind_id" type="row"/>
+
+                <field name="stage_id" type="col"/>
+
+                <field name="duration" type="measure" string="Duration (plan)" widget="float_time"/>
+                <field name="actual_duration" type="measure" string="Duration (actual)" widget="float_time"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="maintenance_operation_line_view_pivot_contractor" model="ir.ui.view">
+        <field name="name">maintenance.operation.line.view.pivot.contractor</field>
+        <field name="model">maintenance.operation.line</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="request_company_id" type="row"/>
+                <field name="contractor_id" type="row"/>
+                <field name="request_equipment_id" type="row"/>
+                <field name="operation_id" type="row"/>
+
+                <field name="stage_id" type="col"/>
+
+                <field name="planned_execution_cost" type="measure" string="Cost (plan)"/>
+                <field name="actual_execution_cost" type="measure" string="Cost (actual)"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="maintenance_operation_line_view_search" model="ir.ui.view">
+        <field name="name">maintenance.operation.line.view.search</field>
+        <field name="model">maintenance.operation.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="request_company_id"/>
+                <field name="stage_id"/>
+
+                <filter string="Company" name="group_by_request_company_id" context="{'group_by': 'request_company_id'}"/>
+                <filter string="Department" name="group_by_department_id" context="{'group_by': 'department_id'}"/>
+                <filter string="Contractor" name="group_by_contractor_id" context="{'group_by': 'contractor_id'}"/>
+                <filter string="Request Type" name="group_by_request_type" context="{'group_by': 'request_type'}"/>
+                <filter string="Request Kind" name="group_by_request_kind_id" context="{'group_by': 'request_kind_id'}"/>
+                <filter string="Equipment" name="group_by_request_equipment_id" context="{'group_by': 'request_equipment_id'}"/>
+                <filter string="Operation" name="group_by_operation_id" context="{'group_by': 'operation_id'}"/>
+
+                <filter name="filter_request_schedule_date" date="request_schedule_date"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="maintenance_operation_line_action_report" model="ir.actions.act_window">
+        <field name="name">Requests Operations</field>
+        <field name="res_model">maintenance.operation.line</field>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="maintenance_operation_line_view_pivot"/>
+        <field name="domain">[
+            ('maintenance_request_id', '!=', False),
+            ('maintenance_request_id.is_preventive_idle','=', False),
+            ('maintenance_request_id.is_schedule_active', '=', True),
+            ('need_contractor', '=', False),
+            ('request_company_id', 'in', allowed_company_ids)]
+        </field>
+        <field name="context">{'search_default_filter_request_schedule_date': True}</field>
+    </record>
+
+    <record id="maintenance_operation_line_action_report_contractor" model="ir.actions.act_window">
+        <field name="name">Contractor Operations</field>
+        <field name="res_model">maintenance.operation.line</field>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="maintenance_operation_line_view_pivot_contractor"/>
+        <field name="domain">[
+            ('maintenance_request_id', '!=', False),
+            ('maintenance_request_id.is_preventive_idle','=', False),
+            ('maintenance_request_id.is_schedule_active', '=', True),
+            ('need_contractor', '=', True),
+            ('request_company_id', 'in', allowed_company_ids)]
+        </field>
+        <field name="context">{'search_default_filter_request_schedule_date': True}</field>
+    </record>
+</odoo>

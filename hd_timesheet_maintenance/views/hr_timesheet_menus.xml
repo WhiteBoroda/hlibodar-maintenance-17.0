@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="timesheets_analysis_report_menu_by_work_order"
+              name="By Work Orders"
+              parent="hr_timesheet.menu_timesheets_reports_timesheet"
+              action="timesheets_analysis_report_action_by_work_order"
+              sequence="30"/>
+</odoo>

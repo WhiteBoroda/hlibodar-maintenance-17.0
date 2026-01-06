@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_plan_view_form_inherit_ext" model="ir.ui.view">
+        <field name="name">maintenance.plan.form.inherit.ext</field>
+        <field name="model">maintenance.plan</field>
+        <field name="inherit_id" ref="maintenance_plan.maintenance_plan_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="attributes">
+                <attribute name="string">maintenance plans</attribute>
+            </xpath>
+
+            <xpath expr="//button[@name='button_manual_request_generation']" position="before">
+                <button name="action_refresh_operations_in_future_requests" type="object"
+                        string="Refresh operations in future orders"
+                        class="btn-primary"/>
+                <button name="action_refresh_materials_tmc_in_future_requests" type="object"
+                        string="Refresh components and materials in future orders"
+                        class="btn-primary"/>
+            </xpath>
+
+            <xpath expr="//field[@name='name']" position="attributes">
+<!--                <attribute name="readonly">not active</attribute>-->
+                <attribute name="required">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='equipment_id']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_kind_id']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='generate_with_domain']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='skip_notify_follower_on_requests']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='company_id']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='start_maintenance_date']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='interval']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='interval_step']" position="attributes">
+                <attribute name="readonly">not active</attribute>
+            </xpath>
+            <xpath expr="//label[@for='maintenance_plan_horizon']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_horizon']" position="attributes">
+<!--                <attribute name="readonly">not active</attribute>-->
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='planning_step']" position="attributes">
+<!--                <attribute name="readonly">not active</attribute>-->
+                <attribute name="invisible">1</attribute>
+            </xpath>
+
+            <xpath expr="//sheet/group[1]" position="attributes">
+                <attribute name="string">General</attribute>
+            </xpath>
+            <xpath expr="//sheet/group[1]/group[1]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//sheet/group[1]/group[2]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//sheet/group[2]" position="attributes">
+                <attribute name="string">Planning</attribute>
+            </xpath>
+            <xpath expr="//sheet/group[2]/group[1]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//sheet/group[2]/group[2]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <field name="maintenance_kind_id" position="after">
+                <field name="lower_plan_id" />
+                <field name="higher_plan_ids" widget="many2many_tags"/>
+                <field name="maintenance_map_id" readonly="not id"/>
+                <field name="start_schedule_date" readonly="not active" invisible="1"/>
+                <field name="end_schedule_date" invisible="1"/>
+                <field name="active" invisible="1"/>
+            </field>
+            <field name="skip_notify_follower_on_requests" position="after">
+                <field name="department_ids" widget="many2many_tags" force_save="1"/>
+                <field name="is_involvement_of_contractors" force_save="1"/>
+            </field>
+            <field name="company_id" position="after">
+                <field name="maintenance_team_id" position="move"/>
+<!--                Used in maintenance_team_id domain and must be without multi-company group-->
+                <field name="company_id" invisible="1"/>
+            </field>
+
+            <field name="start_maintenance_date" position="before">
+                <field name="last_request_date" readonly="1"/>
+            </field>
+            <xpath expr="//label[@for='maintenance_plan_horizon']" position="after">
+                <label for="valid_delay_interval" />
+                <div class="o_row">
+                    <field name="valid_delay_interval" />
+                    <field name="valid_delay_interval_step" />
+                </div>
+                <field name="interval_ratio"/>
+            </xpath>
+
+            <!-- <field name="maintenance_team_id" position="attributes">
+                <attribute name="required">0</attribute>
+                <attribute name="invisible">1</attribute>
+                 <attribute name="domain">[('company_id', 'in', [company_id, False])]</attribute>
+            </field> -->
+            <field name="duration" position="attributes">
+                <attribute name="widget">float_time</attribute>
+            </field>
+            <button name="button_manual_request_generation" position="attributes">
+                <attribute name="invisible">not id or interval == 0 or not active</attribute>
+            </button>
+
+            <xpath expr="//notebook" position="before">
+                <group name="tmc_line_update_buttons" groups="base.group_no_one" string="TMC Update Line buttons">
+                    <group string="Working" groups="base.group_no_one">
+                        <div/>
+                        <div>
+                            <button name="hl_update_lines_from_lower_plan" string="Update from lower plan" type="object" style="margin: 5px"/>
+                            <button name="hl_update_lines_from_map" string="Update from map" type="object" style="margin: 5px"/>
+                            <button name="hl_update_lines_hierarchy_on_higher_plans" string="Update hierarchy on higher plans" type="object" style="margin: 5px"/>
+                        </div>
+                    </group>
+                    <group string="Experimental" groups="base.group_no_one">
+                        <div/>
+                        <div>
+                            <button name="button_update_from_lower_plan" string="From lower plan" type="object" style="margin: 5px"/>
+                            <button name="button_update_from_map" string="From map" type="object" style="margin: 5px"/>
+                            <button name="button_update_from_operations_myself" string="From my operation_line" type="object" style="margin: 5px"/>
+                            <button name="button_update_from_operations_not_myself" string="From NOT my operation_line" type="object" style="margin: 5px"/>
+                            <button name="button_update_from_operations" string="From operation_line" type="object" style="margin: 5px"/>
+                            <button name="button_rewrite_from_map" string="Rewrite rom map" type="object" style="margin: 5px"/>
+                        </div>
+                    </group>
+                </group>
+            </xpath>
+            <xpath expr="//notebook[last()]">
+                <page name="operation" string="Maintenance operations">
+                    <field name="maintenance_operation_line_ids" readonly="not active" context="{'default_original_maintenance_plan_id': id}">
+                        <tree editable="bottom">
+                            <field name="is_readonly_record" column_invisible="1"/>
+                            <field name="operation_id" readonly="id" options="{'no_create': True}"/>
+                            <field name="original_maintenance_kind_id" string="Original kind"/>
+                            <field name="maintenance_map_id" column_invisible="1"/>
+                            <field name="is_from_maintenance_map" string="From MM" readonly="is_readonly_record"/>
+                            <field name="qualification_ids" widget="many2many_tags" options="{'no_create': True}"
+                                   readonly="is_readonly_record" optional="hide"/>
+                            <field name="department_id_domain" column_invisible="1"/>
+                            <field name="department_id" domain="department_id_domain" options="{'no_create': True}"
+                                   required="not need_contractor" readonly="is_readonly_record" optional="show"/>
+                            <field name="duration" widget="float_time" readonly="is_readonly_record"/>
+                            <field name="need_contractor" widget="boolean_toggle" readonly="is_readonly_record"/>
+                            <field name="product_id" readonly="not need_contractor or is_readonly_record" required="need_contractor"
+                                   options="{'no_create': True}"/>
+
+                            <field name="original_maintenance_plan_id" column_invisible="1"/>
+                            <field name="original_operation_line_id" column_invisible="1"/>
+                        </tree>
+                    </field>
+                </page>
+                <page string="Components" name="components">
+                    <field name="plan_component_lines_product_bl_domain" invisible="1"/>
+                    <field name="plan_component_line_ids">
+                        <tree editable="bottom">
+                            <field name="is_readonly_record" column_invisible="1"/>
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" readonly="maintenance_map_id or is_readonly_record" force_save="1"
+                                   options="{'no_create': True}"
+                                   domain="[
+                                       ('id', 'not in', parent.plan_component_lines_product_bl_domain),
+                                       ('type', 'in', ['consu', 'product']),
+                                   ]"/>
+                            <field name="quantity" readonly="maintenance_map_id or is_readonly_record" force_save="1"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" readonly="maintenance_map_id or is_readonly_record" force_save="1"
+                                   domain="product_uom_domain"/>
+                            <field name="planned_cost" readonly="is_readonly_record"/>
+
+                            <field name="original_maintenance_kind_id" string="Original kind"/>
+                            <field name="operation_id" readonly="1" force_save="1" optional="hide"/>
+                            <field name="maintenance_map_id" readonly="1" force_save="1" optional="hide"/>
+                            <field name="maintenance_operation_line_id" column_invisible="1"/>
+                            <field name="original_maintenance_plan_id" column_invisible="1"/>
+                            <field name="original_line_id" column_invisible="1"/>
+                        </tree>
+                    </field>
+                </page>
+                <page string="Supplies and Material" name="supplies_material">
+                    <field name="maintenance_operation_line_ids" invisible="1"/>
+                    <field name="plan_materials_lines_product_bl_domain" invisible="1"/>
+                    <field name="plan_supplies_material_line_ids">
+                        <tree editable="bottom">
+                            <field name="is_readonly_record" column_invisible="1"/>
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" readonly="maintenance_map_id  or is_readonly_record" force_save="1"
+                                   options="{'no_create': True}"
+                                   domain="[
+                                       ('id', 'not in', parent.plan_materials_lines_product_bl_domain),
+                                       ('type', 'in', ['consu', 'product']),
+                                   ]"/>
+                            <field name="quantity" readonly="maintenance_map_id or is_readonly_record" force_save="1"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" readonly="maintenance_map_id or is_readonly_record" force_save="1"
+                                   domain="product_uom_domain"/>
+                            <field name="planned_cost"/>
+
+                            <field name="original_maintenance_kind_id" string="Original kind"/>
+                            <field name="operation_id" readonly="1" force_save="1" optional="hide"/>
+                            <field name="maintenance_map_id" readonly="1" force_save="1" optional="hide"/>
+                            <field name="maintenance_operation_line_id" column_invisible="1"/>
+                            <field name="original_maintenance_plan_id" column_invisible="1"/>
+                            <field name="original_line_id" column_invisible="1"/>
+                        </tree>
+                    </field>
+                </page>
+<!--                <page string="Tools and Equipments" name="tools_equipment">-->
+<!--                    <field name="plan_tools_eqp_line_ids" force_save="1" context="{'default_res_model': 'maintenance.plan'}">-->
+<!--                        <tree editable="bottom">-->
+<!--                            <field name="product_categ_id" column_invisible="1"/>-->
+<!--                            <field name="product_id" options="{'no_create': True}"/>-->
+<!--                            <field name="quantity"/>-->
+<!--                            <field name="product_uom"/>-->
+<!--                            <field name="operation_id" readonly="1" force_save="1" optional="show"/>-->
+<!--                            <field name="maintenance_map_id" readonly="1" force_save="1" optional="hide"/>-->
+<!--                            <field name="original_maintenance_plan_id" optional="hide"/>-->
+<!--                            <field name="maintenance_operation_line_id" optional="hide"/>-->
+<!--                            <field name="original_maintenance_plan_id" column_invisible="1"/>-->
+<!--                            <field name="original_line_id" column_invisible="1"/>-->
+<!--                        </tree>-->
+<!--                    </field>-->
+<!--                </page>-->
+                <page string="Measurable Indicator Rules" name="measurable_indicator_Rules">
+                    <field name="measurable_indicators_rule_ids" force_save="1" readonly="not active">
+                        <tree editable="bottom">
+                            <field name="maintenance_plan_id" column_invisible="1"/>
+                            <field name="measurable_indicator_id"/>
+                            <field name="control_type"/>
+                            <field name="interval_index" invisible="control_type != 'work_norm'"/>
+                            <field name="min_index" invisible="control_type != 'normative_limits'"/>
+                            <field name="max_index" invisible="control_type != 'normative_limits'"/>
+                            <field name="action_on_achievement"/>
+                            <field name="min_days_to_maintenance" invisible="action_on_achievement != 'schedule_change'"/>
+                            <field name="schedule_change_rule" invisible="action_on_achievement != 'schedule_change'"/>
+                        </tree>
+                    </field>
+                </page>
+                <xpath expr="//notebook/page[field[@name='note']]" position="move"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="maintenance_plan_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.plan.tree.inherit.ext</field>
+        <field name="model">maintenance.plan</field>
+        <field name="inherit_id" ref="maintenance_plan.maintenance_plan_view_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="start_maintenance_date" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="maintenance_plan_horizon" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="planning_step" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="active" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+
+        </field>
+    </record>
+
+    <record id="maintenance_plan_view_search_inherit_ext" model="ir.ui.view">
+        <field name="name">maintenance.plan.search.inherit.ext</field>
+        <field name="model">maintenance.plan</field>
+        <field name="inherit_id" ref="maintenance_plan.maintenance_plan_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="attributes">
+                <attribute name="string">maintenance plans</attribute>
+            </xpath>
+        </field>
+    </record>
+
+
+<!--    fix bug in maintenance_plan module-->
+    <record id="maintenance_plan.hr_equipment_request_action_from_plan" model="ir.actions.act_window">
+        <field name="context">{'create': 0}</field>
+        <field name="domain">[('maintenance_plan_id', '=', active_id)]</field>
+    </record>
+
+
+<!--    OVERWRITE ACT WINDOWS AND MENUS FOR TRANSLATION OF NAME!!!-->
+    <record id="maintenance_plan.maintenance_plan_action" model="ir.actions.act_window">
+        <field name="name">maintenance plans</field>
+        <field name="domain">[]</field>
+    </record>
+    <record id="maintenance_plan.maintenance_plan_equipment_action" model="ir.actions.act_window">
+        <field name="name">maintenance plans</field>
+    </record>
+</odoo>

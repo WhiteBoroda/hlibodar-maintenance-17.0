@@ -1,0 +1,71 @@
+{
+    'name': "hlibodar_maintenance_plan_ext",
+
+    'summary': """Some changes in maintenance plan module""",
+
+    'author': "Coodo-erp",
+    'website': "https://codoo-erp.com/",
+    'license': 'LGPL-3',
+    'category': 'Uncategorized',
+    'version': '17.0.0.1.23',
+    'depends': [
+        'base',
+        'mail',
+        'base_maintenance',
+        'maintenance',
+        'maintenance_plan',
+        'easy_timepicker_widget',
+        'hd_asset',
+        'hd_product',
+        'hlibodar_maintenance_ext',
+        'hlibodar_custom_confirmation_popup',
+    ],
+    'data': [
+        'security/ir.model.access.csv',
+        'security/maintenance_plan_schedule_security.xml',
+        'security/maintenance_plan_security.xml',
+        'security/work_order_security.xml',
+
+        'data/ir_sequence_data.xml',
+        'data/mail_activity_data.xml',
+        'data/maintenance_cron.xml',
+
+        'report/work_order_templates.xml',
+        'report/work_completion_templates.xml',
+        'report/request_for_release_of_goods_templates.xml',
+        'report/request_for_return_of_goods_templates.xml',
+        'report/request_for_writeoff_of_goods_templates.xml',
+        'report/maintenance_reports.xml',
+
+        'views/maintenance_plan_views.xml',
+        'views/maintenance_equipment_views.xml',
+        'views/maintenance_request_views.xml',
+        'views/work_order_views.xml',
+        'views/defective_act_views.xml',
+        'views/maintenance_kind_views.xml',
+        'views/plan_hlibodar_line.xml',
+        'wizards/actuation_check_data.xml',
+        'wizards/under_revision_comment.xml',
+        'report/maintenance_schedule_report_views.xml',
+        'report/maintenance_plan_schedule_report_views.xml',
+        'report/tmc_plan_actual_report.xml',
+        'views/maintenance_plan_schedule_views.xml',
+        'views/maintenance_plan_schedule_table.xml',
+        'views/schedule_approver_views.xml',
+        'views/maintenance_team.xml',
+        'views/product.xml',
+        'views/maintenance_operation_line.xml',
+        'views/maintenance_plan_menus.xml',
+    ],
+    'assets': {
+        'web.assets_backend': [
+            'hlibodar_maintenance_plan_ext/static/src/views/**/*',
+        ],
+    },
+    'external_dependencies': {
+        'python': [
+            'odoo_upgrade',
+            'num2words',
+        ],
+    },
+}

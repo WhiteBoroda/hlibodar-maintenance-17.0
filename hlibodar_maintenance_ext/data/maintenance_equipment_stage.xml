@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="new" model="maintenance.equipment.stage">
+        <field name="name">New</field>
+        <field name="sequence" eval="10"/>
+    </record>
+
+    <record id="in_operation" model="maintenance.equipment.stage">
+        <field name="name">In Operation</field>
+        <field name="sequence" eval="20"/>
+    </record>
+
+    <record id="idle" model="maintenance.equipment.stage">
+        <field name="name">Idle</field>
+        <field name="sequence" eval="30"/>
+    </record>
+
+    <record id="conservation" model="maintenance.equipment.stage">
+        <field name="name">Conservation</field>
+        <field name="sequence" eval="35"/>
+    </record>
+
+    <record id="out_of_service" model="maintenance.equipment.stage">
+        <field name="name">Out of Service</field>
+        <field name="sequence" eval="40"/>
+    </record>
+
+<!--    <delete model="maintenance.stage" id="maintenance.stage_0" /> &lt;!&ndash; New Request &ndash;&gt;-->
+<!--    <delete model="maintenance.stage" id="maintenance.stage_1" /> &lt;!&ndash; In Progress &ndash;&gt;-->
+<!--    <delete model="maintenance.stage" id="maintenance.stage_3" /> &lt;!&ndash; Repaired &ndash;&gt;-->
+<!--    <delete model="maintenance.stage" id="maintenance.stage_4" /> &lt;!&ndash; Scrap &ndash;&gt;-->
+
+</odoo>

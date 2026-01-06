@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record model="ir.ui.view" id="actuation_check_data_wizard_view">
+        <field name="model">actuation.check.data</field>
+        <field name="arch" type="xml">
+            <form string="Actuation Check Data">
+                <field name="message" nolabel="1"/>
+                <field name="work_order_id" invisible="1"/>
+                <footer>
+                    <button
+                            name="action_confirm_work_order"
+                            string="Confirm Work Order"
+                            class="btn-primary"
+                            type="object"
+                    />
+                    <button string="Cancel" class="btn-default" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

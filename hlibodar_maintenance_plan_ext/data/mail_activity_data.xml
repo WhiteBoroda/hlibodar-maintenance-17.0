@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="0">
+    <record id="mail_activity_maintenance_schedule" model="mail.activity.type">
+        <field name="name">Maintenance Shedule Activity</field>
+        <field name="icon">fa-wrench</field>
+        <field name="sequence">14</field>
+        <field name="delay_count">5</field>
+        <field name="delay_from">current_date</field>
+        <field name="res_model">maintenance.plan.schedule</field>
+    </record>
+</odoo>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="change_equipment_indicator_form" model="ir.ui.view">
+        <field name="name">equipment.indicator.change.wizard.form</field>
+        <field name="model">equipment.indicator.change.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+               <group>
+                   <field name="equipment_indicators_line_id" invisible="1"/>
+
+                   <field name="maintenance_equipment_id" invisible="1"/>
+                   <field name="measurable_indicator_id"
+                          style="width:40% !important"/>
+                   <label for="current_value"/>
+                   <div class="o_row">
+                       <field name="current_value" required="True"/>
+                       <field name="measurable_indicator_uom_id"/>
+                   </div>
+               </group>
+                <footer>
+                    <button string="Set" class="oe_highlight"
+                            name="action_set_equipment_indicator_value" type="object"/>
+                    <button string="Cancel" special="cancel" data-hotkey="z"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="action_change_equipment_indicator_wizard">
+        <field name="name">Set Equipment Indicator Value</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">equipment.indicator.change.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

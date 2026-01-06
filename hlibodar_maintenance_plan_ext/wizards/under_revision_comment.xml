@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record model="ir.ui.view" id="under_revision_comment_wizard_view">
+        <field name="model">under.revision.comment</field>
+        <field name="arch" type="xml">
+            <form string="Under Revision Comment">
+                <field name="comment" />
+                <footer>
+                    <button
+                            name="action_confirm_comment"
+                            string="Confirm Comment"
+                            class="btn-primary"
+                            type="object"
+                    />
+                    <button string="Cancel" class="btn-default" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record model="ir.actions.act_window" id="action_under_revision_comment_wizard">
+        <field name="name">Under Revision Comment</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">under.revision.comment</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

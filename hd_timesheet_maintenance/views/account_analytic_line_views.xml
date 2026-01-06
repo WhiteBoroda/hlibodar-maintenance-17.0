@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_timesheet_line_tree" model="ir.ui.view">
+        <field name="name">account.analytic.line.view.tree.inherit.hd_timesheet_maintenance</field>
+        <field name="model">account.analytic.line</field>
+        <field name="inherit_id" ref="hr_timesheet.hr_timesheet_line_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='task_id']" position="after">
+                <field name="hd_work_order_id"
+                       readonly="readonly_timesheet"
+                       optional="hide"
+                       options="{'no_create_edit': True}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_timesheet_line_search" model="ir.ui.view">
+        <field name="name">account.analytic.line.search.inherit.hd_timesheet_maintenance</field>
+        <field name="model">account.analytic.line</field>
+        <field name="inherit_id" ref="hr_timesheet.hr_timesheet_line_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='groupby_department']" position="before">
+                <filter name="filter_group_by_hd_maint_request"
+                        context="{'group_by': 'hd_maint_request_id'}"/>
+                <filter name="filter_group_by_company"
+                        context="{'group_by': 'company_id'}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <function name="write" model="ir.model.data">
+        <value model="ir.model.data" search="[('module', '=', 'maintenance'), ('name', '=', 'equipment_rule_user')]"/>
+        <value eval="{'noupdate': False}"/>
+    </function>
+
+<!--    Disable default rule for user-->
+    <record id="maintenance.equipment_rule_user" model="ir.rule">
+        <field name="domain_force">[(1, '=', 1)]</field>
+    </record>
+
+    <function name="write" model="ir.model.data">
+        <value model="ir.model.data" search="[('module', '=', 'maintenance'), ('name', '=', 'equipment_rule_user')]"/>
+        <value eval="{'noupdate': True}"/>
+    </function>
+</odoo>

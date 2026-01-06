@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tmc_plan_actual_report_view_pivot" model="ir.ui.view">
+        <field name="name">tmc.plan.actual.report.view.pivot</field>
+        <field name="model">tmc.plan.actual.report</field>
+        <field name="arch" type="xml">
+            <pivot>
+<!--                <field name="major_maintenance_type" type="row"/>-->
+<!--                <field name="equipment_category_id" type="row"/>-->
+                <field name="maintenance_equipment_id" type="row"/>
+                <field name="maintenance_kind_id" type="row"/>
+<!--                <field name="maintenance_request_id" type="row"/>-->
+                <field name="product_id" type="row"/>
+
+                <field name="request_date" interval="month" type="col"/>
+
+                <field name="planned_quantity" type="measure" string="Q-ty (plan)"/>
+                <field name="planned_cost" type="measure" string="Cost (plan)"/>
+                <field name="actual_quantity" type="measure" string="Q-ty (actual)"/>
+                <field name="actual_cost" type="measure" string="Cost (actual)"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="tmc_plan_report_view_pivot" model="ir.ui.view">
+        <field name="name">tmc.plan.report.view.pivot</field>
+        <field name="model">tmc.plan.actual.report</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="maintenance_equipment_id" type="row"/>
+                <field name="maintenance_kind_id" type="row"/>
+                <field name="product_id" type="row"/>
+
+                <field name="request_date" interval="month" type="col"/>
+
+                <field name="planned_quantity" type="measure" string="Q-ty (plan)"/>
+                <field name="planned_cost" type="measure" string="Cost (plan)"/>
+                <field name="actual_quantity" invisible="1"/>
+                <field name="actual_cost" invisible="1"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="tmc_plan_actual_report_view_search" model="ir.ui.view">
+       <field name="name">tmc.plan.actual.report.view.search</field>
+       <field name="model">tmc.plan.actual.report</field>
+       <field name="arch" type="xml">
+           <search>
+               <filter name="filter_request_date" date="request_date"/>
+           </search>
+       </field>
+    </record>
+
+    <record id="tmc_plan_actual_report_action" model="ir.actions.server">
+        <field name="name">Plan-Actual MTO</field>
+        <field name="model_id" ref="model_tmc_plan_actual_report"/>
+        <field name="groups_id" eval="[Command.set([ref('base.group_user')])]"/>
+        <field name="state">code</field>
+        <field name="code">
+            action = model.action_open_tmc_plan_actual_report()
+        </field>
+    </record>
+</odoo>

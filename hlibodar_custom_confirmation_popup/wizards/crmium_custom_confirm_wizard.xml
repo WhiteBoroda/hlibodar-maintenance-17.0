@@ -1,0 +1,20 @@
+<odoo>
+    <record id="view_crmium_custom_confirm_wizard" model="ir.ui.view">
+        <field name="name">crmium.custom.confirm.wizard.form</field>
+        <field name="model">crmium.custom.confirm.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Confirmation">
+                <field name="confirmation_message" readonly="1" nolabel="1"/>
+
+                <footer>
+                    <button type="object" name="action_confirm" class="btn-primary">
+                        <field readonly="1" name="confirm_button_label" options='{"no_open": True}'/>
+                    </button>
+                    <button special="cancel" class="btn-secondary">
+                        <field readonly="1" name="cancel_button_label" options='{"no_open": True}'/>
+                    </button>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

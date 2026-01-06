@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="project_project_default_for_maintenance_timesheet" model="project.project">
+        <field name="name">Maintenance</field>
+        <field name="active" eval="False"/>
+    </record>
+</odoo>

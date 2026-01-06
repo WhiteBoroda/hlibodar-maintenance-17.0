@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_work_completion">
+        <t t-foreach="docs" t-as="rec">
+            <t t-call="web.html_container">
+                <t t-call="web.basic_layout">
+                    <div class="page">
+                        <style type="text/css">
+                            html { font-family:Calibri, Arial, Helvetica, sans-serif; font-size:11pt; background-color:white }
+                            a.comment-indicator:hover + div.comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em }
+                            a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em }
+                            div.comment { display:none }
+                            table { border-collapse:collapse; page-break-after:always }
+                            .gridlines td { border:1px dotted black }
+                            .gridlines th { border:1px dotted black }
+                            .b { text-align:center }
+                            .e { text-align:center }
+                            .f { text-align:right }
+                            .inlineStr { text-align:left }
+                            .n { text-align:right }
+                            .s { text-align:left }
+                            td.style0 { vertical-align:bottom; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style0 { vertical-align:bottom; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style1 { vertical-align:bottom; text-align:center; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-weight:bold; color:#000000; font-family:'Arial'; font-size:12pt; background-color:white }
+                            th.style1 { vertical-align:bottom; text-align:center; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-weight:bold; color:#000000; font-family:'Arial'; font-size:12pt; background-color:white }
+                            td.style2 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style2 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style3 { vertical-align:bottom; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-weight:bold; color:#000000; font-family:'Arial'; font-size:8pt; background-color:white }
+                            th.style3 { vertical-align:bottom; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-weight:bold; color:#000000; font-family:'Arial'; font-size:8pt; background-color:white }
+                            td.style4 { vertical-align:middle; text-align:right; padding-right:2px; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style4 { vertical-align:middle; text-align:right; padding-right:2px; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style5 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style5 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style6 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style6 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style7 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style7 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style8 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:none #000000; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style8 { vertical-align:middle; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:none #000000; border-right:1px solid #000000 !important; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style9 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-style:italic; color:#000000; font-family:'Arial'; font-size:8pt; background-color:white }
+                            th.style9 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; font-style:italic; color:#000000; font-family:'Arial'; font-size:8pt; background-color:white }
+                            td.style10 { vertical-align:middle; text-align:right; padding-right:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style10 { vertical-align:middle; text-align:right; padding-right:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style11 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style11 { vertical-align:middle; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style12 { vertical-align:bottom; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            th.style12 { vertical-align:bottom; text-align:left; padding-left:2px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:10pt; background-color:white }
+                            td.style13 { vertical-align:bottom; text-align:center; border-bottom:none #000000; border-top:1px solid #000000 !important; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Arial'; font-size:6pt; background-color:white }
+                            th.style13 { vertical-align:bottom; text-align:center; border-bottom:none #000000; border-top:1px solid #000000 !important; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Arial'; font-size:6pt; background-color:white }
+                            table.sheet0 col.col0 { width:29.14444411pt }
+                            table.sheet0 col.col1 { width:40.6666662pt }
+                            table.sheet0 col.col2 { width:46.76666613pt }
+                            table.sheet0 col.col3 { width:48.12222167pt }
+                            table.sheet0 col.col4 { width:51.51111052pt }
+                            table.sheet0 col.col5 { width:83.36666571pt }
+                            table.sheet0 col.col6 { width:51.51111052pt }
+                            table.sheet0 col.col7 { width:70.48888808pt }
+                            table.sheet0 col.col8 { width:27.1111108pt }
+                            table.sheet0 col.col9 { width:27.78888857pt }
+                            table.sheet0 col.col10 { width:16.94444425pt }
+                            table.sheet0 col.col11 { width:33.8888885pt }
+                            table.sheet0 col.col12 { width:34.56666627pt }
+                            table.sheet0 col.col13 { width:38.63333289pt }
+                            table.sheet0 tr { height:12.75pt }
+                            table.sheet0 tr.row0 { height:11.25pt }
+                            table.sheet0 tr.row1 { height:11.25pt }
+                            table.sheet0 tr.row2 { height:15.75pt }
+                            table.sheet0 tr.row3 { height:15.75pt }
+                            table.sheet0 tr.row4 { height:10.5pt }
+                            table.sheet0 tr.row5 { height:11.25pt }
+                            table.sheet0 tr.row6 { height:10.5pt }
+                            table.sheet0 tr.row7 { height:10.5pt }
+                            table.sheet0 tr.row8 { height:10.5pt }
+                            table.sheet0 tr.row9 { height:11.25pt }
+                            table.sheet0 tr.row10 { height:10.5pt }
+                            table.sheet0 tr.row30 { height:21.75pt }
+                        </style>
+                        <style>
+                            @page { margin-left: 0.7in; margin-right: 0.7in; margin-top: 0.75in; margin-bottom: 0.75in; }
+                            body { margin-left: 0.7in; margin-right: 0.7in; margin-top: 0.75in; margin-bottom: 0.75in; }
+                        </style>
+                        <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0" style="border-color: transparent">
+                            <col class="col0"/>
+                            <col class="col1"/>
+                            <col class="col2"/>
+                            <col class="col3"/>
+                            <col class="col4"/>
+                            <col class="col5"/>
+                            <col class="col6"/>
+                            <col class="col7"/>
+                            <col class="col8"/>
+                            <col class="col9"/>
+                            <col class="col10"/>
+                            <col class="col11"/>
+                            <col class="col12"/>
+                            <col class="col13"/>
+                            <tbody>
+                                <tr class="row0">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row1">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row2">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style1 s style1" colspan="5">АКТ</td>
+                                    <td class="column6" rowspan="2">&#160;</td>
+                                    <td class="column7 style2 s style2" rowspan="2">Номер документа</td>
+<!--                                    <td class="column7 style2 s style2" rowspan="2">Дата складання</td>-->
+                                    <td class="column8 style2 s style2" colspan="5">Звітний період</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row3">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style1 s style1" colspan="5">ПРИЙНЯТТЯ ВИКОНАНИХ РОБІТ</td>
+                                    <td class="column8 style2 s style2" colspan="3">З</td>
+                                    <td class="column11 style2 s style2" colspan="2">До</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row4">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7 style2 s">
+                                        <span t-out="rec.work_order_number or '-'"/>
+                                    </td>
+<!--                                    <td class="column7 style2 s">-->
+<!--                                        <span t-out="request.env['hd.report.utils.abstract'].get_param_or_empty(context_timestamp(datetime.datetime.now()), 'date')"/>-->
+<!--                                    </td>-->
+                                    <td class="column8 style2 s style2" colspan="3">
+                                        <span t-out="request.env['hd.report.utils.abstract'].get_param_or_empty(context_timestamp(rec.formed_datetime), 'datetime')"/>
+                                    </td>
+                                    <td class="column11 style2 s style2" colspan="2">
+                                        <span t-out="request.env['hd.report.utils.abstract'].get_param_or_empty(context_timestamp(rec.done_datetime), 'datetime')"/>
+                                    </td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row5">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row6">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="2">Виконавець:</td>
+                                    <td class="column3 style0 s style0" colspan="3">
+                                        <span t-out="rec.contractor_id.name or rec.employee_id.name or '-'"/>
+                                    </td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row7">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="2">Замовник:</td>
+                                    <td class="column3 style0 s style0" colspan="3">
+                                        <span t-out="rec.equipment_id.department_id.name or '-'"/>
+                                    </td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row8">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="2">Об'єкт ремонту:</td>
+                                    <td class="column3 style0 s style0" colspan="3">
+                                        <span t-out="'{} інв. {} ({})'.format(rec.equipment_id.name, rec.equipment_id.inventory_no, rec.equipment_id.technological_position_id.name)"/>
+                                    </td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row9">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row10">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style2 s style2" rowspan="2">Номер</td>
+                                    <td class="column2 style2 s style2" colspan="6" rowspan="2">Найменування робіт</td>
+<!--                                    <td class="column7 style2 s style2" rowspan="2">Одиниця виміру</td>-->
+                                    <td class="column8 style2 s style2" colspan="2" rowspan="2">Фактичний час</td>
+                                    <td class="column10 style2 s style2" colspan="4" rowspan="2">Коментар</td>
+                                </tr>
+                                <tr class="row11">
+                                    <td class="column0">&#160;</td>
+                                </tr>
+                                <t t-set="operations_duration_sum" t-value="0"/>
+                                <tr t-foreach="rec.work_order_operation_line_ids.filtered(lambda x: x.is_done)" t-as="operation" class="row12">
+                                    <t t-set="operations_duration_sum" t-value="operations_duration_sum + operation.actual_time"/>
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style4 n">
+                                         <span t-out="operation_index + 1"/>
+                                    </td>
+                                    <td class="column2 style5 s style5" colspan="6">
+                                        <span t-out="operation.operation_id.name"/>
+                                    </td>
+<!--                                    <td class="column7 style2 null"></td>-->
+                                    <td class="column8 style2 n style2" colspan="2">
+                                        <span t-out="operation.actual_time" t-options='{"widget": "float_time"}'/>
+                                    </td>
+                                    <td class="column10 style2 null style2" colspan="4"></td>
+                                </tr>
+
+                                <tr class="row12">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7 style2 null">ВСЬОГО:</td>
+                                    <td class="column8 style2 n style2" colspan="2">
+                                        <span t-out="operations_duration_sum" t-options='{"widget": "float_time"}'/>
+                                    </td>
+                                </tr>
+
+                                <tr class="row14">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row15">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="12">Використані такі матеріали та комплектуючі:</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row16">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row17">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style2 s style2" rowspan="2">Номер</td>
+                                    <td class="column2 style2 s style2" colspan="5" rowspan="2">Найменування</td>
+                                    <td class="column7 style2 s style2" rowspan="2">Код</td>
+                                    <td class="column8 style2 s style2" colspan="2" rowspan="2">Кількість</td>
+                                    <td class="column10 style2 s style2" colspan="2" rowspan="2">Одиниця виміру</td>
+                                    <td class="column12 style2 s style2" colspan="2" rowspan="2">Вартість</td>
+                                </tr>
+                                <tr class="row18">
+                                    <td class="column0">&#160;</td>
+                                </tr>
+
+                                <t t-set="operation_lines_summ" t-value="0"/>
+                                <t t-if="rec.work_order_tmc_line_ids">
+                                    <tr t-foreach="rec.work_order_tmc_line_ids" t-as="tmc_line" class="row19">
+                                        <t t-set="operation_lines_summ" t-value="operation_lines_summ + tmc_line.real_cost"/>
+                                        <td class="column0">&#160;</td>
+                                        <td class="column1 style2 n">
+                                            <span t-out="tmc_line_index + 1"/>
+                                        </td>
+                                        <td class="column2 style5 s style5" colspan="5">
+                                            <span t-out="tmc_line.product_id.name or '-'"/>
+                                        </td>
+                                        <td class="column7 style2 s">
+                                            <span t-out="tmc_line.product_id.default_code or '-'"/>
+                                        </td>
+                                        <td class="column10 style2 n style2" colspan="2">
+                                            <span t-out="tmc_line.actual_used or 0" t-options='{"widget": "float", "precision": 3}'/>
+                                        </td>
+                                        <td class="column8 style5 s style5" colspan="2">
+                                            <span t-out="tmc_line.product_uom.name or '-'"/>
+                                        </td>
+                                        <td class="column12 style2 n style2" colspan="2">
+                                            <span t-out="tmc_line.real_cost or 0"/>
+                                        </td>
+                                    </tr>
+                                </t>
+
+                                <tr class="row19">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style2 n"/>
+                                    <td class="column2 style5 s style5" colspan="5"/>
+                                    <td class="column7 style2 s"/>
+                                    <td class="column10 style2 n style2" colspan="2"/>
+                                    <td class="column8 style5 s style5" colspan="2"/>
+                                    <td class="column12 style2 n style2" colspan="2"/>
+                                </tr>
+
+                                <t t-set="tmc_lines_length" t-value="len(rec.work_order_tmc_line_ids)"/>
+                                <t t-if="rec.work_order_tmc_s_m_line_ids">
+                                    <tr t-foreach="rec.work_order_tmc_s_m_line_ids" t-as="tmc_line" class="row19">
+                                        <t t-set="operation_lines_summ" t-value="operation_lines_summ + tmc_line.real_cost"/>
+                                        <td class="column0">&#160;</td>
+                                        <td class="column1 style2 n">
+                                            <span t-out="tmc_line_index + tmc_lines_length + 1"/>
+                                        </td>
+                                        <td class="column2 style5 s style5" colspan="5">
+                                            <span t-out="tmc_line.product_id.name or '-'"/>
+                                        </td>
+                                        <td class="column7 style2 s">
+                                            <span t-out="tmc_line.product_id.default_code or '-'"/>
+                                        </td>
+                                        <td class="column10 style2 n style2" colspan="2">
+                                            <span t-out="tmc_line.actual_used or 0" t-options='{"widget": "float", "precision": 3}'/>
+                                        </td>
+                                        <td class="column8 style5 s style5" colspan="2">
+                                            <span t-out="tmc_line.product_uom.name or '-'"/>
+                                        </td>
+                                        <td class="column12 style2 n style2" colspan="2">
+                                            <span t-out="tmc_line.real_cost or 0" t-options='{"widget": "float", "precision": 2}'/>
+                                        </td>
+                                    </tr>
+                                </t>
+
+                                <tr class="row20">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8 style6 null"></td>
+                                    <td class="column9 style7 null"></td>
+                                    <td class="column10 style7 s style7" colspan="2">ВСЬОГО:</td>
+                                    <td class="column12 style8 n style8" colspan="2">
+                                        <span t-out="operation_lines_summ" t-options='{"widget": "float", "precision": 2}'/>
+                                    </td>
+                                </tr>
+                                <tr class="row21">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row22">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="12">Для виконання робіт було залучено:</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row23">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row24">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style2 s style2" rowspan="2">Номер</td>
+                                    <td class="column2 style2 s style2" colspan="4" rowspan="2">ПІП співробітника</td>
+                                    <td class="column6 style2 s style2" colspan="3" rowspan="2">Кваліфікація</td>
+                                    <td class="column9 style2 s style2" colspan="3" rowspan="2">Час роботи (годин)</td>
+                                    <td class="column12 style2 s style2" colspan="2" rowspan="2">Вартість</td>
+                                </tr>
+                                <tr class="row25">
+                                    <td class="column0">&#160;</td>
+                                </tr>
+
+                                <t t-set="hours_sum" t-value="0"/>
+                                <tr t-foreach="rec.employee_ids" t-as="employee" class="row26">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style2 n">
+                                        <span t-out="employee_index + 1"/>
+                                    </td>
+                                    <td class="column2 style5 n style5" colspan="4">
+                                        <span t-out="employee.name"/>
+                                    </td>
+                                    <td class="column6 style5 style5" colspan="3">
+                                        <span t-out="employee.job_id.name"/>
+                                    </td>
+                                    <td class="column9 style2 style2" colspan="3">-</td>
+
+                                    <t t-set="cost" t-value="0"/>
+                                    <t t-set="hours_sum" t-value="hours_sum + cost"/>
+                                    <td class="column12 style2 n style2" colspan="2">
+                                        <span t-out="cost"/>
+                                    </td>
+                                </tr>
+
+                                <tr class="row27">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9 style6 s style6" colspan="3">ВСЬОГО:</td>
+                                    <td class="column12 style8 n style8" colspan="2">
+                                        <span t-out="hours_sum"/>
+                                    </td>
+                                </tr>
+                                <tr class="row28">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row29">
+                                    <t t-set="total_sum" t-value="operation_lines_summ + hours_sum"/>
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style9 s style9" colspan="3">Усього надано послуг на суму:</td>
+                                    <td class="column4 style10 n">
+                                        <span t-out="total_sum"/>
+                                    </td>
+                                    <td class="column5 style11 s style11" colspan="8">
+                                        <span t-out="'гривень ({})'.format(request.env['hd.report.utils.abstract'].get_num_to_words_repr(total_sum).capitalize())"/>
+                                    </td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row30">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style12 s style12" colspan="12">Перераховані вище послуги виконані повністю і в строк. Замовник претензій щодо обсягу, якості та термінів надання
+                                        послуг не має.</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row31">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1 style3 s style3" colspan="3">Представник замовника</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6 style3 s style3" colspan="5">Представник виконавця</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row32">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4">&#160;</td>
+                                    <td class="column5">&#160;</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8">&#160;</td>
+                                    <td class="column9">&#160;</td>
+                                    <td class="column10">&#160;</td>
+                                    <td class="column11">&#160;</td>
+                                    <td class="column12">&#160;</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                                <tr class="row33">
+                                    <td class="column0">&#160;</td>
+                                    <td class="column1">&#160;</td>
+                                    <td class="column2">&#160;</td>
+                                    <td class="column3">&#160;</td>
+                                    <td class="column4 style13 s style13" colspan="2">(підпис)</td>
+                                    <td class="column6">&#160;</td>
+                                    <td class="column7">&#160;</td>
+                                    <td class="column8 style13 s style13" colspan="5">(підпис)</td>
+                                    <td class="column13">&#160;</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_schedule_request_rel_view_pivot" model="ir.ui.view">
+        <field name="name">maintenance.schedule.request.rel.pivot</field>
+        <field name="model">maintenance.schedule.request.rel</field>
+        <field name="arch" type="xml">
+            <pivot string="Current Maintenance Schedule" default_order="equipment_id">
+                <field name="contractor_planned_execution_cost" string="Contractor"/>
+                <field name="components_planned_cost" string="Components"/>
+                <field name="supply_material_planned_cost" string="Materials"/>
+                <field name="total_planned_cost" type="measure"/>
+
+                <field name="request_date" interval="month" type="col"/>
+                <field name="maintenance_plan_schedule_id" type="col"/>
+
+                <field name="major_maintenance_type" type="row"/>
+                <field name="equipment_category_id" type="row"/>
+                <field name="equipment_id" type="row"/>
+<!--                <field name="maintenance_kind_id" type="row"/>-->
+            </pivot>
+        </field>
+    </record>
+
+    <record id="maintenance_schedule_request_rel_view_form" model="ir.ui.view">
+        <field name="name">maintenance.schedule.request.rel.form</field>
+        <field name="model">maintenance.schedule.request.rel</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="maintenance_request_id" readonly="1"/>
+                        <field name="maintenance_plan_schedule_id" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="maintenance_schedule_request_rel_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.schedule.request.rel.tree</field>
+        <field name="model">maintenance.schedule.request.rel</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom" create="0" edit="0" delete="0">
+                <field name="equipment_id"/>
+                <button name="action_open_equipment_in_new_tab" type="object" icon="oi-launch"
+                        context="{'equipment_id': equipment_id}"/>
+                <field name="maintenance_request_id"/>
+                <button name="action_open_request_in_new_tab" type="object" icon="oi-launch"
+                        context="{'maintenance_request_id': maintenance_request_id}"/>
+                <field name="components_planned_cost" string="Components" optional="hide"/>
+                <field name="supply_material_planned_cost" string="Materials" optional="hide"/>
+                <field name="contractor_planned_execution_cost" string="Contractor" optional="hide"/>
+                <field name="total_planned_cost"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- ACTIONS (WINDOW) -->
+    <record id="maintenance_plan_schedule_request_rel_action" model="ir.actions.act_window">
+        <field name="name">Current Plan Maintenance Schedule</field>
+        <field name="res_model">maintenance.schedule.request.rel</field>
+        <field name="view_mode">pivot</field>
+        <field name="help" type="html">
+            <p>Maintenance Plan Schedule Report
+            </p>
+        </field>
+    </record>
+
+</odoo>

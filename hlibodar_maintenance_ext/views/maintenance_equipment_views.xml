@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+       <!-- equipment : views -->
+    <record id="hr_equipment_view_form_inherit2" model="ir.ui.view">
+        <field name="name">equipment.form.inherit</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <xpath expr="header" position="inside">
+                <button string="To New" type="object"
+                        name="action_to_new" class="btn-primary"
+                        invisible="stage_id"
+                />
+                <button string="To In Operation" type="object"
+                        name="action_to_in_operation" class="btn-primary"
+                        invisible="stage_id in [%(hlibodar_maintenance_ext.in_operation)d, %(hlibodar_maintenance_ext.out_of_service)d]"
+                />
+                <button string="To Idle" type="object"
+                        name="action_to_idle" class="btn-primary"
+                        invisible="stage_id in [%(hlibodar_maintenance_ext.idle)d, %(hlibodar_maintenance_ext.conservation)d, %(hlibodar_maintenance_ext.out_of_service)d]"
+                />
+                <button string="To Conservation" type="object"
+                        name="action_to_conservation" class="btn-primary"
+                        invisible="stage_id in [%(hlibodar_maintenance_ext.conservation)d, %(hlibodar_maintenance_ext.out_of_service)d]"
+                />
+                <field name="is_request_in_progress" invisible="1"/>
+                <button string="To Out Of Service" type="object"
+                        name="action_to_out_of_service" class="btn-secondary"
+                        confirm="Are you sure you want to decommission this equipment? It is not possible to return the equipment to operation from this status"
+                        invisible="stage_id in [%(hlibodar_maintenance_ext.new)d,%(hlibodar_maintenance_ext.out_of_service)d] or is_request_in_progress"
+                />
+                <button string="To Out Of Service" type="object"
+                        name="action_to_out_of_service" class="btn-secondary"
+                        confirm="Due to the fact that Maintenance Requests are in the status 'In progress', submitted to the Repair Facility during operation, such requests will not be processed and it will not be possible to record the work on them, it is recommended to complete the work on such Requests right away. Are you sure you want to decommission this equipment? It is not possible to return the equipment to operation from this status"
+                        invisible="stage_id in [%(hlibodar_maintenance_ext.new)d,%(hlibodar_maintenance_ext.out_of_service)d] or not is_request_in_progress"
+                />
+                <field name="stage_id" widget="statusbar"/>
+            </xpath>
+            <button name="%(maintenance.hr_equipment_request_action_from_equipment)d" position="replace">
+                <button name="show_maintenance_requests"
+                        type="object"
+                        class="oe_stat_button"
+                        context="{'default_company_id': company_id}"
+                        icon="fa-wrench">
+                    <field string="Maintenance Requests" name="hb_maintenance_requests_count" widget="statinfo"/>
+                </button>
+            </button>
+
+            <xpath expr="//sheet/group/group[1]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//sheet/group/group[2]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//field[@name='technician_user_id']" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='location']" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='assign_date']" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='scrap_date']" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='department_id']" position="attributes">
+                <attribute name="string">User-Department</attribute>
+            </xpath>
+            <xpath expr="//field[@name='department_id']" position="after">
+                <field name="competence_ids" widget="many2many_tags"/>
+            </xpath>
+            <xpath expr="//field[@name='technician_user_id']" position="after">
+                <field name="owner_partner_id"/>
+                <field name="is_rented"/>
+                <field name="basic_product_id"
+                       invisible="is_rented"
+                       context="{
+                            'default_detailed_type': 'assets',
+                            'tree_view_ref': 'hd_product.product_template_asset_tree_view',
+                       }"/>
+                <field name="technological_position_id" domain="[('company_id', 'in', [company_id, False])]"/>
+                <field name="department_ids" widget="many2many_tags"/>
+                <field name="is_involvement_of_contractors"/>
+                <field name="contractor_ids" widget="many2many_tags"/>
+            </xpath>
+
+            <xpath expr="//notebook[last()]" position="inside">
+                <page string="Measurable Indicators" name="measurable_indicators">
+                    <field name="equipment_indicators_line_ids" nolabel="1">
+                        <tree editable="bottom">
+                            <field name="measurable_indicator_id"/>
+                            <field name="current_value" readonly="id"/>
+                            <field name="measurable_indicator_uom_id"/>
+                            <field name="last_change_date" widget="datetime"/>
+                            <button name="action_change_equipment_indicator_value" type="object"
+                                    string="Change value" class="btn btn-link" icon="fa-pencil"/>
+                        </tree>
+                    </field>
+                </page>
+                <page name="description" position="move"/>
+            </xpath>
+            <xpath expr="//notebook//page[@name='maintenance']" position="attributes">
+                <attribute name="string">Maintenance Plan</attribute>
+            </xpath>
+            <xpath expr="//notebook//page[@name='product_information']" position="attributes">
+                <attribute name="string">Repair Object Information</attribute>
+            </xpath>
+            <xpath expr="//notebook//page[@name='product_information']/group/group[1]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//notebook//page[@name='product_information']/group/group[1]" position="inside">
+                <field name="manufacturing_plant"/>
+                <field name="passport_number"/>
+                <field name="factory_number"/>
+                <field name="technological_number"/>
+                <field name="inventory_no"/>
+            </xpath>
+            <xpath expr="//notebook//page[@name='product_information']/group/group[2]" position="attributes">
+                <attribute name="class">o_hd_inner_group_grid_extended</attribute>
+            </xpath>
+            <xpath expr="//notebook//page[@name='product_information']/group/group[2]" position="inside">
+                <label for="period_of_useful_use"/>
+                <div class="o_row">
+                    <field name="period_of_useful_use" class="oe_inline o_input_8ch"/>
+                    <span>Months</span>
+                </div>
+                <label for="downtime_without_rescheduling"/>
+                <div class="o_row">
+                    <field name="downtime_without_rescheduling" class="oe_inline o_input_8ch"/>
+                    <span>Days</span>
+                </div>
+                <field name="commissioning_date" widget="date"/>
+                <field name="release_date" widget="date"/>
+                <field name="resource_calendar_id"/>
+                <field name="equipment_document_ids" widget="many2many_binary"/>
+            </xpath>
+        </field>
+    </record>
+
+<!--    Remove required flag for maintenance_team_id field-->
+<!--    Make it invisible as it was moved to maintenance.plan-->
+    <record id="hr_equipment_view_form" model="ir.ui.view">
+        <field name="name">hr.equipment.view.form.inherit.hlibodar_maintenance_ext</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='maintenance_team_id']" position="attributes">
+                <attribute name="required">0</attribute>
+<!--                <attribute name="invisible">1</attribute>-->
+            </xpath>
+        </field>
+    </record>
+
+
+    <record id="hr_equipment_view_tree" model="ir.ui.view">
+        <field name="name">hr.equipment.view.tree.inherit.hlibodar_maintenance_ext</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="before">
+                <field name="inventory_no" string="Inv. №"/>
+            </field>
+            <field name="name" position="after">
+                <field name="stage_id" optional="show"/>
+            </field>
+
+            <field name="assign_date" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="serial_no" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="technician_user_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="category_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+
+            <field name="company_id" position="attributes">
+                <attribute name="optional">show</attribute>
+            </field>
+
+             <field name="employee_id" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </field>
+            <field name="technician_user_id" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </field>
+
+            <field name="department_id" position="attributes">
+                <attribute name="string">User Subdivision</attribute>
+            </field>
+
+            <field name="company_id" position="after">
+                <field name="maintenance_team_id" optional="hide"/>
+            </field>
+
+            <field name="category_id" position="after">
+                <field name="owner_partner_id" optional="show"/>
+                <field name="basic_product_id" optional="show"/>
+                <field name="technological_position_id" optional="show"/>
+            </field>
+        </field>
+    </record>
+
+<!--    <record id="hr_equipment_view_tree_inherit_tags" model="ir.ui.view">-->
+<!--        <field name="name">hr_equipment_view_tree.inherit.hlibodar_maintenance_ext</field>-->
+<!--        <field name="model">maintenance.equipment</field>-->
+<!--        <field name="inherit_id" ref="maintenance_equipment_tags.hr_equipment_view_tree"/>-->
+<!--        <field name="arch" type="xml">-->
+<!--            <field name="tag_ids" position="attributes">-->
+<!--                <attribute name="optional">hide</attribute>-->
+<!--            </field>-->
+<!--        </field>-->
+<!--    </record>-->
+
+    <record id="hr_equipment_view_tree_inherit_parent" model="ir.ui.view">
+        <field name="name">hr._equipment.view.tree.inherit.hlibodar_maintenance_ext</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance_equipment_hierarchy.hr_equipment_view_tree"/>
+        <field name="arch" type="xml">
+            <field name="parent_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="maintenance_equipment_view_tree_inherit_hr" model="ir.ui.view">
+        <field name="name">maintenance.equipment.view.tree.inherit_hr.inherit.hlibodar_maintenance_ext</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="hr_maintenance.maintenance_equipment_view_tree_inherit_hr"/>
+        <field name="arch" type="xml">
+            <field name="employee_id" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+            <field name="department_id" position="attributes">
+                <attribute name="optional">show</attribute>
+            </field>
+        </field>
+    </record>
+
+
+    <record id="hr_equipment_view_kanban_inherit" model="ir.ui.view">
+        <field name="name">equipment.kanban.inherit</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_kanban" />
+        <field name="arch" type="xml">
+            <xpath expr="//kanban" position="attributes">
+                <attribute name="default_group_by">stage_id</attribute>
+            </xpath>
+            <field name="activity_state" position="after">
+                <field name="stage_id" />
+            </field>
+            <xpath expr="//div[hasclass('oe_kanban_bottom_left')]" position="inside">
+                <div class="badge badge-primary" t-if="record.stage_id.value">
+                    <t t-out="record.stage_id.value" />
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_equipment_view_search" model="ir.ui.view">
+        <field name="name">hr.equipment.view.search.inherit.hlibodar_maintenance_ext</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_search"/>
+        <field name="arch" type="xml">
+            <field name="name" position="attributes">
+                <attribute name="filter_domain">
+                    ['|', ('name', 'ilike', self), ('inventory_no', 'ilike', self)]
+                </attribute>
+            </field>
+            <field name="name" position="after">
+                <field name="inventory_no"/>
+                <field name="company_id"/>
+                <field name="technological_position_id"/>
+            </field>
+            <field name="owner_user_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <xpath expr="//search" position="inside">
+                <searchpanel class="o_hd_base_search_panel_extended">
+                    <field name="technological_position_id" enable_counters="1" expand="1" limit="0"/>
+                </searchpanel>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="maintenance.hr_equipment_action" model="ir.actions.act_window">
+        <field name="res_model">maintenance.equipment</field>
+        <field name="view_mode">tree,kanban,form</field>
+        <field name="view_id"/>
+        <field name="context">{'technological_position_display': 'short'}</field>
+    </record>
+</odoo>

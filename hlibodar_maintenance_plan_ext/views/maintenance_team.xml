@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_team_view_form" model="ir.ui.view">
+        <field name="name">hl.maintenance.team.form</field>
+        <field name="model">maintenance.team</field>
+        <field name="inherit_id" ref="maintenance.maintenance_team_view_form" />
+        <field name="arch" type="xml">
+            <field name="member_ids" position="after">
+                <field name="employee_ids" widget="many2many_tags"/>
+<!--                Used in maintenance_team_id domain and must be without multi-company group-->
+                <field name="company_id" invisible="1"/>
+            </field>
+            <field name="company_id" position="after">
+                <field name="hlibodar_permanent_working"/>
+                <field name="resource_calendar_id"  invisible="hlibodar_permanent_working" required="not hlibodar_permanent_working"/>
+            </field>
+
+             <field name="member_ids" position="attributes">
+                 <attribute name="invisible">1</attribute>
+             </field>
+        </field>
+    </record>
+
+    <record id="maintenance_team_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.team.tree</field>
+        <field name="model">maintenance.team</field>
+        <field name="inherit_id" ref="maintenance.maintenance_team_view_tree" />
+        <field name="arch" type="xml">
+            <field name="member_ids" position="before">
+                <field name="employee_ids" widget="many2many_tags"/>
+<!--                Used in maintenance_team_id domain and must be without multi-company group-->
+                <field name="company_id" invisible="1"/>
+            </field>
+            <field name="company_id" position="after">
+                <field name="hlibodar_permanent_working"/>
+                <field name="resource_calendar_id"  required="not hlibodar_permanent_working"/>
+                <button name="show_working_hours" invisible="1" type="object" string="Show Working Days" class="btn btn-info"/>
+            </field>
+
+            <field name="member_ids" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="maintenance_team_view_tree__base_maintenance" model="ir.ui.view">
+        <field name="name">maintenance.team.tree.inherit.hlibodar</field>
+        <field name="model">maintenance.team</field>
+        <field name="inherit_id" ref="base_maintenance.maintenance_team_view_tree" />
+        <field name="arch" type="xml">
+            <field name="description" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>

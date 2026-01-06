@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="technological_position_view_form" model="ir.ui.view">
+        <field name="name">technological.position.view.form</field>
+        <field name="model">technological.position</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="parent_id"/>
+                        </group>
+                        <group>
+                            <field name="top_level_parent_id"/>
+                            <field name="company_id" readonly="top_level_parent_id"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Child records">
+                            <field name="child_ids" widget="many2many"/>
+                        </page>
+                        <page string="Equipments">
+                            <field name="equipment_ids" widget="many2many"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="technological_position_view_tree" model="ir.ui.view">
+        <field name="name">technological.position.view.tree</field>
+        <field name="model">technological.position</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="complete_name"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="technological_position_view_search" model="ir.ui.view">
+        <field name="name">technological.position.view.search</field>
+        <field name="model">technological.position</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="complete_name"/>
+                <field name="company_id"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="technological_position_action" model="ir.actions.act_window">
+        <field name="name">Technological positions</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">technological.position</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="maintenance.hr_equipment_request_action" model="ir.actions.act_window">
+        <field name="domain">[('is_preventive_idle','=', False), ]</field>
+    </record>
+    <record id="maintenance.hr_equipment_request_action_from_equipment" model="ir.actions.act_window">
+        <field name="domain">[('is_preventive_idle','=', False)]</field>
+    </record>
+    <record id="maintenance.hr_equipment_request_action_cal" model="ir.actions.act_window">
+        <field name="domain">[('is_preventive_idle','=', False)]</field>
+    </record>
+    <record id="hlibodar_maintenance_request_form_inherit"  model="ir.ui.view" >
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_form"/>
+        <field name="name">hlibodar_maintenance_request_form_inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="arch" type="xml">
+            <field name="equipment_id" position="attributes">
+                <attribute name="string">Об'єкт ремонту</attribute>
+            </field>
+            <field name="schedule_date" position="attributes">
+                <attribute name="readonly">stage_id in [%(hlibodar_data.cancel)d,%(hlibodar_data.done)d] or archive</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>

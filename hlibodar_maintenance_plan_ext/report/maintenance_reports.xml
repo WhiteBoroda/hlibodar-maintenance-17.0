@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_portrait" model="report.paperformat">
+        <field name="name">Default Paper Format</field>
+        <field name="default" eval="True"/>
+        <field name="format">custom</field>
+        <field name="page_height">297</field>
+        <field name="page_width">210</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">10</field>
+        <field name="margin_bottom">10</field>
+        <field name="margin_left">7</field>
+        <field name="margin_right">7</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">35</field>
+        <field name="disable_shrinking" eval="False"/>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="paperformat_landscape" model="report.paperformat">
+        <field name="name">Default Landscape Paper Format</field>
+        <field name="default" eval="True"/>
+        <field name="format">custom</field>
+        <field name="page_height">297</field>
+        <field name="page_width">210</field>
+        <field name="orientation">Landscape</field>
+        <field name="margin_top">10</field>
+        <field name="margin_bottom">10</field>
+        <field name="margin_left">7</field>
+        <field name="margin_right">7</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">35</field>
+        <field name="disable_shrinking" eval="False"/>
+        <field name="dpi">90</field>
+    </record>
+
+
+    <record id="work_order_action_report" model="ir.actions.report">
+        <field name="name">Наряд на виконання робіт</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hlibodar_maintenance_plan_ext.report_work_order</field>
+        <field name="print_report_name">object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="paperformat_id" ref="hlibodar_maintenance_plan_ext.paperformat_portrait"></field>
+    </record>
+
+    <record id="request_for_release_of_goods_action_report" model="ir.actions.report">
+        <field name="name">Вимога на відпуск ТМЦ</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hlibodar_maintenance_plan_ext.report_request_for_release_of_goods</field>
+        <field name="print_report_name">object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="paperformat_id" ref="hlibodar_maintenance_plan_ext.paperformat_landscape"></field>
+    </record>
+
+    <record id="work_completion_action_report" model="ir.actions.report">
+        <field name="name">Акт виконаних робіт</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hlibodar_maintenance_plan_ext.report_work_completion</field>
+        <field name="print_report_name">object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="paperformat_id" ref="hlibodar_maintenance_plan_ext.paperformat_portrait"></field>
+    </record>
+
+    <record id="request_for_writeoff_of_goods_action_report" model="ir.actions.report">
+        <field name="name">Документ на списання ТМЦ</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hlibodar_maintenance_plan_ext.report_request_for_writeoff_of_goods</field>
+        <field name="print_report_name">object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="paperformat_id" ref="hlibodar_maintenance_plan_ext.paperformat_portrait"></field>
+    </record>
+
+    <record id="request_for_return_of_goods_action_report" model="ir.actions.report">
+        <field name="name">Вимоги на повернення ТМЦ</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hlibodar_maintenance_plan_ext.report_request_for_return_of_goods</field>
+        <field name="print_report_name">object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="paperformat_id" ref="hlibodar_maintenance_plan_ext.paperformat_portrait"></field>
+    </record>
+</odoo>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="schedule_approver_view_tree" model="ir.ui.view">
+        <field name="name">schedule.approver.tree</field>
+        <field name="model">schedule.approver</field>
+        <field name="arch" type="xml">
+            <tree editable="top" default_order="sequence, name">
+                <field name="sequence" widget="handle"/>
+                <field name="active" column_invisible="1"/>
+                <field name="job_position_id" />
+                <field name="domain_employee_ids" column_invisible="1" optional="hide"/>
+                <field name="employee_id" domain="[('id', 'in', domain_employee_ids)]" optional="hide"/>
+                <!-- <field name="company_id" optional="hide"/> -->
+                <field name="is_from_main_company"/>
+                <field name="local" readonly="1" optional="hide"/>
+                <field name="sch_approver_line_ids" widget="many2many_tags" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+    <record id="schedule_approver_action" model="ir.actions.act_window">
+        <field name="name">Schedule Approver</field>
+        <field name="res_model">schedule.approver</field>
+        <field name="view_mode">tree</field>
+        <field name="context">{'local': False, 'default_local': False}</field>
+        <field name="domain">[('local','=', False)]</field>
+    </record>
+    <record id="schedule_local_approver_action" model="ir.actions.act_window">
+        <field name="name">Schedule Local Approver</field>
+        <field name="res_model">schedule.approver</field>
+        <field name="view_mode">tree</field>
+        <field name="context">{'local': True, 'default_local': True}</field>
+        <field name="domain">[('local','=', True)]</field>
+    </record>
+</odoo>

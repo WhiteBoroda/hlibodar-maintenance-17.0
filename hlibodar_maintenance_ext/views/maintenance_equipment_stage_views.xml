@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_equipment_stage_view_form" model="ir.ui.view">
+        <field name="name">maintenance.equipment.stage.form</field>
+        <field name="model">maintenance.equipment.stage</field>
+        <field name="arch" type="xml">
+            <form string="Equipment Status">
+                <header />
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="bg-danger"
+                        invisible="active"
+                    />
+                    <field name="active" invisible="1" />
+                    <div class="oe_title">
+                        <label for="name" class="oe_edit_only" />
+                        <h1>
+                            <field name="name" placeholder="e.g. Operational" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="sequence"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="maintenance_equipment_stage_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.equipment.stage.tree</field>
+        <field name="model">maintenance.equipment.stage</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle" />
+                <field name="name" />
+            </tree>
+        </field>
+    </record>
+    <record id="maintenance_equipment_stage_view_search" model="ir.ui.view">
+        <field name="name">maintenance.equipment.stage.search</field>
+        <field name="model">maintenance.equipment.stage</field>
+        <field name="arch" type="xml">
+            <search string="Equipment Status">
+                <field name="name" />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active','=',False)]"
+                />
+            </search>
+        </field>
+    </record>
+    <record id="maintenance_equipment_stage_action" model="ir.actions.act_window">
+        <field name="name">Equipment Stages</field>
+        <field name="res_model">maintenance.equipment.stage</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="oe_view_nocontent_create">
+            Click to set a new stage for your equipments.
+          </p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_maintenance_equipment_open_new" model="ir.actions.act_window">
+        <field name="name">create.new.maintenance.plan</field>
+        <field name="res_model">maintenance.plan</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <record id="hr_equipment_view_form_inherit_ext" model="ir.ui.view">
+        <field name="name">equipment.form.inherit.ext</field>
+        <field name="inherit_id" ref="maintenance_plan.hr_equipment_view_form"/>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <!-- <button name="%(maintenance_plan.maintenance_plan_equipment_action)d" position="after">
+                <button name="hl_request_action_preventive" type="object" class="oe_stat_button" icon="fa-list" >
+                    <field string="Plans" name="search_maintenance_plan_count" widget="statinfo" />
+                </button> 
+            </button> -->
+
+            <xpath expr="//button[field[@name='search_maintenance_plan_count']]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree" position="attributes">
+                <attribute name="create">false</attribute>
+                <attribute name="editable">bottom</attribute>
+                <attribute name="decoration-muted">not active</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree" position="inside">
+                <field name="active" column_invisible="1"/>
+<!--                Used in maintenance_team_id domain and must be without multi-company group-->
+                <field name="company_id" invisible="1"/>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='maintenance_kind_id']" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='maintenance_kind_id']" position="after">
+                <field name="department_ids" widget="many2many_tags"/>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='next_maintenance_date']" position="before">
+                <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='start_maintenance_date']" position="move"/>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='maintenance_kind_id']" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='duration']" position="attributes">
+                <attribute name="widget">float_time</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='maintenance_team_id']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='name']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='maintenance_plan_horizon']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree/field[@name='planning_step']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']" position="after">
+                <button type="action" name="%(action_maintenance_equipment_open_new)d"
+                        string="Create"  icon="fa-plus"
+                        context="{
+                            'default_equipment_id': id,
+                            'maintenance_team_id': maintenance_team_id,
+                            'company_id': company_id
+                        }"
+                />
+            </xpath>
+            <xpath expr="//field[@name='maintenance_plan_ids']/tree" position="inside">
+                <button type="object" name="action_open_plan_form_view" string="Edit" icon="fa-edit"/>
+            </xpath>
+
+            <xpath expr="//notebook[last()]" position="inside">
+                <page string="Components" name="components">
+                    <field name="plan_component_line_ids">
+                        <tree editable="bottom" create="0">
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" readonly="1"/>
+                            <field name="quantity" readonly="maintenance_map_id"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" readonly="maintenance_map_id"
+                                   domain="product_uom_domain"/>
+                            <field name="planned_cost"/>
+                            <field name="maintenance_kind_id"/>
+                            <field name="maintenance_map_id" readonly="1" optional="hide"/>
+                            <field name="operation_id" readonly="1" optional="hide"/>
+                        </tree>
+                    </field>
+                </page>
+                <page string="Supplies and Material" name="supplies_material">
+                    <field name="plan_supplies_material_line_ids">
+                        <tree editable="bottom" create="0">
+                            <field name="product_categ_id" column_invisible="1"/>
+                            <field name="product_id" readonly="1"/>
+                            <field name="quantity" readonly="maintenance_map_id"/>
+                            <field name="product_uom_domain" column_invisible="1"/>
+                            <field name="product_uom" readonly="maintenance_map_id"
+                                   domain="product_uom_domain"/>
+                            <field name="planned_cost"/>
+                            <field name="maintenance_kind_id"/>
+                            <field name="maintenance_map_id" readonly="1" optional="hide"/>
+                            <field name="operation_id" readonly="1" optional="hide"/>
+                        </tree>
+                    </field>
+                </page>
+<!--                <page string="Tools and Equipments" name="tools_equipment">-->
+<!--                    <field name="plan_tools_eqp_line_ids" readonly="1" options="{'no_open': True}">-->
+<!--                        <tree editable="bottom" no_open="1">-->
+<!--                            <field name="product_categ_id" invisible="1"/>-->
+<!--                            <field name="product_id" options="{'no_create': True}"/>-->
+<!--                            <field name="quantity"/>-->
+<!--                            <field name="product_uom"/>-->
+<!--                            <field name="operation_id"/>-->
+<!--                        </tree>-->
+<!--                    </field>-->
+<!--                </page>-->
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_equipment_view_form_inherit3" model="ir.ui.view">
+        <field name="name">equipment.form.inherit</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="hlibodar_maintenance_ext.hr_equipment_view_form_inherit2"/>
+        <field name="arch" type="xml">
+            <button name="action_to_out_of_service" position="after">
+                <button name="button_create_replanning" type="object" string="Create Replanning" class="btn btn-info"/>
+            </button>
+            <button name="action_change_equipment_indicator_value" position="after">
+                <button name="action_view_logs" type="object"
+                        string="View Logs" class="btn btn-info"/>
+            </button>
+        </field>
+    </record>
+
+    <record id="view_equipment_indicators_log_tree" model="ir.ui.view">
+        <field name="name">equipment.indicators.log.tree</field>
+        <field name="model">equipment.indicators.log</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="company_id"/>
+                <field name="maintenance_equipment_id" string="Equipment Name"/>
+                <field name="measurable_indicator_id" string="Measurable indicator"/>
+                <field name="equipment_indicators_line_value"/>
+                <field name="measurable_indicator_uom_id" string="Measurable indicator UOM"/>
+                <field name="change_date"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_equipment_indicators_log_search" model="ir.ui.view">
+        <field name="name">equipment.indicators.log.tree</field>
+        <field name="model">equipment.indicators.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="maintenance_equipment_id"/>
+                <field name="measurable_indicator_id"/>
+                <field name="change_date"/>
+                <field name="company_id"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_by_change_date" string="Change Date" context="{'group_by':'change_date:day'}"/>
+                    <filter name="group_by_equipment" string="Equipment Name"
+                            context="{'group_by':'maintenance_equipment_id'}"/>
+                    <filter name="group_by_measurable_indicator" string="Measurable indicator"
+                            context="{'group_by':'measurable_indicator_id'}"/>
+                          <filter name="group_by_company_id" string="Company"
+                            context="{'group_by':'company_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_equipment_indicators_log_tree" model="ir.actions.act_window">
+        <field name="name">Equipment Indicator Logs</field>
+        <field name="res_model">equipment.indicators.log</field>
+        <field name="view_mode">tree</field>
+        <field name="view_id" ref="view_equipment_indicators_log_tree"/>
+        <field name="context">{}</field>
+        <field name="domain">[('equipment_indicator_line_id', '=', id)]</field>
+    </record>
+
+    <record id="action_all_equipment_indicators_log_tree" model="ir.actions.act_window">
+        <field name="name">Equipment Indicator Logs</field>
+        <field name="res_model">equipment.indicators.log</field>
+        <field name="view_mode">tree</field>
+        <field name="view_id" ref="hlibodar_maintenance_plan_ext.view_equipment_indicators_log_tree"/>
+        <field name="context">{}</field>
+        <field name="domain">[]</field>
+    </record>
+</odoo>

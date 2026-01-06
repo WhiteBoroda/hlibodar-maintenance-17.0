@@ -1,0 +1,77 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hd_timesheet_maintenance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-12 15:01+0000\n"
+"PO-Revision-Date: 2025-09-12 18:03+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.model,name:hd_timesheet_maintenance.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "Рядок аналітики"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.ui.menu,name:hd_timesheet_maintenance.timesheets_analysis_report_menu_by_work_order
+msgid "By Work Orders"
+msgstr "За нарядами ТОіР"
+
+#. module: hd_timesheet_maintenance
+#: model:project.project,name:hd_timesheet_maintenance.project_project_default_for_maintenance_timesheet
+msgid "Maintenance"
+msgstr "Обслуговування"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.model.fields,field_description:hd_timesheet_maintenance.field_account_analytic_line__hd_maint_request_id
+#: model:ir.model.fields,field_description:hd_timesheet_maintenance.field_timesheets_analysis_report__hd_maint_request_id
+msgid "Maintenance Request"
+msgstr "Заявка на ТО"
+
+#. module: hd_timesheet_maintenance
+#: model_terms:ir.ui.view,arch_db:hd_timesheet_maintenance.timesheets_analysis_report_view_pivot_by_work_order
+msgid "Timesheet Costs"
+msgstr "Вартість табеля"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.model.fields,field_description:hd_timesheet_maintenance.field_work_order__hd_timesheet_ids
+#: model_terms:ir.ui.view,arch_db:hd_timesheet_maintenance.work_order_view_form
+msgid "Timesheets"
+msgstr "Табелі"
+
+#. module: hd_timesheet_maintenance
+#: model_terms:ir.ui.view,arch_db:hd_timesheet_maintenance.timesheets_analysis_report_view_pivot_by_work_order
+msgid "Timesheets Analysis"
+msgstr "Аналіз табелів"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.model,name:hd_timesheet_maintenance.model_timesheets_analysis_report
+msgid "Timesheets Analysis Report"
+msgstr "Звіт аналізу табелів"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.actions.act_window,name:hd_timesheet_maintenance.timesheets_analysis_report_action_by_work_order
+msgid "Timesheets by Work Order"
+msgstr "Табелі за нарядами ТОіР"
+
+#. module: hd_timesheet_maintenance
+#: model:ir.model,name:hd_timesheet_maintenance.model_work_order
+#: model:ir.model.fields,field_description:hd_timesheet_maintenance.field_account_analytic_line__hd_work_order_id
+#: model:ir.model.fields,field_description:hd_timesheet_maintenance.field_timesheets_analysis_report__hd_work_order_id
+msgid "Work Order"
+msgstr "Наряд на роботу"
+
+#. module: hd_timesheet_maintenance
+#: model:project.project,label_tasks:hd_timesheet_maintenance.project_project_default_for_maintenance_timesheet
+msgid "Завдання"
+msgstr "Завдання"

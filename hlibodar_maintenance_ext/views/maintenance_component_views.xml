@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_component_view_search" model="ir.ui.view">
+        <field name="name">maintenance.component.search</field>
+        <field name="model">maintenance.component</field>
+        <field name="arch" type="xml">
+            <search string="Maintenance Component Search">
+                <field name="product_id" filter_domain="[('product_id','ilike',self)]" string="Product"/>
+                <field name="quantity" filter_domain="[('quantity','ilike',self)]" string="Quantity"/>
+                <group expand="0" string="Group By" colspan="4">
+                    <filter string="Product" name="product_id" domain="[]" context="{'group_by':'product_id'}"/>
+                    <filter string="Maintenance Operation" name="operation_id" domain="[]" context="{'group_by':'operation_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="maintenance_component_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.component.view.tree</field>
+        <field name="model">maintenance.component</field>
+        <field name="arch" type="xml">
+            <tree create="False">
+                <field name="product_categ_id" column_invisible="1"/>
+                <field name="product_id"/>
+                <field name="quantity"/>
+                <field name="product_uom"/>
+                <field name="operation_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- ACTIONS (WINDOW) -->
+
+    <record id="action_maintenance_component" model="ir.actions.act_window">
+        <field name="name">Maintenance Component</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">maintenance.component</field>
+        <field name="view_mode">tree</field>
+        <field name="search_view_id" ref="maintenance_component_view_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new maintenance component!
+            </p>
+        </field>
+    </record>
+</odoo>

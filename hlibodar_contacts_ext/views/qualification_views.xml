@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="qualification_view_search" model="ir.ui.view">
+        <field name="name">qualification.search</field>
+        <field name="model">qualification</field>
+        <field name="arch" type="xml">
+            <search string="Qualification Search">
+                <field name="name" filter_domain="[('name','ilike',self)]" string="Qualification"/>
+                <field name="skill_type_id" filter_domain="[('skill_type_id','ilike',self)]" string="Skill Type"/>
+                <field name="skill_id" filter_domain="[('skill_id','ilike',self)]" string="Skill"/>
+                <field name="skill_level_id" filter_domain="[('skill_level_id','ilike',self)]" string="Skill Level"/>
+                <group expand="0" string="Group By" colspan="4">
+                    <filter string="Skill Type" name="skill_type_id" domain="[]"
+                            context="{'group_by':'skill_type_id'}"/>
+                    <filter string="Skill" name="skill_id" domain="[]" context="{'group_by':'skill_id'}"/>
+                    <filter string="Skill Level" name="skill_level_id" domain="[]"
+                            context="{'group_by':'skill_level_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="qualification_view_tree" model="ir.ui.view">
+        <field name="name">qualification.view.tree</field>
+        <field name="model">qualification</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name" optional="hide"/>
+                <field name="skill_type_id"/>
+                <field name="skill_id"/>
+                <field name="skill_level_id"/>
+                <field name="level_progress" widget="progressbar" optional="show"/>
+                <field name="partner_ids" widget="many2many_tags" optional="show"/>
+                <field name="employee_ids" widget="many2many_tags" optional="show"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="qualification_view_form" model="ir.ui.view">
+        <field name="name">qualification.view.form</field>
+        <field name="model">qualification</field>
+        <field name="arch" type="xml">
+            <form string="Qualification">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="skill_type_id"/>
+                            <field name="skill_id"/>
+                            <field name="skill_level_id"/>
+                            <field name="level_progress" widget="progressbar"/>
+                            <field name="partner_ids" widget="many2many_tags"/>
+                            <field name="employee_ids" widget="many2many_tags"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- ACTIONS (WINDOW) -->
+
+    <record id="action_qualification" model="ir.actions.act_window">
+        <field name="name">Qualification</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">qualification</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="qualification_view_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new Qualification!
+            </p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="work_order_view_search" model="ir.ui.view">
+        <field name="name">work.order.view.search</field>
+        <field name="model">work.order</field>
+        <field name="arch" type="xml">
+            <search string="Work Order Search">
+                <field name="name" filter_domain="[('name','ilike',self)]" string="Name"/>
+                <field name="maintenance_request_id" filter_domain="[('maintenance_request_id','ilike',self)]"
+                       string="Maintenance request"/>
+                <field name="company_id"/>
+                <field name="equipment_id" filter_domain="[('equipment_id','ilike',self)]" string="Equipment"/>
+
+                <filter string="Yesterday" name="filter_yesterday"
+                        domain="[
+                            ('execution_date', '>=', datetime.datetime.combine((context_today() - relativedelta(days=1)), datetime.time(0,0,0)).to_utc()),
+                            ('execution_date', '&lt;=', datetime.datetime.combine((context_today() - relativedelta(days=1)), datetime.time(23,59,59)).to_utc()),
+                        ]"/>
+                <filter string="Today" name="filter_today"
+                        domain="[
+                            ('execution_date', '>=', datetime.datetime.combine(context_today(), datetime.time(0,0,0)).to_utc()),
+                            ('execution_date', '&lt;=', (context_today() + relativedelta(hours=23, minutes=59, seconds=59)).to_utc()),
+                        ]"/>
+
+                <group expand="0" string="Group By" colspan="4">
+                    <filter string="Maintenance request" name="maintenance_request_id" domain="[]"
+                            context="{'group_by':'maintenance_request_id'}"/>
+                    <filter string="Stage" name="stage" domain="[]" context="{'group_by':'stage'}"/>
+                    <filter string="Company" name="company_id" domain="[]"
+                            context="{'group_by':'company_id'}"/>
+                    <filter string="Equipment" name="equipment_id" domain="[]" context="{'group_by':'equipment_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="work_order_view_tree" model="ir.ui.view">
+        <field name="name">work.order.view.tree</field>
+        <field name="model">work.order</field>
+        <field name="arch" type="xml">
+            <tree create="0">
+                <field name="name"/>
+                <field name="execution_date"/>
+                <field name="maintenance_request_id"/>
+                <field name="company_id"/>
+                <field name="department_ids" widget="many2many_tags"/>
+                <field name="stage"/>
+                <field name="equipment_id" column_invisible="1"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="work_order_view_form" model="ir.ui.view">
+        <field name="name">work.order.view.form</field>
+        <field name="model">work.order</field>
+        <field name="arch" type="xml">
+            <form string="Work Orders" create="0">
+                <header>
+<!--                    <field name="is_editable_work_order" invisible="1" context="{'is_editable_work_order': True}"/>-->
+                    <button name="action_formed" type="object"
+                            string="To Formed"
+                            invisible="stage != 'new'"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                            class="btn-primary"/>
+                    <button name="action_actuation" type="object"
+                            string="To Actuation"
+                            invisible="stage != 'formed'"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_executor"
+                            class="btn-primary"/>
+                    <button name="action_done" type="object"
+                            class="btn-primary"
+                            invisible="stage != 'actuation'"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                            string="Confirm"/>
+                    <button name="create_sub_request" type="object"
+                            string="Create Sub Request for Maintenance"
+                            invisible="stage != 'formed'"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                            class="btn-primary"/>
+<!--                    <button name="action_actuate_work_order" type="object" class="btn-primary" string="Actuate"-->
+<!--                            attrs="{'invisible': ['|',('stage', '!=', 'actuation')]}"/>-->
+                    <button name="action_cancel" type="object"
+                            string="Canceled"
+                            invisible="stage in ['new', 'cancel']"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                            class="btn-secondary"/>
+                    <button name="action_reset" type="object"
+                            string="Reset"
+                            invisible="stage != 'cancel'"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                            class="btn-secondary"/>
+                    <field name="stage" widget="statusbar" readonly="1"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="view_maintenance_request" class="oe_stat_button" type="object"
+                                icon="fa-pencil-square-o"
+                                invisible="maintenance_request_count == 0"
+                                groups="hlibodar_maintenance_ext.group_hd_maintenance_user,hlibodar_maintenance_ext.group_hd_maintenance_supervisor">
+                            <field name="maintenance_request_count" widget="statinfo" string="Maintenance request"/>
+                        </button>
+
+                        <button type="action" name="hlibodar_maintenance_plan_ext.work_order_action_report"
+                                string="Work order report" icon="fa-print" invisible="stage in ['new','cancel']"/>
+                        <button type="action" name="hlibodar_maintenance_plan_ext.request_for_release_of_goods_action_report"
+                                string="Request for release of goods report" icon="fa-print" invisible="stage != 'formed'"/>
+                        <button type="action" name="hlibodar_maintenance_plan_ext.work_completion_action_report"
+                                string="Work completion report" icon="fa-print" invisible="stage != 'done'"/>
+<!--                        <button type="action" name="request_for_writeoff_of_goods_action_report" string="Request for write-off of goods report"-->
+<!--                                icon="fa-print" invisible="stage != 'done'"/>-->
+<!--                        <button type="action" name="request_for_return_of_goods_action_report" string="Request for return of goods report"-->
+<!--                                icon="fa-print" invisible="stage != 'done'"/>-->
+                    </div>
+                    <group name="main" streng="Main">
+                        <group>
+                            <field name="name" readonly="1"/>
+                            <field name="check_work_order_operation_line" invisible="1"/>
+                            <field name="maintenance_request_id"
+                                   readonly="check_work_order_operation_line"/>
+                            <field name="equipment_id"/>
+                            <field name="eq_technological_position_id"/>
+                            <field name="work_order_number"/>
+                            <field name="execution_date" readonly="stage == 'done'"/>
+                        </group>
+                        <group class="o_hd_inner_group_grid_extended">
+                            <field name="company_id"/>
+                            <field name="maintenance_team_id"/>
+                            <field name="department_id" invisible="1"/>
+                            <field name="department_ids" readonly="1" invisible="contractor_id" widget="many2many_tags"/>
+                            <field name="contractor_id" readonly="1" invisible="department_ids"/>
+
+                            <field name="employee_ids" required="not contractor_id" invisible="contractor_id"
+                                   widget="many2many_tags"
+                                   domain="employee_ids_domain"
+                                   readonly="stage == 'done'"/>
+                            <field name="employee_ids_domain" invisible="1"/>
+                            <field name="employee_id" invisible="contractor_id"
+                                   domain="[('id', 'in', domain_work_order_employee_ids)]"
+                                   readonly="stage == 'done'"/>
+                            <field name="admitting_to_work_id" domain="[('id', 'in', domain_work_order_admitting_to_work_ids)]"
+                                   readonly="stage == 'done'"/>
+                            <field name="domain_work_order_employee_ids" invisible="1"/>
+                            <field name="domain_work_order_admitting_to_work_ids" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page name="work_order_operations" string="Work Order Operations">
+                            <field name="work_order_operation_line_ids" options="{'no_create': True}">
+                                <tree editable="bottom" create="0">
+                                    <field name="work_order_stage" column_invisible="1"/>
+                                    <field name="operation_id" options="{'no_create': True}" readonly="1"/>
+                                    <field name="qualification_ids" widget="many2many_tags"
+                                           options="{'no_create': True}" readonly="1" optional="hide"/>
+                                    <field name="department_ids" readonly="1" widget="many2many_tags" optional="show"/>
+                                    <field name="allow_select_employee" column_invisible="1"/>
+                                    <field name="employee_ids" widget="many2many_tags"
+                                           readonly="not allow_select_employee or work_order_stage != 'new'"
+                                           domain="[('department_id', 'in', department_ids)]"
+                                           options="{'no_create': True}" optional="hide"/>
+                                    <field name="domain_contractor_ids" widget="many2many_tags" column_invisible="1"/>
+                                    <field name="need_contractor" invisible="0" readonly="1"/>
+                                    <field name="contractor_id" widget="many2one_avatar"
+                                           domain="[('id', 'in', domain_contractor_ids)]" readonly="1"
+                                           options="{'no_create': True}" column_invisible="parent.department_ids"/>
+                                    <field name="actual_cost_works" string="Cost (actual)" widget="monetary"
+                                           readonly="not need_contractor or work_order_stage != 'actuation'"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <field name="standard_time" readonly="1" widget="float_time"/>
+                                    <field name="actual_time" required="1" readonly="work_order_stage != 'actuation'"
+                                           widget="easy_timepicker"/>
+                                    <field name="is_done" readonly="work_order_stage != 'actuation'"/>
+                                    <field name="notes" optional="hide"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page name="work_order_tmc" string="Order for TMC">
+                            <field name="work_order_tmc_line_ids">
+                                <tree editable="bottom" create="0" delete="0">
+                                    <field name="work_order_stage" column_invisible="1"/>
+                                    <field name="o_line_need_contractor" column_invisible="1"/>
+                                    <field name="product_categ_id" column_invisible="1"/>
+                                    <field name="product_id" options="{'no_create': True}" readonly="1"/>
+                                    <field name="operation_id" readonly="1" optional="hide"/>
+                                    <field name="quantity" readonly="work_order_stage != 'new'"/>
+                                    <field name="product_uom" readonly="1" options="{'no_open': True}"/>
+                                    <field name="actual_used" string="Used (actual)"
+                                           readonly="work_order_stage != 'actuation'"/>
+                                    <field name="real_cost" string="Cost (actual)" widget="monetary"
+                                           readonly="not o_line_need_contractor or work_order_stage != 'actuation'"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <button name="unlink" type="object" string="Delete" icon="fa-trash"
+                                        invisible="work_order_stage != 'new'"
+                                        confirm="Are you sure you want to delete this record?"/>
+                                </tree>
+                            </field>
+                        </page>
+                       <page name="work_order_tmc_supplies_materials" string="Order for TMC Supplies Material">
+                            <field name="work_order_tmc_s_m_line_ids">
+                                <tree editable="bottom" create="0" delete="0">
+                                    <field name="work_order_stage" column_invisible="1"/>
+                                    <field name="o_line_need_contractor" column_invisible="1"/>
+                                    <field name="product_categ_id" column_invisible="1"/>
+                                    <field name="product_id" options="{'no_create': True}" readonly="1"/>
+                                    <field name="operation_id" readonly="1" optional="hide"/>
+                                    <field name="quantity" readonly="work_order_stage != 'new'"/>
+                                    <field name="product_uom" readonly="1" options="{'no_open': True}"/>
+                                    <field name="actual_used" string="Used (actual)"
+                                           readonly="work_order_stage != 'actuation'"/>
+                                    <field name="real_cost" string="Cost (actual)" widget="monetary"
+                                           readonly="not o_line_need_contractor or work_order_stage != 'actuation'"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <button name="unlink" type="object" icon="fa-trash" string="Delete"
+                                        invisible="work_order_stage != 'new'"
+                                        confirm="Are you sure you want to delete this record?"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="notes"/>
+                        </page>
+                        <page string="Measurable Indicators" name="measurable_indicators">
+                            <field name="equipment_indicators_line_ids" nolabel="1">
+                                <tree editable="bottom" create="0">
+                                    <field name="work_order_stage" column_invisible="1"/>
+                                    <field name="measurable_indicator_id" readonly="1"/>
+                                    <field name="current_value" string="Current before" readonly="1"/>
+                                    <field name="current_value_work_order" readonly="work_order_stage != 'actuation'"/>
+                                    <field name="measurable_indicator_uom_id" readonly="1"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"></field>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="work_order_view_form_executor" model="ir.ui.view">
+        <field name="name">work.order.view.form.inherit.executor</field>
+        <field name="model">work.order</field>
+        <field name="inherit_id" ref="work_order_view_form"/>
+        <field name="mode">primary</field>
+        <field name="groups_id" eval="[Command.set([ref('hlibodar_maintenance_ext.group_hd_maintenance_executor')])]"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('oe_chatter')]" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+
+            <field name="maintenance_request_id" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="equipment_id" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="eq_technological_position_id" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="execution_date" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </field>
+            <field name="company_id" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="maintenance_team_id" position="attributes">
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="employee_ids" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </field>
+            <field name="employee_id" position="attributes">
+                <attribute name="readonly">1</attribute>
+                <attribute name="options">{'no_open': 1}</attribute>
+            </field>
+            <field name="admitting_to_work_id" position="attributes">
+                <attribute name="readonly">1</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="work_order_view_tree_executor" model="ir.ui.view">
+        <field name="name">work.order.view.tree.inherit.executor</field>
+        <field name="model">work.order</field>
+        <field name="inherit_id" ref="work_order_view_tree"/>
+        <field name="mode">primary</field>
+        <field name="groups_id" eval="[Command.set([ref('hlibodar_maintenance_ext.group_hd_maintenance_executor')])]"/>
+        <field name="arch" type="xml">
+            <tree position="attributes">
+                <attribute name="default_group_by">exec_department_id</attribute>
+                <attribute name="expand">1</attribute>
+            </tree>
+
+            <field name="name" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+            <field name="company_id" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="work_order_action" model="ir.actions.act_window">
+        <field name="name">Work Orders</field>
+        <field name="res_model">work.order</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new Work Order!
+            </p>
+        </field>
+    </record>
+
+    <record id="work_order_action_executor" model="ir.actions.act_window">
+        <field name="name">Work Orders</field>
+        <field name="res_model">work.order</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_ids"
+               eval="[
+                   Command.clear(),
+                   Command.create({'view_mode': 'tree', 'view_id': ref('work_order_view_tree_executor')}),
+                   Command.create({'view_mode': 'form', 'view_id': ref('work_order_view_form_executor')}),
+               ]"/>
+        <field name="context">{'search_default_filter_today': True}</field>
+        <field name="domain">[('stage', 'in', ('formed', 'actuation'))]</field>
+    </record>
+</odoo>

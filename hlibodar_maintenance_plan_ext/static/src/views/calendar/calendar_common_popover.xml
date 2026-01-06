@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="web.CalendarCommonPopover.popover_hd_custom_link"
+       t-inherit="web.CalendarCommonPopover.popover" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('card-header')]" position="attributes">
+            <attribute name="class" remove="justify-content-between" separator=" "/>
+        </xpath>
+
+        <xpath expr="//span[hasclass('o_cw_popover_close')]" position="attributes">
+            <attribute name="class" add="ms-auto" separator=" "/>
+        </xpath>
+
+        <xpath expr="//span[hasclass('o_cw_popover_close')]" position="before">
+            <a t-if="props.model.env.searchModel.resModel === 'maintenance.request'" class="mt-2 me-3" target="_blank" style="outline: none"
+               t-att-href="`/web#model=${props.model.env.searchModel.resModel}&amp;id=${props.record.rawRecord.id}&amp;menu_id=${window.location.href.split('&amp;').filter(p => p.startsWith('menu_id='))[0]?.split('=')[1]}&amp;view_type=form`">
+                <i class="oi oi-launch"/>
+            </a>
+        </xpath>
+    </t>
+</templates>

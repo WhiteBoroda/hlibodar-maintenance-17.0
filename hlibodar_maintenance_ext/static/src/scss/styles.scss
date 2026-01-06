@@ -1,0 +1,6 @@
+.o_hd_inner_group_grid_extended {
+	@extend .o_inner_group;
+	@extend .grid;
+
+	grid-template-columns: fit-content(15rem) 1fr !important;
+}

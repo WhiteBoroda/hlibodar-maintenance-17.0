@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="000000029" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">*для счетов</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000030" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">*для счетов</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000012" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">*Не установлен</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000028" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">*Товар для перепродажи</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000024" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Бланки</field>
+        <field name="active">False</field>
+    </record>
+    <record id="ХК5000001" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Бланки строгого учета</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000009" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">ГСМ</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000011" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Другие материалы</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000007" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Запчасти</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000023" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Инвентарь</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000021" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Инструмент</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000022" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Канцтовары</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000002" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Материал</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000006" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">МБП</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000015" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">МНМА</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000031" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Нематериальные активы</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000017" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Необоротные активы</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000013" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Оборудование</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000019" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Оснастка</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000004" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Полуфабрикат</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000027" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Прилад</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000003" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Продукция</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000018" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Спецодежда</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000008" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Стройматериал</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000016" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Сырье и материалы</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000010" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Тара</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000001" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Товар</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000025" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Упаковка</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000005" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Услуга</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000014" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Черствая продукция</field>
+        <field name="active">False</field>
+    </record>
+    <record id="000000026" model="product.category">
+        <field name="parent_id" ref="product.product_category_all"/>
+        <field name="name">Этикетка</field>
+        <field name="active">False</field>
+    </record>
+</odoo>

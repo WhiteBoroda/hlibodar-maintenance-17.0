@@ -1,0 +1,29 @@
+<odoo>
+    <record id="plan_hlibodar_line_view_tree" model="ir.ui.view">
+        <field name="name">plan.hlibodar.line.view.tree</field>
+        <field name="model">plan.hlibodar.line</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom" create="0" delete="0" edit="0">
+                <field name="maintenance_request_id"/>
+                <field name="quantity"/>
+                <field name="product_uom"/>
+                <field name="planned_cost"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="plan_hlibodar_line_view_tree__from_plan" model="ir.ui.view">
+        <field name="name">plan.hlibodar.line.view.tree.from.plan</field>
+        <field name="model">plan.hlibodar.line</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom" create="0" delete="0" default_order="maintenance_equipment_id">
+                <field name="maintenance_equipment_id" readonly="1"/>
+                <field name="maintenance_kind_id" readonly="1" options="{'no_open': 1}"/>
+                <field name="quantity"/>
+                <field name="product_uom_domain" column_invisible="1"/>
+                <field name="product_uom" domain="product_uom_domain"/>
+                <field name="planned_cost"/>
+            </tree>
+        </field>
+    </record>
+</odoo>

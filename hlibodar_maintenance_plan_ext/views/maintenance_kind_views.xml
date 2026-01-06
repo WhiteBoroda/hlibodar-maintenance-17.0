@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="maintenance_kind_view_tree_hlibodar" model="ir.ui.view">
+        <field name="name">maintenance.kind.tree.hlibodar</field>
+        <field name="model">maintenance.kind</field>
+        <field name="inherit_id" ref="maintenance_plan.maintenance_kind_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="before">
+                <field name="sequence" widget="handle"/>
+            </xpath>
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="major_maintenance_type"/>
+                <field name="lower_kind_id"/>
+                <field name="higher_kind_ids" widget="many2many_tags"/>
+                <button name="fix_main_line_in_plans" type="object" string="Fix main line in plans lines" class="btn-primary"/>
+                <button name="set_hierarchy_for_existing_records" type="object" string="Set hierarchy for existing records(plans)" class="btn-primary"/>
+                <button name="update_lines_hierarchy_on_higher_plans" type="object" string="Update hierarchy lines all plans" class="btn-primary"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

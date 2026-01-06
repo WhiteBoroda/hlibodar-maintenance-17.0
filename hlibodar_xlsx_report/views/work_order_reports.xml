@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+<!--    <record id="work_order_xlsx" model="ir.actions.report">-->
+<!--        <field name="name">Наряд на виконання робіт</field>-->
+<!--        <field name="model">work.order</field>-->
+<!--        <field name="report_type">xlsx</field>-->
+<!--        <field name="report_name">report_xlsx.work_order_xlsx</field>-->
+<!--        <field name="report_file">report_xlsx.work_order_xlsx</field>-->
+<!--        <field name="print_report_name">object.name</field>-->
+<!--        <field name="binding_model_id" ref="hlibodar_maintenance_plan_ext.model_work_order"/>-->
+<!--        <field name="binding_type">report</field>-->
+<!--    </record>-->
+<!--    <record id="work_completion_xlsx" model="ir.actions.report">-->
+<!--        <field name="name">Акт виконаних робіт</field>-->
+<!--        <field name="model">work.order</field>-->
+<!--        <field name="report_type">xlsx</field>-->
+<!--        <field name="report_name">report_xlsx.work_completion_xlsx</field>-->
+<!--        <field name="report_file">report_xlsx.work_completion_xlsx</field>-->
+<!--        <field name="print_report_name">"Акт виконаних робіт - %s" % object.name</field>-->
+<!--        <field name="binding_model_id" ref="hlibodar_maintenance_plan_ext.model_work_order"/>-->
+<!--        <field name="binding_type">report</field>-->
+<!--    </record>-->
+<!--    <record id="request_for_release_of_goods_xlsx" model="ir.actions.report">-->
+<!--        <field name="name">Вимога на відпуск ТМЦ</field>-->
+<!--        <field name="model">work.order</field>-->
+<!--        <field name="report_type">xlsx</field>-->
+<!--        <field name="report_name">report_xlsx.request_for_release_of_goods_xlsx</field>-->
+<!--        <field name="report_file">report_xlsx.request_for_release_of_goods_xlsx</field>-->
+<!--        <field name="print_report_name">"Вимога на відпуск ТМЦ - %s" % object.name</field>-->
+<!--        <field name="binding_model_id" ref="hlibodar_maintenance_plan_ext.model_work_order"/>-->
+<!--        <field name="binding_type">report</field>-->
+<!--    </record>-->
+<!--    <record id="request_for_writeoff_of_goods_xlsx" model="ir.actions.report">-->
+<!--        <field name="name">Документ на списання ТМЦ</field>-->
+<!--        <field name="model">work.order</field>-->
+<!--        <field name="report_type">xlsx</field>-->
+<!--        <field name="report_name">report_xlsx.request_for_writeoff_of_goods_xlsx</field>-->
+<!--        <field name="report_file">report_xlsx.request_for_writeoff_of_goods_xlsx</field>-->
+<!--        <field name="print_report_name">"Документ на списання ТМЦ - %s" % object.name</field>-->
+<!--        <field name="binding_model_id" ref="hlibodar_maintenance_plan_ext.model_work_order"/>-->
+<!--        <field name="binding_type">report</field>-->
+<!--    </record>-->
+<!--    <record id="request_for_return_of_goods_xlsx" model="ir.actions.report">-->
+<!--        <field name="name">Вимоги на повернення ТМЦ</field>-->
+<!--        <field name="model">work.order</field>-->
+<!--        <field name="report_type">xlsx</field>-->
+<!--        <field name="report_name">report_xlsx.request_for_return_of_goods_xlsx</field>-->
+<!--        <field name="report_file">report_xlsx.request_for_return_of_goods_xlsx</field>-->
+<!--        <field name="print_report_name">"Вимоги на повернення ТМЦ - %s" % object.name</field>-->
+<!--        <field name="binding_model_id" ref="hlibodar_maintenance_plan_ext.model_work_order"/>-->
+<!--        <field name="binding_type">report</field>-->
+<!--    </record>-->
+</odoo>

@@ -1,0 +1,112 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hlibodar_custom_confirmation_popup
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-29 15:24+0000\n"
+"PO-Revision-Date: 2024-08-29 15:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hlibodar_custom_confirmation_popup
+#. odoo-python
+#: code:addons/hlibodar_custom_confirmation_popup/wizards/crmium_custom_confirm_wizard.py:0
+#, python-format
+msgid "Cancel"
+msgstr "Скасувати"
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__cancel_button_label
+msgid "Cancel Button Label"
+msgstr "Скасувати"
+
+#. module: hlibodar_custom_confirmation_popup
+#. odoo-python
+#: code:addons/hlibodar_custom_confirmation_popup/wizards/crmium_crmium_custom_confirm_wizard.py:0
+#, python-format
+msgid "Confirm"
+msgstr "Підтвердити"
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_crmium_custom_confirm_wizard__confirm_button_label
+msgid "Confirm Button Label"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model_terms:ir.ui.view,arch_db:hlibodar_custom_confirmation_popup.view_crmium_crmium_custom_confirm_wizard
+msgid "Confirmation"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_crmium_custom_confirm_wizard__confirmation_message
+msgid "Confirmation Message"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_crmium_custom_confirm_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_crmium_custom_confirm_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model,name:hlibodar_custom_confirmation_popup.model_crmium_crmium_custom_confirm_wizard
+msgid "Custom Confirm Wizard"
+msgstr "Гаразд"
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#. odoo-python
+#: code:addons/hlibodar_custom_confirmation_popup/wizards/crmium_custom_confirm_wizard.py:0
+#, python-format
+msgid "Do you confirm operation?"
+msgstr "Ви підтерджуєте операцію?"
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__method_action
+msgid "Method Action"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__model_id
+msgid "Model Id"
+msgstr ""
+
+#. module: hlibodar_custom_confirmation_popup
+#: model:ir.model.fields,field_description:hlibodar_custom_confirmation_popup.field_crmium_custom_confirm_wizard__model_name
+msgid "Model Name"
+msgstr ""

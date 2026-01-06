@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="work_order_view_form" model="ir.ui.view">
+        <field name="name">work.order.view.form.inherit.hd_timesheet_maintenance</field>
+        <field name="model">work.order</field>
+        <field name="inherit_id" ref="hlibodar_maintenance_plan_ext.work_order_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='measurable_indicators']" position="after">
+                <page string="Timesheets" name="page_timesheets" groups="hr_timesheet.group_hr_timesheet_user">
+                    <field name="hd_timesheet_ids"
+                           readonly="0"
+                           context="{
+                               'default_project_id': %(hd_timesheet_maintenance.project_project_default_for_maintenance_timesheet)d,
+                           }">
+                        <tree editable="bottom" default_order="date" decoration-muted="readonly_timesheet == True">
+                            <field name="readonly_timesheet" column_invisible="1"/>
+                            <field name="date" readonly="readonly_timesheet"/>
+                            <field name="user_id" column_invisible="1"/>
+                            <field name="employee_id"
+                                   required="1"
+                                   readonly="readonly_timesheet"
+                                   widget="many2one_avatar_employee"
+                                   context="{'active_test': 1}"/>
+                            <field name="name"
+                                   required="0"
+                                   readonly="readonly_timesheet"
+                                   optional="hide"/>
+                            <field name="unit_amount" readonly="readonly_timesheet"
+                                   widget="timesheet_uom"
+                                   decoration-danger="unit_amount &gt; 24 or unit_amount &lt; 0"/>
+                            <field name="project_id" column_invisible="1"/>
+                            <field name="task_id" column_invisible="1"/>
+                            <field name="company_id" column_invisible="1"/>
+                            <field name="hd_work_order_id" column_invisible="1"/>
+                        </tree>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+<!-- 
+
+    <record id="action_next_schedules" model="ir.actions.act_window">
+        <field name="name">Next Replanning</field>
+        <field name="res_model">maintenance.plan.schedule</field>
+        <field name="view_mode">kanban,tree,form</field>
+        <field name="domain">[('previous_schedule_id', '=', id)]</field>
+        <field name="context">{'create': False}</field>
+    </record> -->
+    
+    <record id="action_replanning_schedules" model="ir.actions.act_window">
+        <field name="name">Replanning</field>
+        <field name="res_model">maintenance.plan.schedule</field>
+        <field name="view_mode">tree,kanban,form</field>
+        <field name="domain">['|',('main_schedule_id', '=', active_id),('previous_schedule_id', '=', active_id)]</field>
+        <field name="context">{'create': False}</field>
+    </record>
+
+    <record id="maintenance_schedule_components_pivot_view" model="ir.ui.view">
+        <field name="name">maintenance.schedule.components.pivot</field>
+        <field name="model">plan.component.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Current Maintenance Schedule" default_order="maintenance_request_equipment_id">
+                 <field name="maintenance_request_equipment_id" string="Equipment" type="row"/>
+                <field name="maintenance_request_kind_id" string="Request kind" type="row"/>
+                <field name="product_id" type="row"/>
+
+                <field name="schedule_request_date" interval="month" type="col"/>
+
+                <field name="quantity" type="measure"/>
+                <field name="planned_cost" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="maintenance_schedule_components_pivot_view_search" model="ir.ui.view">
+       <field name="name">maintenance.schedule.components.pivot.search</field>
+       <field name="model">plan.component.line</field>
+       <field name="arch" type="xml">
+           <search>
+               <filter  name="filter_schedule_request_date" date="schedule_request_date"/>
+           </search>
+       </field>
+    </record>
+
+    <record id="maintenance_plan_schedule_view_form" model="ir.ui.view">
+        <field name="name">maintenance.plan.schedule.form</field>
+        <field name="model">maintenance.plan.schedule</field>
+        <field name="arch" type="xml">
+            <form string="Maintenance Schedule">
+                <header>
+                    <button
+                        name="button_submit_for_approval"
+                        string="Submit for approval"
+                        type="object"
+                        invisible="not id or stage not in ['new', 'under_revision'] or maintenance_request_count == 0"
+                        groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                    />
+                    <button
+                        name="button_approve"
+                        type="object"
+                        invisible="not iam_approver or not id or stage != 'under_approval'"
+                    >Approve
+                        <field name="iam_approver" invisible="1"/>
+                    </button>
+                    <button
+                        name="%(hlibodar_maintenance_plan_ext.action_under_revision_comment_wizard)d"
+                        type="action"
+                        invisible="not iam_approver or not id or stage != 'under_approval'"
+                    >For revision
+                        <field name="iam_approver" invisible="1"/>
+                    </button>
+                    <button
+                        name="button_schedule_requests"
+                        string="Scheduled"
+                        type="object"
+                        invisible="not id or stage != 'approved'"
+                        groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                    />
+                    <button
+                        name="button_create_replanning"
+                        string="Create Replanning"
+                        type="object" icon="fa-pencil-square-o"
+                        confirm="Are you sure you want to proceed to create a new layout?
+                                 If it is saved, all current applications will be canceled and replaced with new ones."
+                        invisible="not id or stage != 'scheduled' or next_schedule_ids"
+                        groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                    />
+
+                    <button
+                        name="button_plan_requests"
+                        string="Generate requests for all plans"
+                        type="object"
+                        invisible="not id or maintenance_request_count != 0"
+                        groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                    />
+
+                    <button
+                        name="button_move_requests_to_working_days"
+                        string="Move requests to working days"
+                        type="object"
+                        invisible="not id or not maintenance_request_count or stage in ['scheduled', 'approved']"
+                        groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                    />
+
+                    <button name="button_move_requests_to_working_time"
+                            type="object"
+                            string="Move requests to working hours"
+                            invisible="not id or not maintenance_request_count"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"/>
+
+                    <button name="button_open_tmc_product_planned_costs_tree"
+                            type="object"
+                            string="Open TMC planned costs"
+                            invisible="not id or maintenance_request_count == 0"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                            class="btn btn-info"/>
+
+                    <button name="button_open_operation_product_planned_costs_tree"
+                            type="object"
+                            string="Open Operations planned costs"
+                            invisible="not id or maintenance_request_count == 0"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                            class="btn btn-info"/>
+
+                    <field name="is_recalc_button_invisible" invisible="1"/>
+                    <button name="button_recalculate_planned_costs_in_requests"
+                            type="object"
+                            string="Recalculate planned costs"
+                            invisible="not id or stage in ['scheduled', 'approved'] or is_recalc_button_invisible or maintenance_request_count == 0"
+                            groups="hlibodar_maintenance_ext.group_hd_maintenance_manager"
+                            class="btn btn-warning"/>
+
+                    <field name="stage" widget="statusbar" options="{'clickable': '0'}"
+                           invisible="not active" readonly="1"/>
+                </header>
+                <sheet>
+                    <div name="button_box">
+                        <field name="maintenance_request_count" invisible="1"/>
+                        <field name="next_schedule_ids" invisible="1"/>
+
+                        <field name="replannind_ids" invisible="1"/>
+                        <button name="%(action_replanning_schedules)d"
+                            type="action" string="Replannings"
+                            class="oe_stat_button" icon="fa-list"
+                            invisible="not id or not replannind_ids"/>
+
+                        <button name="action_get_maintenance_requests"
+                                type="object"
+                                invisible="maintenance_request_count == 0"
+                                groups="hlibodar_maintenance_ext.group_hd_maintenance_user"
+                                icon="fa-wrench" class="oe_stat_button">
+                            <field string="Maintenance requests" name="maintenance_request_count" widget="statinfo"/>
+                        </button>
+                        <button name="action_open_tmc_plan_report"
+                                type="object"
+                                invisible="maintenance_request_count == 0"
+                                icon="fa-wrench" class="oe_stat_button">
+                            <span>Plan MTO</span>
+                        </button>
+                        <button class="oe_stat_button" icon="fa-table"
+                                type="object" name="action_plan_schedule_report"
+                                invisible="maintenance_request_count == 0">
+                            <span>Table (budget)</span>
+                        </button>
+
+                        <!-- <button class="oe_stat_button" string="Compare to main plan"
+                                type="object" icon="fa-table"
+                                name="action_main_plan_compare_report"
+                                invisible="not main_schedule_id"/>
+
+                        <button class="oe_stat_button" string="Compare to previous plan"
+                                type="object" icon="fa-table"
+                                name="action_previous_plan_compare_report"
+                                invisible="not previous_schedule_id"/> -->
+
+                        <button class="oe_stat_button" string="Current-Main"
+                                type="object" icon="fa-table"
+                                name="action_plan_schedule_pivot_main"
+                                invisible="not main_schedule_id or maintenance_request_count == 0"/>
+
+                        <button class="oe_stat_button" string="Current-Previous"
+                                type="object" icon="fa-table"
+                                name="action_plan_schedule_pivot_previous"
+                                invisible="not previous_schedule_id or maintenance_request_count == 0"/>
+
+                        <button class="oe_stat_button" string="Current-Main-Previous"
+                                type="object" icon="fa-table"
+                                name="action_plan_schedule_pivot_main_and_previous"
+                                invisible="not previous_schedule_id or not main_schedule_id or maintenance_request_count == 0"/>
+                    </div>
+                    <field name="active" invisible="1" />
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="bg-danger"
+                        invisible="active"
+                    />
+                    <div class="oe_title">
+                        <label for="name" string="Maintenance Schedule"/>
+                        <field name="type" widget="badge" decoration-primary="type=='replanning'" decoration-success="type=='plan'"/>
+                        <!-- decoration-danger="type=='replanning'" -->
+                        <h1>
+                            <field name="name" placeholder="e.g. 2025 Maintenance Schedule"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group class="o_hd_inner_group_grid_extended">
+                            <!-- <field name="type" widget="selection"/> -->
+                            <field name="is_current_schedule" readonly="True"/>
+                            <field name="sch_approver_employee_id" readonly="True"/>
+<!--                            <field name="today" readonly="True"/>-->
+                            <field name="start_schedule_date" readonly="type == 'replanning'" required="1"/>
+                            <field name="end_schedule_date" />
+                            <field name="last_request_date" />
+                            <label for="maintenance_plan_horizon" string="Planning Horizon"/>
+                            <div class="o_row">
+                                <field name="maintenance_plan_horizon" readonly="type == 'replanning'"/>
+                                <field name="planning_step" readonly="type == 'replanning'"/>
+                            </div>
+                        </group>
+                        <group class="o_hd_inner_group_grid_extended">
+                            <field name="company_id" readonly="type == 'replanning'"/>
+                            <field name="main_schedule_id" invisible="type != 'replanning'" />
+                            <field name="previous_schedule_id" invisible="type != 'replanning'" />
+                            <field name="start_replanning_date"
+                                   required="type == 'replanning'"
+                                   invisible="type != 'replanning'"
+                                   readonly="stage != 'new'"/>
+                            <field name="equipment_id"
+                                   invisible="type != 'replanning'"
+                                   readonly="stage != 'new'"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Approving">
+                            <field name="sch_approve_line_ids" options="{'no_create_edit': True,'no_open': True}" readonly="1">
+                                <tree editable="bottom" default_order="number">
+                                    <field name="number"/>
+                                    <!-- <field name="approver_id"/> -->
+                                    <field name="job_position_id"/>
+                                    <field name="employee_id"/>
+                                   <!-- <field name="company_id"/> -->
+                                    <field name="is_approving"/>
+                                    <field name="is_approved"/>
+                                    <field name="date_approved"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Comments">
+                            <field name="comment" placeholder="Comment the maintenance schedule"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="maintenance_plan_schedule_view_tree" model="ir.ui.view">
+        <field name="name">maintenance.plan.schedule.tree</field>
+        <field name="model">maintenance.plan.schedule</field>
+        <field name="arch" type="xml">
+            <tree default_order="is_current_schedule desc">
+                <field name="active" column_invisible="1"/>
+                <field name="is_current_schedule" string="Current"/>
+                <field name="name" />
+                <field name="stage" />
+                <field name="start_schedule_date" string="Start schedule date"/>
+                <field name="end_schedule_date" />
+                <field name="start_replanning_date" string="Start replaning date"/>
+                <field name="maintenance_request_count"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="maintenance_plan_schedule_view_pivot" model="ir.ui.view">
+        <field name="name">maintenance.plan.schedule.pivot</field>
+        <field name="model">maintenance.plan.schedule</field>
+        <field name="arch" type="xml">
+            <pivot string="Maintenance Plan Schedule" sample="1">
+                <field name="start_schedule_date" interval="month" type="col"/>
+                <field name="maintenance_request_count" type="measure"/>
+                <field name="stage" type="row"/>
+<!--                <field name="supply_material_planned_cost"/>-->
+<!--                <field name="total_planned_cost" type="measure"/>-->
+<!--                <field name="is_major_maintenance" type="row"/>-->
+<!--                <field name="equipment_id" type="row"/>-->
+<!--                <field name="equipment_category_id" type="row"/>-->
+<!--                <field name="maintenance_kind_id" type="row"/>-->
+<!--                <field name="maintenance_request_id" type="row"/>-->
+            </pivot>
+        </field>
+    </record>
+
+    <record id="maintenance_plan_schedule_view_search" model="ir.ui.view">
+        <field name="name">maintenance.plan.schedule.search</field>
+        <field name="model">maintenance.plan.schedule</field>
+        <field name="arch" type="xml">
+            <search string="Maintenance Plan Schedule Search">
+                <field name="name" filter_domain="[('name','ilike',self)]" string="Maintenance Schedule"/>
+                <field name="active"/>
+                <field name="is_current_schedule"/>
+                <field name="stage"/>
+                <field name="start_schedule_date"/>
+                <field name="end_schedule_date"/>
+                <filter string="Archived" name="active" domain="[('active', '=', False)]"/>
+                <filter string="Under approval" name="stage_under_approval" domain="[('stage', '=', 'under_approval')]"/>
+                <filter string="Approved" name="stage_approved" domain="[('stage', '=', 'approved')]"/>
+                <filter string="Scheduled" name="stage_scheduled" domain="[('stage', '=', 'scheduled')]"/>
+                <separator/>
+                <group  expand='0' string='Group by...'>
+                    <filter string="Stage" name="group_by_stage" context="{'group_by': 'stage'}"/>
+                    <filter string="Start Schedule Date" name="group_by_start_schedule_date" context="{'group_by': 'start_schedule_date'}"/>
+                    <filter string="End Schedule Date" name="group_by_end_schedule_date" context="{'group_by': 'end_schedule_date'}"/>
+                    <filter string="Archived" name="group_by_active" context="{'group_by': 'active'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <!-- ACTIONS (WINDOW) -->
+    <record id="maintenance_plan_schedule_action" model="ir.actions.act_window">
+        <field name="name">Maintenance Schedule</field>
+        <field name="res_model">maintenance.plan.schedule</field>
+        <field name="view_mode">tree,form</field>
+
+<!--        <field name="help" type="html">-->
+<!--            <p>Maintenance Schedule-->
+<!--            </p>-->
+<!--        </field>-->
+    </record>
+
+    <record id="maintenance_plan_current_schedule_action" model="ir.actions.act_window">
+            <field name="name">Current Maintenance Schedule</field>
+            <field name="res_model">maintenance.plan.schedule</field>
+            <field name="view_mode">tree,form</field>
+            <field name="domain">[('is_current_schedule', '=', 1)]</field>
+    <!--        <field name="help" type="html">-->
+    <!--            <p>Maintenance Schedule-->
+    <!--            </p>-->
+    <!--        </field>-->
+        </record>
+    <!-- Menu item -->
+    
+    <record id="current_schedule_python_action"  model="ir.actions.server">
+        <field name="name">Current Maintenance Schedule</field>
+        <field name="model_id" ref="model_maintenance_plan_schedule"/>
+        <field name="groups_id" eval="[Command.set([ref('base.group_user')])]"/>
+        <field name="state">code</field>
+        <field name="code">
+            action=model.open_current_plan()
+        </field>
+    </record>
+
+
+    <record id="maintenance_plan_schedule_action_open_current_plan_mto_report"  model="ir.actions.server">
+        <field name="name">Current Maintenance Schedule Plan MTO Report</field>
+        <field name="model_id" ref="model_maintenance_plan_schedule"/>
+        <field name="groups_id" eval="[Command.set([ref('base.group_user')])]"/>
+        <field name="state">code</field>
+        <field name="code">
+cur_plan_schedule = env['maintenance.plan.schedule'].search([
+    ('company_id', '=', env.company.id),
+    ('is_current_schedule', '=', True),
+])
+if cur_plan_schedule:
+    action = cur_plan_schedule.action_maintenance_schedule_components()
+        </field>
+    </record>
+</odoo>

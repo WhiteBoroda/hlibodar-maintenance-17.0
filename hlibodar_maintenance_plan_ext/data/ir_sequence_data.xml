@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="work_order_work_sequence_view" model="ir.sequence">
+        <field name="name">Work Order Sequence</field>
+        <field name="code">work.order.sequence</field>
+        <field name="prefix">Наряд на роботу/</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="work_order_act_sequence_view" model="ir.sequence">
+        <field name="name">Work Order Act Sequence</field>
+        <field name="code">work.order.act.sequence</field>
+        <field name="prefix">Акт№</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="sequence_defective_act" model="ir.sequence">
+        <field name="name">Defective Act</field>
+        <field name="code">defective.act.sequence</field>
+        <field name="prefix">№</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>
